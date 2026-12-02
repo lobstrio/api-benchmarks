@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-01",
+  "searches": [
+    {"id": "dentist-austin", "query": "dentist", "city": "Austin, TX", "lat": 30.2672, "lng": -97.7431, "zoom": 14},
+    {"id": "coffee-chicago", "query": "coffee shop", "city": "Chicago, IL", "lat": 41.8781, "lng": -87.6298, "zoom": 14},
+    {"id": "plumber-denver", "query": "plumber", "city": "Denver, CO", "lat": 39.7392, "lng": -104.9903, "zoom": 14},
+    {"id": "bakery-seattle", "query": "bakery", "city": "Seattle, WA", "lat": 47.6062, "lng": -122.3321, "zoom": 14}
+  ],
+  "places_per_search": 5
+}

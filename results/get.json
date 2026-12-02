@@ -1,0 +1,200 @@
+{
+ "serpapi": {
+  "calls": 20,
+  "found": 20,
+  "median_s": 1.108,
+  "max_s": 2.104,
+  "fill": {
+   "name": 100,
+   "categories": 100,
+   "address": 100,
+   "coordinates": 100,
+   "phone": 95,
+   "website": 100,
+   "rating": 100,
+   "hours": 100
+  },
+  "agree": {
+   "phone_v": 100,
+   "website_v": 100,
+   "count_v": 100
+  },
+  "median_fields": 27.0
+ },
+ "searchapi": {
+  "calls": 20,
+  "found": 20,
+  "median_s": 1.238,
+  "max_s": 5.228,
+  "fill": {
+   "name": 100,
+   "categories": 100,
+   "address": 100,
+   "coordinates": 100,
+   "phone": 95,
+   "website": 100,
+   "rating": 100,
+   "hours": 100
+  },
+  "agree": {
+   "phone_v": 100,
+   "website_v": 100,
+   "count_v": 100
+  },
+  "median_fields": 25.0
+ },
+ "serper": {
+  "calls": 20,
+  "found": 20,
+  "median_s": 1.46,
+  "max_s": 3.807,
+  "fill": {
+   "name": 100,
+   "categories": 100,
+   "address": 100,
+   "coordinates": 100,
+   "phone": 95,
+   "website": 100,
+   "rating": 100,
+   "hours": 100
+  },
+  "agree": {
+   "phone_v": 100,
+   "website_v": 100,
+   "count_v": 100
+  },
+  "median_fields": 17.0
+ },
+ "scrapingdog": {
+  "calls": 8,
+  "found": 7,
+  "median_s": 0.921,
+  "max_s": 11.167,
+  "fill": {
+   "name": 100,
+   "categories": 100,
+   "address": 100,
+   "coordinates": 100,
+   "phone": 86,
+   "website": 100,
+   "rating": 100,
+   "hours": 100
+  },
+  "agree": {
+   "phone_v": 100,
+   "website_v": 100,
+   "count_v": 100
+  },
+  "median_fields": 20
+ },
+ "hasdata": {
+  "calls": 20,
+  "found": 20,
+  "median_s": 2.902,
+  "max_s": 6.26,
+  "fill": {
+   "name": 100,
+   "categories": 100,
+   "address": 100,
+   "coordinates": 100,
+   "phone": 95,
+   "website": 100,
+   "rating": 100,
+   "hours": 100
+  },
+  "agree": {
+   "phone_v": 100,
+   "website_v": 100,
+   "count_v": 100
+  },
+  "median_fields": 21.0
+ },
+ "dataforseo": {
+  "calls": 20,
+  "found": 20,
+  "median_s": 5.304,
+  "max_s": 20.756,
+  "fill": {
+   "name": 100,
+   "categories": 100,
+   "address": 100,
+   "coordinates": 100,
+   "phone": 95,
+   "website": 100,
+   "rating": 100,
+   "hours": 100
+  },
+  "agree": {
+   "phone_v": 100,
+   "website_v": 100,
+   "count_v": 100
+  },
+  "median_fields": 31.0
+ },
+ "scrapebadger": {
+  "calls": 20,
+  "found": 20,
+  "median_s": 4.373,
+  "max_s": 19.16,
+  "fill": {
+   "name": 100,
+   "categories": 100,
+   "address": 100,
+   "coordinates": 100,
+   "phone": 95,
+   "website": 100,
+   "rating": 100,
+   "hours": 70
+  },
+  "agree": {
+   "phone_v": 100,
+   "website_v": 100,
+   "count_v": 100
+  },
+  "median_fields": 21.0
+ },
+ "outscraper": {
+  "calls": 20,
+  "found": 20,
+  "median_s": 2.952,
+  "max_s": 13.841,
+  "fill": {
+   "name": 100,
+   "categories": 100,
+   "address": 100,
+   "coordinates": 100,
+   "phone": 95,
+   "website": 100,
+   "rating": 100,
+   "hours": 100
+  },
+  "agree": {
+   "phone_v": 100,
+   "website_v": 100,
+   "count_v": 100
+  },
+  "median_fields": 47.0
+ },
+ "apify": {
+  "calls": 20,
+  "found": 19,
+  "median_s": 8.45,
+  "max_s": 300.432,
+  "fill": {
+   "name": 100,
+   "categories": 100,
+   "address": 100,
+   "coordinates": 100,
+   "phone": 95,
+   "website": 100,
+   "rating": 100,
+   "hours": 100
+  },
+  "agree": {
+   "phone_v": 100,
+   "website_v": 100,
+   "count_v": 100
+  },
+  "median_fields": 46
+ }
+}

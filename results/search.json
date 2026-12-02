@@ -1,0 +1,92 @@
+{
+ "serpapi": {
+  "places": 80,
+  "median_s": 1.4705,
+  "median_km": 2.8,
+  "within_15km": 100,
+  "found_by_2_others": 79,
+  "phone_agrees": 100,
+  "website_agrees": 100,
+  "count_agrees": 100
+ },
+ "searchapi": {
+  "places": 80,
+  "median_s": 1.4375,
+  "median_km": 2.0,
+  "within_15km": 100,
+  "found_by_2_others": 81,
+  "phone_agrees": 100,
+  "website_agrees": 100,
+  "count_agrees": 100
+ },
+ "serper": {
+  "places": 80,
+  "median_s": 1.323,
+  "median_km": 2.3,
+  "within_15km": 100,
+  "found_by_2_others": 78,
+  "phone_agrees": 100,
+  "website_agrees": 100,
+  "count_agrees": 100
+ },
+ "scrapingdog": {
+  "places": 80,
+  "median_s": 1.3984999999999999,
+  "median_km": 2.9,
+  "within_15km": 100,
+  "found_by_2_others": 74,
+  "phone_agrees": 100,
+  "website_agrees": 100,
+  "count_agrees": 100
+ },
+ "hasdata": {
+  "places": 80,
+  "median_s": 2.0774999999999997,
+  "median_km": 2.1,
+  "within_15km": 100,
+  "found_by_2_others": 90,
+  "phone_agrees": 100,
+  "website_agrees": 100,
+  "count_agrees": 100
+ },
+ "dataforseo": {
+  "places": 80,
+  "median_s": 5.175,
+  "median_km": 0.5,
+  "within_15km": 98,
+  "found_by_2_others": 45,
+  "phone_agrees": 100,
+  "website_agrees": 100,
+  "count_agrees": 100
+ },
+ "scrapebadger": {
+  "places": 80,
+  "median_s": 6.1455,
+  "median_km": 1444.5,
+  "within_15km": 0,
+  "found_by_2_others": 0,
+  "phone_agrees": null,
+  "website_agrees": null,
+  "count_agrees": null
+ },
+ "apify": {
+  "places": 80,
+  "median_s": 25.6015,
+  "median_km": 2.0,
+  "within_15km": 100,
+  "found_by_2_others": 41,
+  "phone_agrees": 100,
+  "website_agrees": 100,
+  "count_agrees": 100
+ },
+ "outscraper": {
+  "places": 80,
+  "median_s": 3.04,
+  "median_km": 3.7,
+  "within_15km": 100,
+  "found_by_2_others": 61,
+  "phone_agrees": 100,
+  "website_agrees": 100,
+  "count_agrees": 100
+ }
+}

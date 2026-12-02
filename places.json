@@ -1,0 +1,142 @@
+[
+ {
+  "search": "dentist-austin",
+  "place_id": "ChIJb5gBC-u0RIYRHkntaUcdJGs",
+  "data_id": "0x8644b4eb0b01986f:0x6b241d4769ed491e",
+  "name": "ATX Family Dental",
+  "found_by": 8
+ },
+ {
+  "search": "dentist-austin",
+  "place_id": "ChIJrTahjN-0RIYRchMKUA6urbg",
+  "data_id": "0x8644b4df8ca136ad:0xb8adae0e500a1372",
+  "name": "Breeze Dental",
+  "found_by": 8
+ },
+ {
+  "search": "dentist-austin",
+  "place_id": "ChIJO0xN0RG1RIYRIDFDZYJkYjA",
+  "data_id": "0x8644b511d14d4c3b:0x3062648265433120",
+  "name": "Toothbar",
+  "found_by": 8
+ },
+ {
+  "search": "dentist-austin",
+  "place_id": "ChIJdWgENLS1RIYReos4IrRuTmQ",
+  "data_id": "0x8644b5b434046875:0x644e6eb422388b7a",
+  "name": "Swish Dental Downtown",
+  "found_by": 8
+ },
+ {
+  "search": "dentist-austin",
+  "place_id": "ChIJVVnD1821RIYRQKiM1n7ZYsE",
+  "data_id": "0x8644b5cdd7c35955:0xc162d97ed68ca840",
+  "name": "High Point Dentistry",
+  "found_by": 6
+ },
+ {
+  "search": "coffee-chicago",
+  "place_id": "ChIJPVTdA-0tDogRNauaHuDp5Rs",
+  "data_id": "0x880e2ded03dd543d:0x1be5e9e01e9aab35",
+  "name": "Happy Monday Coffee - Loop",
+  "found_by": 7
+ },
+ {
+  "search": "coffee-chicago",
+  "place_id": "ChIJRUGiqWctDogRuuahxkFwBGE",
+  "data_id": "0x880e2d67a9a24145:0x61047041c6a1e6ba",
+  "name": "Overflow Coffee",
+  "found_by": 7
+ },
+ {
+  "search": "coffee-chicago",
+  "place_id": "ChIJj_WHnaUsDogRPiO9gqm-Z3U",
+  "data_id": "0x880e2ca59d87f58f:0x7567bea982bd233e",
+  "name": "Intelligentsia Coffee Monadnock Coffeebar",
+  "found_by": 7
+ },
+ {
+  "search": "coffee-chicago",
+  "place_id": "ChIJWcQr16zTD4gRm_tlYvIyNMs",
+  "data_id": "0x880fd3acd72bc459:0xcb3432f26265fb9b",
+  "name": "Nomad-Chicago",
+  "found_by": 7
+ },
+ {
+  "search": "coffee-chicago",
+  "place_id": "ChIJsQ9HCbEsDogRQOVaQvA1-hs",
+  "data_id": "0x880e2cb109470fb1:0x1bfa35f0425ae540",
+  "name": "Caffe Umbria",
+  "found_by": 6
+ },
+ {
+  "search": "plumber-denver",
+  "place_id": "ChIJkwFBRSd_bIcROq9rSyIDHlw",
+  "data_id": "0x876c7f2745410193:0x5c1e03224b6baf3a",
+  "name": "Cap Hill Plumbing",
+  "found_by": 8
+ },
+ {
+  "search": "plumber-denver",
+  "place_id": "ChIJXQdbzlF5bIcRisJQL72gJFI",
+  "data_id": "0x876c7951ce5b075d:0x5224a0bd2f50c28a",
+  "name": "Time Plumbing, Heating & Electric Denver",
+  "found_by": 8
+ },
+ {
+  "search": "plumber-denver",
+  "place_id": "ChIJp2j7hnh3bIcR-SKPYms0xOU",
+  "data_id": "0x876c777886fb68a7:0xe5c4346b628f22f9",
+  "name": "King Rooter & Plumbing",
+  "found_by": 7
+ },
+ {
+  "search": "plumber-denver",
+  "place_id": "ChIJE2E_MmJ5bIcRcUUSvcUScug",
+  "data_id": "0x876c7962323f6113:0xe87212c5bd124571",
+  "name": "Brown Brothers Plumbing and HVAC",
+  "found_by": 7
+ },
+ {
+  "search": "plumber-denver",
+  "place_id": "ChIJozHC5APNR4QR2X17ShEcot4",
+  "data_id": "0x8447cd03e4c231a3:0xdea21c114a7b7dd9",
+  "name": "Denver Plumbers",
+  "found_by": 7
+ },
+ {
+  "search": "bakery-seattle",
+  "place_id": "ChIJmbBY97JqkFQR5yrPXS_EquU",
+  "data_id": "0x54906ab2f758b099:0xe5aac42f5dcf2ae7",
+  "name": "Three Girls Bakery",
+  "found_by": 8
+ },
+ {
+  "search": "bakery-seattle",
+  "place_id": "ChIJQSnAE-hrkFQR8SqqikmZzCE",
+  "data_id": "0x54906be813c02941:0x21cc99498aaa2af1",
+  "name": "Argentum Bakery & Coffee",
+  "found_by": 7
+ },
+ {
+  "search": "bakery-seattle",
+  "place_id": "ChIJG0jTnUwVkFQRawMulmeDYDw",
+  "data_id": "0x5490154c9dd3481b:0x3c608367962e036b",
+  "name": "Dahlia Bakery",
+  "found_by": 7
+ },
+ {
+  "search": "bakery-seattle",
+  "place_id": "ChIJRY_4CUQVkFQRqJ9IPL7fnzo",
+  "data_id": "0x5490154409f88f45:0x3a9fdfbe3c489fa8",
+  "name": "Sugar Bakery",
+  "found_by": 7
+ },
+ {
+  "search": "bakery-seattle",
+  "place_id": "ChIJ1yWIeIoVkFQRrXqa6lucIXU",
+  "data_id": "0x5490158a788825d7:0x75219c5bea9a7aad",
+  "name": "The French Guys Bakery",
+  "found_by": 7
+ }
+]
