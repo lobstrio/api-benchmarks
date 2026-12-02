@@ -36,7 +36,7 @@ def get():
                     ag.append(abs(r[f] - maj) <= max(2, 0.02 * maj) if f == "count_v" else r[f] == maj)
         secs = [r["seconds"] for r in rs]
         out[v] = {"calls": len(rs), "found": len(ok)}
-        lines.append(f"| {v} | {len(rs)} | {len(ok)} | {med(secs)} | {max(secs):.1f} s | {statistics.median([r['fields'] for r in ok]) if ok else 'n/a'} | {statistics.median([r['values'] for r in ok]) if ok else 'n/a'} | "
+        lines.append(f"| {v} | {len(rs)} | {len(ok)} | {med(secs)} | {max(secs):.1f} s | {count([r['fields'] for r in ok])} | {count([r['values'] for r in ok])} | "
                      f"{pct([r['hours'] for r in ok])} | {pct(ag)} |")
     return out, lines
 

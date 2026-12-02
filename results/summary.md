@@ -18,18 +18,18 @@
 
 | Vendor | Calls | Place returned | Median time | Slowest | Top-level fields (median) | Values at every depth (median) | Hours | Phone, website, review count agree |
 |---|---|---|---|---|---|---|---|---|
-| serpapi | 20 | 20 | 1.0 s | 2.1 s | 27.0 | 122.0 | 100% | 100% |
-| searchapi | 20 | 20 | 1.2 s | 5.2 s | 25.0 | 126.0 | 100% | 100% |
-| serper | 20 | 20 | 1.4 s | 3.8 s | 17.0 | 27.0 | 100% | 100% |
+| serpapi | 20 | 20 | 1.0 s | 2.1 s | 27 | 122 | 100% | 100% |
+| searchapi | 20 | 20 | 1.2 s | 5.2 s | 25 | 126 | 100% | 100% |
+| serper | 20 | 20 | 1.4 s | 3.8 s | 17 | 27 | 100% | 100% |
 | scrapingdog | 8 | 7 | 0.9 s | 11.2 s | 20 | 39 | 100% | 100% |
-| hasdata | 20 | 20 | 2.9 s | 6.3 s | 21.0 | 142.5 | 100% | 100% |
-| dataforseo | 20 | 20 | 5.0 s | 20.8 s | 31.0 | 69.0 | 100% | 100% |
-| scrapebadger | 20 | 20 | 3.8 s | 19.2 s | 21.0 | 34.0 | 70% | 100% |
+| hasdata | 20 | 20 | 2.9 s | 6.3 s | 21 | 142.5 | 100% | 100% |
+| dataforseo | 20 | 20 | 5.0 s | 20.8 s | 31 | 69 | 100% | 100% |
+| scrapebadger | 20 | 20 | 3.8 s | 19.2 s | 21 | 34 | 70% | 100% |
 | apify | 20 | 19 | 8.0 s | 300.4 s | 46 | 159 | 100% | 100% |
-| outscraper | 20 | 20 | 2.9 s | 13.8 s | 47.0 | 66.5 | 100% | 100% |
+| outscraper | 20 | 20 | 2.9 s | 13.8 s | 47 | 66.5 | 100% | 100% |
 | lobstr | 20 | 20 | 1.0 s | 1.5 s | 23.5 | 118.5 | 100% | 100% |
-| google | 20 | 20 | 0.5 s | 0.7 s | 22.0 | 96.0 | 100% | 100% |
-| brightdata | 20 | 20 | 7.0 s | 32.0 s | 32.0 | 103.0 | 100% | 100% |
+| google | 20 | 20 | 0.5 s | 0.7 s | 22 | 96 | 100% | 100% |
+| brightdata | 20 | 20 | 7.0 s | 32.0 s | 32 | 103 | 100% | 100% |
 
 ## Reviews (20 places, first page, newest first)
 
