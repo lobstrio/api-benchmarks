@@ -7,6 +7,7 @@ V = ["serpapi", "searchapi", "serper", "scrapingdog", "hasdata", "dataforseo", "
 places = json.loads((common.ROOT / "places.json").read_text())
 pct = lambda xs: f"{round(100 * sum(xs) / len(xs))}%" if xs else "n/a"
 med = lambda xs: f"{statistics.median(xs):.1f} s" if xs else "n/a"
+count = lambda xs: f"{statistics.median(xs):g}" if xs else "n/a"   # 10, not 10.0
 
 
 def search():
@@ -55,7 +56,7 @@ def reviews():
             others = [any(i["reply"] for i in R[w][pid]["items"]) for w in V2 if w != v and R[w].get(pid) and R[w][pid]["ok"]]
             if sum(others) >= 2:
                 rep.append(any(i["reply"] for i in r["items"]))
-        lines.append(f"| {v} | {len(rs)} | {len(ok)} | {statistics.median([len(r['items']) for r in ok]) if ok else 'n/a'} | "
+        lines.append(f"| {v} | {len(rs)} | {len(ok)} | {count([len(r['items']) for r in ok])} | "
                      f"{med([r['seconds'] for r in rs])} | {pct([i['text'] for i in items])} | {pct([bool(i['date']) for i in items])} | "
                      f"{pct([i['author'] for i in items])} | {pct(rep)} |")
     return lines
@@ -69,9 +70,18 @@ def photos():
         rs = [r for r in (parse_photos.photos(v, p["place_id"]) for p in places) if r]
         ok = [r for r in rs if r["ok"]]
         items = [i for r in ok for i in r["items"]]
-        lines.append(f"| {v} | {len(rs)} | {len(ok)} | {statistics.median([len(r['items']) for r in ok]) if ok else 'n/a'} | "
+        lines.append(f"| {v} | {len(rs)} | {len(ok)} | {count([len(r['items']) for r in ok])} | "
                      f"{med([r['seconds'] for r in rs])} | " + " | ".join(pct([i[k] for i in items]) for k in ("image", "size", "author", "date", "video", "where")) + " |")
     return lines
+
+
+NOTES = """Bright Data has no search by point in its Google Maps datasets, and no page of reviews: its reviews dataset takes a period (`days_limit`) and collects a place's whole history for it, past the 60-second synchronous window, as a snapshot to fetch later. With 10 years asked, 6 places brought 304 to 1,000 reviews each (3,689 in all), every one with its date, 75% with text, owner replies on 36%. Not comparable with a first page, so left out of the reviews table. Its photos come inside its place record (`photos_and_videos`), so it has no row in the photos table.
+
+Google Places API (New) returns 5 reviews at most per place, chosen by relevance, with no owner replies in its schema; and 10 photos at most, as references: each image is a second, paid call (Place Photo).
+
+Not in the photos table: Serper and DataForSEO (no photos endpoint). ScrapeBadger's account ran out of credits after 3 places (402, insufficient_credits): those calls are ours and left out; its 3 answers held 1 to 3 photos each, with no next page, although it counted 26 to 127.
+
+Calls refused for our own account (no credits left: ScrapeBadger 402, Scrapingdog 403 "account limit") are left out of every count: they say nothing of the vendor."""
 
 
 if __name__ == "__main__":
@@ -82,3 +92,4 @@ if __name__ == "__main__":
     print("\n## Place (20 places)\n"); print("\n".join(gl))
     print("\n## Reviews (20 places, first page, newest first)\n"); print("\n".join(rv))
     print("\n## Photos (20 places, first page)\n"); print("\n".join(photos()))
+    print("\n" + NOTES)

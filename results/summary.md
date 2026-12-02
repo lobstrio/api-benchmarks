@@ -35,31 +35,31 @@
 
 | Vendor | Calls | Answered | Reviews a page | Median time | Text | Absolute date | Author | Owner replies, where others show some |
 |---|---|---|---|---|---|---|---|---|
-| serpapi | 20 | 20 | 10.0 | 1.3 s | 78% | 100% | 100% | 93% |
-| searchapi | 20 | 20 | 10.0 | 1.5 s | 78% | 100% | 100% | 93% |
-| serper | 20 | 20 | 20.0 | 1.7 s | 79% | 100% | 100% | 100% |
+| serpapi | 20 | 20 | 10 | 1.3 s | 78% | 100% | 100% | 93% |
+| searchapi | 20 | 20 | 10 | 1.5 s | 78% | 100% | 100% | 93% |
+| serper | 20 | 20 | 20 | 1.7 s | 79% | 100% | 100% | 100% |
 | scrapingdog | 5 | 5 | 10 | 0.9 s | 76% | 100% | 100% | 0% |
-| hasdata | 20 | 20 | 20.0 | 2.5 s | 79% | 100% | 100% | 100% |
-| dataforseo | 20 | 20 | 20.0 | 24.7 s | 79% | 100% | 100% | 100% |
-| scrapebadger | 20 | 20 | 10.0 | 1.1 s | 78% | 100% | 100% | 0% |
-| apify | 20 | 20 | 20.0 | 8.9 s | 79% | 100% | 100% | 100% |
+| hasdata | 20 | 20 | 20 | 2.5 s | 79% | 100% | 100% | 100% |
+| dataforseo | 20 | 20 | 20 | 24.7 s | 79% | 100% | 100% | 100% |
+| scrapebadger | 20 | 20 | 10 | 1.1 s | 78% | 100% | 100% | 0% |
+| apify | 20 | 20 | 20 | 8.9 s | 79% | 100% | 100% | 100% |
 | outscraper | 20 | 19 | 20 | 5.7 s | 80% | 100% | 100% | 100% |
-| lobstr | 20 | 20 | 20.0 | 1.5 s | 79% | 100% | 100% | 100% |
-| google | 20 | 20 | 5.0 | 0.6 s | 100% | 100% | 100% | 0% |
+| lobstr | 20 | 20 | 20 | 1.5 s | 79% | 100% | 100% | 100% |
+| google | 20 | 20 | 5 | 0.6 s | 100% | 100% | 100% | 0% |
 
 ## Photos (20 places, first page)
 
 | Vendor | Calls | Answered | Photos a page | Median time | Image link | Original size | Author | Date | Photo or video | Where taken |
 |---|---|---|---|---|---|---|---|---|---|---|
-| serpapi | 20 | 20 | 10.0 | 0.8 s | 100% | 0% | 0% | 0% | 0% | 0% |
-| searchapi | 20 | 20 | 20.0 | 1.1 s | 100% | 0% | 0% | 0% | 0% | 0% |
-| scrapingdog | 20 | 20 | 10.0 | 0.5 s | 100% | 0% | 0% | 0% | 0% | 0% |
-| hasdata | 20 | 20 | 20.0 | 2.0 s | 100% | 0% | 0% | 0% | 0% | 0% |
+| serpapi | 20 | 20 | 10 | 0.8 s | 100% | 0% | 0% | 0% | 0% | 0% |
+| searchapi | 20 | 20 | 20 | 1.1 s | 100% | 0% | 0% | 0% | 0% | 0% |
+| scrapingdog | 20 | 20 | 10 | 0.5 s | 100% | 0% | 0% | 0% | 0% | 0% |
+| hasdata | 20 | 20 | 20 | 2.0 s | 100% | 0% | 0% | 0% | 0% | 0% |
 | scrapebadger | 3 | 3 | 1 | 1.0 s | 100% | 0% | 0% | 0% | 0% | 0% |
-| outscraper | 20 | 20 | 10.0 | 3.6 s | 100% | 100% | 0% | 100% | 100% | 100% |
-| apify | 20 | 20 | 10.0 | 17.1 s | 100% | 0% | 0% | 0% | 0% | 0% |
-| lobstr | 20 | 20 | 10.0 | 1.2 s | 100% | 100% | 95% | 100% | 100% | 100% |
-| google | 20 | 20 | 10.0 | 0.5 s | 0% | 100% | 100% | 0% | 0% | 0% |
+| outscraper | 20 | 20 | 10 | 3.6 s | 100% | 100% | 0% | 100% | 100% | 100% |
+| apify | 20 | 20 | 10 | 17.1 s | 100% | 0% | 0% | 0% | 0% | 0% |
+| lobstr | 20 | 20 | 10 | 1.2 s | 100% | 100% | 95% | 100% | 100% | 100% |
+| google | 20 | 20 | 10 | 0.5 s | 0% | 100% | 100% | 0% | 0% | 0% |
 
 Bright Data has no search by point in its Google Maps datasets, and no page of reviews: its reviews dataset takes a period (`days_limit`) and collects a place's whole history for it, past the 60-second synchronous window, as a snapshot to fetch later. With 10 years asked, 6 places brought 304 to 1,000 reviews each (3,689 in all), every one with its date, 75% with text, owner replies on 36%. Not comparable with a first page, so left out of the reviews table. Its photos come inside its place record (`photos_and_videos`), so it has no row in the photos table.
 
