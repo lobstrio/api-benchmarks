@@ -17,7 +17,7 @@ if __name__ == "__main__":
     R = ROOT / "results"
     s, g, r = (json.loads((R / f).read_text()) for f in ("search.json", "get.json", "reviews.json"))
     md = ["# Results, 6 December 2026", "", "## Search: \"pizza\" in Brooklyn, NY, first 50 organic results", ""]
-    md.append(table(["API", "calls", "seconds", "organic", "sponsored marked", "of the 20 businesses"],
+    md.append(table(["API", "calls", "seconds", "organic", "sponsored", "of the 20 businesses"],
                     [[NAMES[v], x["calls"], x["seconds"], x["organic"], x["sponsored"], x["found_of_20"]] for v, x in s.items()]))
     md += ["", "## 20 businesses: answered, median seconds, and how many of them hold each field", ""]
     vs = list(g)

@@ -2,13 +2,13 @@
 
 ## Search: "pizza" in Brooklyn, NY, first 50 organic results
 
-| API | calls | seconds | organic | sponsored marked | of the 20 businesses |
+| API | calls | seconds | organic | sponsored | of the 20 businesses |
 |---|---|---|---|---|---|
 | Apify | 1 | 7.5 | 50 | 0 | 20 |
-| HasData | 5 | 18.3 | 50 | 0 | 18 |
+| HasData | 5 | 18.3 | 50 | 14 | 18 |
 | lobstr.io | 5 | 37.1 | 50 | 10 | 19 |
 | Outscraper | 1 | 811.9 | 50 | 0 | 18 |
-| SearchApi | 1 | 4.1 | 50 | 0 | 20 |
+| SearchApi | 1 | 4.1 | 50 | 2 | 20 |
 | SerpApi | 4 | 9.3 | 25 | 0 | 17 |
 | Unwrangle | 1 | 36.4 | 0 | 0 | 0 |
 | Yelp Places API | 1 | 1.5 | 50 | 0 | 20 |

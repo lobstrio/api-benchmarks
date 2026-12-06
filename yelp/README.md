@@ -43,6 +43,8 @@ each API returned that day, not as a score.
 - Unwrangle: its search and business endpoints answered 504 (its docs mark the search "under maintenance").
 - Bright Data: each business by its page answered "Block was detected" (detect_block) after 4 to 14 minutes; stopped
   after 4. Its reviews answered "Peer blocked" after 209 s.
+- Sponsored results: HasData (14 over five pages) and SearchApi (2 on its single page) return them apart, in an `ads`
+  list; lobstr.io (10) marks them in its results, with where each was shown, its slot and its campaign.
 - Left out: Scrapingdog and ScrapeBadger (no credits left on our accounts, search only), Piloterr (our account
   suspended). Their adapters stay in `bench/vendors.py`.
 

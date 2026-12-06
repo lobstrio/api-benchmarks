@@ -1,5 +1,5 @@
 """The search (inputs.json) per vendor: calls, time, the businesses it gave in its first 50 organic results, the
-sponsored results it marked, and how many of the 20 consensus businesses (businesses.json) it found:
+sponsored results it returned (marked in the list, or apart in an `ads` list), and how many of the 20 consensus businesses (businesses.json) it found:
 results/search.json and a table."""
 import json
 from common import ROOT, items
@@ -22,6 +22,10 @@ if __name__ == "__main__":
             if a["status"] in (200, 201):
                 for x in items(a["json"], KEYS):
                     (ads if sponsored(x) else org).append(x)
+                # SearchApi and HasData return the sponsored results apart, in an `ads` list (06/12/2026).
+                j = a["json"]
+                if isinstance(j, dict) and isinstance(j.get("ads"), list):
+                    ads += j["ads"]
         aliases = {alias_of(x) for x in org[:50]}
         out[v] = {"calls": len(files), "statuses": status, "seconds": round(secs, 1), "organic": len(org[:50]),
                   "sponsored": len(ads), "found_of_20": len(want & aliases)}
