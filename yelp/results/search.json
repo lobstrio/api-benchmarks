@@ -1,0 +1,93 @@
+{
+ "apify": {
+  "calls": 1,
+  "statuses": [
+   201
+  ],
+  "seconds": 7.5,
+  "organic": 50,
+  "sponsored": 0,
+  "found_of_20": 20
+ },
+ "hasdata": {
+  "calls": 5,
+  "statuses": [
+   200,
+   200,
+   200,
+   200,
+   200
+  ],
+  "seconds": 18.3,
+  "organic": 50,
+  "sponsored": 0,
+  "found_of_20": 18
+ },
+ "lobstr": {
+  "calls": 5,
+  "statuses": [
+   200,
+   200,
+   200,
+   200,
+   200
+  ],
+  "seconds": 37.1,
+  "organic": 50,
+  "sponsored": 10,
+  "found_of_20": 19
+ },
+ "outscraper": {
+  "calls": 1,
+  "statuses": [
+   200
+  ],
+  "seconds": 811.9,
+  "organic": 50,
+  "sponsored": 0,
+  "found_of_20": 18
+ },
+ "searchapi": {
+  "calls": 1,
+  "statuses": [
+   200
+  ],
+  "seconds": 4.1,
+  "organic": 50,
+  "sponsored": 0,
+  "found_of_20": 20
+ },
+ "serpapi": {
+  "calls": 4,
+  "statuses": [
+   200,
+   200,
+   200,
+   400
+  ],
+  "seconds": 9.3,
+  "organic": 25,
+  "sponsored": 0,
+  "found_of_20": 17
+ },
+ "unwrangle": {
+  "calls": 1,
+  "statuses": [
+   504
+  ],
+  "seconds": 36.4,
+  "organic": 0,
+  "sponsored": 0,
+  "found_of_20": 0
+ },
+ "yelp": {
+  "calls": 1,
+  "statuses": [
+   200
+  ],
+  "seconds": 1.5,
+  "organic": 50,
+  "sponsored": 0,
+  "found_of_20": 20
+ }
+}

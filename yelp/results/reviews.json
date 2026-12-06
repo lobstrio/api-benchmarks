@@ -1,0 +1,159 @@
+{
+ "apify": {
+  "calls": 1,
+  "statuses": [
+   201
+  ],
+  "reviews": 117,
+  "seconds": 15.8,
+  "fields": {
+   "rating": 117,
+   "text": 117,
+   "date": 117,
+   "reviewer": 117,
+   "owner response": 0,
+   "photos": 53,
+   "reactions": 0
+  }
+ },
+ "hasdata": {
+  "calls": 3,
+  "statuses": [
+   200,
+   200,
+   200
+  ],
+  "reviews": 117,
+  "seconds": 9.2,
+  "fields": {
+   "rating": 117,
+   "text": 117,
+   "date": 117,
+   "reviewer": 117,
+   "owner response": 0,
+   "photos": 53,
+   "reactions": 117
+  }
+ },
+ "lobstr": {
+  "calls": 3,
+  "statuses": [
+   200,
+   200,
+   200
+  ],
+  "reviews": 117,
+  "seconds": 9.3,
+  "fields": {
+   "rating": 117,
+   "text": 117,
+   "date": 117,
+   "reviewer": 117,
+   "owner response": 0,
+   "photos": 53,
+   "reactions": 76
+  }
+ },
+ "outscraper": {
+  "calls": 1,
+  "statuses": [
+   200
+  ],
+  "reviews": 117,
+  "seconds": 22.2,
+  "fields": {
+   "rating": 117,
+   "text": 117,
+   "date": 117,
+   "reviewer": 117,
+   "owner response": 0,
+   "photos": 53,
+   "reactions": 0
+  }
+ },
+ "searchapi": {
+  "calls": 3,
+  "statuses": [
+   200,
+   200,
+   200
+  ],
+  "reviews": 117,
+  "seconds": 11.8,
+  "fields": {
+   "rating": 117,
+   "text": 117,
+   "date": 117,
+   "reviewer": 117,
+   "owner response": 0,
+   "photos": 53,
+   "reactions": 117
+  }
+ },
+ "serpapi": {
+  "calls": 4,
+  "statuses": [
+   200,
+   200,
+   200,
+   200
+  ],
+  "reviews": 117,
+  "seconds": 7.7,
+  "fields": {
+   "rating": 117,
+   "text": 117,
+   "date": 117,
+   "reviewer": 117,
+   "owner response": 0,
+   "photos": 53,
+   "reactions": 76
+  }
+ },
+ "unwrangle": {
+  "calls": 13,
+  "statuses": [
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200
+  ],
+  "reviews": 116,
+  "seconds": 78.0,
+  "fields": {
+   "rating": 116,
+   "text": 116,
+   "date": 116,
+   "reviewer": 116,
+   "owner response": 0,
+   "photos": 53,
+   "reactions": 0
+  }
+ },
+ "yelp": {
+  "calls": 1,
+  "statuses": [
+   404
+  ],
+  "reviews": 0,
+  "seconds": 1.4,
+  "fields": {
+   "rating": 0,
+   "text": 0,
+   "date": 0,
+   "reviewer": 0,
+   "owner response": 0,
+   "photos": 0,
+   "reactions": 0
+  }
+ }
+}

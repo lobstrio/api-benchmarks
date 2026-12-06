@@ -1,4 +1,4 @@
-.env
-.venv/
-__pycache__/
-raw/
+**/.env
+**/raw/
+**/raw-left-out/
+**/__pycache__/

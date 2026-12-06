@@ -1,0 +1,23 @@
+{"vendor": "outscraper", "job": "get", "target": "l-industrie-pizzeria-williamsburg-brooklyn", "page": 0, "status": 200, "seconds": 6.169, "bytes": 2172, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "julianas-brooklyn-3", "page": 0, "status": 200, "seconds": 5.659, "bytes": 2088, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "l-and-b-spumoni-gardens-brooklyn", "page": 0, "status": 200, "seconds": 11.032, "bytes": 2145, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "lucali-brooklyn-3", "page": 0, "status": 200, "seconds": 22.062, "bytes": 2088, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "di-fara-pizza-brooklyn", "page": 0, "status": 200, "seconds": 49.434, "bytes": 2106, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "luigis-pizza-brooklyn", "page": 0, "status": 200, "seconds": 71.637, "bytes": 2108, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "krispy-pizza-brooklyn-2", "page": 0, "status": 200, "seconds": 38.572, "bytes": 2111, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "robertas-brooklyn-2", "page": 0, "status": 200, "seconds": 11.435, "bytes": 2110, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "patsys-pizzeria-brooklyn-2", "page": 0, "status": 200, "seconds": 11.315, "bytes": 2127, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "tonys-pizzeria-and-restaurant-brooklyn-3", "page": 0, "status": 200, "seconds": 11.875, "bytes": 2162, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "stupid-romans-brooklyn", "page": 0, "status": 200, "seconds": 27.432, "bytes": 587, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "luigis-pizzeria-brooklyn-4", "page": 0, "status": 200, "seconds": 27.31, "bytes": 2267, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "fornino-brooklyn-8", "page": 0, "status": 200, "seconds": 11.713, "bytes": 1564, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "campania-coal-fired-pizza-brooklyn", "page": 0, "status": 200, "seconds": 11.004, "bytes": 2372, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "prince-st-pizza-brooklyn-2", "page": 0, "status": 200, "seconds": 12.143, "bytes": 2295, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "brooklyn-dop-brooklyn-2", "page": 0, "status": 200, "seconds": 43.565, "bytes": 2108, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "grimaldis-pizzeria-brooklyn-4", "page": 0, "status": 200, "seconds": 43.378, "bytes": 2392, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "lucky-charlie-brooklyn", "page": 0, "status": 200, "seconds": 11.062, "bytes": 2091, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "saraghina-restaurant-brooklyn", "page": 0, "status": 200, "seconds": 22.639, "bytes": 2148, "items": 1, "error": null}
+{"vendor": "outscraper", "job": "get", "target": "rome-to-brooklyn-pizza-brooklyn-2", "page": 0, "status": 200, "seconds": 11.131, "bytes": 2156, "items": 1, "error": null}
+done in 491s
+{"vendor": "outscraper", "job": "reviews", "target": "brooklyn-dop-brooklyn-2", "page": 0, "status": 200, "seconds": 22.246, "bytes": 160409, "items": 117, "error": null}
+done in 22s
