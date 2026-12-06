@@ -229,3 +229,5 @@
 {"vendor": "outscraper", "job": "get", "target": "rome-to-brooklyn-pizza-brooklyn-2", "page": 0, "status": 200, "seconds": 11.131, "bytes": 2156, "items": 1, "error": null}
 {"vendor": "outscraper", "job": "reviews", "target": "brooklyn-dop-brooklyn-2", "page": 0, "status": 200, "seconds": 22.246, "bytes": 160409, "items": 117, "error": null}
 {"vendor": "brightdata", "job": "get", "target": "l-and-b-spumoni-gardens-brooklyn", "page": 0, "status": 200, "seconds": 303.189, "bytes": 268, "items": 1, "error": null}
+{"vendor": "brightdata", "job": "get", "target": "lucali-brooklyn-3", "page": 0, "status": 200, "seconds": 838.651, "bytes": 253, "items": 1, "error": null}
+{"vendor": "brightdata", "job": "reviews", "target": "brooklyn-dop-brooklyn-2", "page": 0, "status": 200, "seconds": 208.765, "bytes": 370, "items": 0, "error": null}

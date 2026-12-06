@@ -50,7 +50,8 @@ def run(vendor, job):
         if not hasattr(c, "get"):
             return
         # Unwrangle: its first 5 businesses only, its free credits (100, at 10 a business) allowing no more.
-        cap = {"unwrangle": 5}.get(vendor, 20)
+        # Bright Data: stopped after 4, each answering "Block was detected" (detect_block) after 4 to 14 minutes.
+        cap = {"unwrangle": 5, "brightdata": 4}.get(vendor, 20)
         for b in json.loads((ROOT / "businesses.json").read_text())[:cap]:
             a = c.get(b)
             save(vendor, "get", b["alias"], a)

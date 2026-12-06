@@ -16,6 +16,23 @@
    "reactions": 0
   }
  },
+ "brightdata": {
+  "calls": 1,
+  "statuses": [
+   200
+  ],
+  "reviews": 0,
+  "seconds": 208.8,
+  "fields": {
+   "rating": 0,
+   "text": 0,
+   "date": 0,
+   "reviewer": 0,
+   "owner response": 0,
+   "photos": 0,
+   "reactions": 0
+  }
+ },
  "hasdata": {
   "calls": 3,
   "statuses": [

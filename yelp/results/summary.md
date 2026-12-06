@@ -17,7 +17,7 @@
 
 |  | Apify | Bright Data | HasData | lobstr.io | Outscraper | SearchApi | SerpApi | Unwrangle | Yelp Places API |
 |---|---|---|---|---|---|---|---|---|---|
-| answered | 20/20 | 0/11 | 20/20 | 20/20 | 20/20 | 20/20 | 20/20 | 0/5 | 20/20 |
+| answered | 20/20 | 0/4 | 20/20 | 20/20 | 20/20 | 20/20 | 20/20 | 0/5 | 20/20 |
 | median seconds | 2.7 | - | 4.7 | 2.2 | 12.0 | 2.1 | 2.5 | - | 0.5 |
 | phone | 18 | 0 | 18 | 18 | 18 | 18 | 18 | 0 | 18 |
 | website | 0 | 0 | 17 | 17 | 17 | 17 | 17 | 0 | 0 |
@@ -37,17 +37,17 @@
 
 ## Every review of Brooklyn DOP (117 on Yelp)
 
-|  | Apify | HasData | lobstr.io | Outscraper | SearchApi | SerpApi | Unwrangle | Yelp Places API |
-|---|---|---|---|---|---|---|---|---|
-| calls | 1 | 3 | 3 | 1 | 3 | 4 | 13 | 1 |
-| seconds | 15.8 | 9.2 | 9.3 | 22.2 | 11.8 | 7.7 | 78.0 | 1.4 |
-| reviews | 117 | 117 | 117 | 117 | 117 | 117 | 116 | 0 |
-| rating | 117 | 117 | 117 | 117 | 117 | 117 | 116 | 0 |
-| text | 117 | 117 | 117 | 117 | 117 | 117 | 116 | 0 |
-| date | 117 | 117 | 117 | 117 | 117 | 117 | 116 | 0 |
-| reviewer | 117 | 117 | 117 | 117 | 117 | 117 | 116 | 0 |
-| owner response | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| photos | 53 | 53 | 53 | 53 | 53 | 53 | 53 | 0 |
-| reactions | 0 | 117 | 76 | 0 | 117 | 76 | 0 | 0 |
+|  | Apify | Bright Data | HasData | lobstr.io | Outscraper | SearchApi | SerpApi | Unwrangle | Yelp Places API |
+|---|---|---|---|---|---|---|---|---|---|
+| calls | 1 | 1 | 3 | 3 | 1 | 3 | 4 | 13 | 1 |
+| seconds | 15.8 | 208.8 | 9.2 | 9.3 | 22.2 | 11.8 | 7.7 | 78.0 | 1.4 |
+| reviews | 117 | 0 | 117 | 117 | 117 | 117 | 117 | 116 | 0 |
+| rating | 117 | 0 | 117 | 117 | 117 | 117 | 117 | 116 | 0 |
+| text | 117 | 0 | 117 | 117 | 117 | 117 | 117 | 116 | 0 |
+| date | 117 | 0 | 117 | 117 | 117 | 117 | 117 | 116 | 0 |
+| reviewer | 117 | 0 | 117 | 117 | 117 | 117 | 117 | 116 | 0 |
+| owner response | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| photos | 53 | 0 | 53 | 53 | 53 | 53 | 53 | 53 | 0 |
+| reactions | 0 | 0 | 117 | 76 | 0 | 117 | 76 | 0 | 0 |
 
 Brooklyn DOP had no owner response on Yelp that day: the row is 0 for everyone.

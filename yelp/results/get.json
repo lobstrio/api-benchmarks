@@ -23,9 +23,9 @@
   }
  },
  "brightdata": {
-  "asked": 11,
+  "asked": 4,
   "answered": 0,
-  "empty": 2,
+  "empty": 4,
   "median_seconds": null,
   "fields": {
    "phone": 0,

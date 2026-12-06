@@ -19,7 +19,7 @@ each API returned that day, not as a score.
 - **Businesses** (`businesses.json`): the 20 organic results found by the most vendors in their first 50 (ties broken
   by their average position), from the searches of Yelp, SerpApi, SearchApi, HasData, Apify and lobstr.io (Outscraper's
   search came back after the pick). Each vendor is asked for each business by the identifier its docs take (Yelp's id,
-  its alias or its page). Unwrangle: the first 5 only, its free credits (100, at 10 a business) allowing no more.
+  its alias or its page). Unwrangle: the first 5 only, its free credits (100, at 10 a business) allowing no more; Bright Data: the first 4.
 - **Reviews** (`reviews.json`): every review of Brooklyn DOP (117 recommended reviews on Yelp that day, the closest to
   150 of the 20), newest first where the vendor sorts, every page followed.
 - **Vendors**: each called as its own documentation says (`bench/vendors.py`, one class per vendor, with the docs it
@@ -41,6 +41,8 @@ each API returned that day, not as a score.
   by the business's page it answered whole. Its synchronous mode hit a 504 after 300 s on the search; the asynchronous
   search took 812 s.
 - Unwrangle: its search and business endpoints answered 504 (its docs mark the search "under maintenance").
+- Bright Data: each business by its page answered "Block was detected" (detect_block) after 4 to 14 minutes; stopped
+  after 4. Its reviews answered "Peer blocked" after 209 s.
 - Left out: Scrapingdog and ScrapeBadger (no credits left on our accounts, search only), Piloterr (our account
   suspended). Their adapters stay in `bench/vendors.py`.
 

@@ -1,3 +1,4 @@
 {"vendor": "brightdata", "job": "get", "target": "l-industrie-pizzeria-williamsburg-brooklyn", "page": 0, "status": 200, "seconds": 229.012, "bytes": 278, "items": 1, "error": null}
 {"vendor": "brightdata", "job": "get", "target": "julianas-brooklyn-3", "page": 0, "status": 200, "seconds": 229.672, "bytes": 255, "items": 1, "error": null}
 {"vendor": "brightdata", "job": "get", "target": "l-and-b-spumoni-gardens-brooklyn", "page": 0, "status": 200, "seconds": 303.189, "bytes": 268, "items": 1, "error": null}
+{"vendor": "brightdata", "job": "get", "target": "lucali-brooklyn-3", "page": 0, "status": 200, "seconds": 838.651, "bytes": 253, "items": 1, "error": null}
