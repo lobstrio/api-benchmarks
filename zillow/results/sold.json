@@ -1,0 +1,37 @@
+{
+ "apify": {
+  "status": 201,
+  "seconds": 9.352,
+  "homes": 20,
+  "sale_price": 20,
+  "sale_date": 20
+ },
+ "lobstr": {
+  "status": 200,
+  "seconds": 2.695,
+  "homes": 41,
+  "sale_price": 41,
+  "sale_date": 41
+ },
+ "openwebninja": {
+  "status": 200,
+  "seconds": 1.965,
+  "homes": 41,
+  "sale_price": 41,
+  "sale_date": 41
+ },
+ "realtyapi": {
+  "status": 200,
+  "seconds": 2.177,
+  "homes": 200,
+  "sale_price": 200,
+  "sale_date": 200
+ },
+ "zillapi": {
+  "status": 200,
+  "seconds": 8.021,
+  "homes": 20,
+  "sale_price": 20,
+  "sale_date": 20
+ }
+}

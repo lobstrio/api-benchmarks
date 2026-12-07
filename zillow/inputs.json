@@ -1,0 +1,8 @@
+{
+ "search": {"location": "Austin, TX", "slug": "austin-tx", "region": {"regionId": 10221, "regionType": 6},
+            "bounds": {"west": -98.090558, "south": 30.06787, "east": -97.541748, "north": 30.519484},
+            "want": 80, "max_pages": 5},
+ "sold": {"location": "Miami, FL", "slug": "miami-fl", "sold": true, "region": {"regionId": 12700, "regionType": 6},
+          "bounds": {"west": -80.548696, "south": 25.550306, "east": -80.140245, "north": 25.856011},
+          "want": 20, "max_pages": 1}
+}

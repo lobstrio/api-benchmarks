@@ -1,0 +1,150 @@
+{"vendor": "realtyapi", "job": "search", "target": "austin", "page": 0, "status": 200, "seconds": 1.878, "bytes": 1509845, "items": 200, "error": null, "at": "2026-12-07T14:38:38Z"}
+{"vendor": "lobstr", "job": "search", "target": "austin", "page": 0, "status": 200, "seconds": 3.68, "bytes": 159330, "items": 41, "error": null, "at": "2026-12-07T14:38:40Z"}
+{"vendor": "hasdata", "job": "search", "target": "austin", "page": 0, "status": 200, "seconds": 3.859, "bytes": 104386, "items": 41, "error": null, "at": "2026-12-07T14:38:40Z"}
+{"vendor": "lobstr", "job": "search", "target": "austin", "page": 1, "status": 200, "seconds": 1.768, "bytes": 166070, "items": 41, "error": null, "at": "2026-12-07T14:38:42Z"}
+{"vendor": "hasdata", "job": "search", "target": "austin", "page": 1, "status": 200, "seconds": 2.75, "bytes": 114150, "items": 41, "error": null, "at": "2026-12-07T14:38:43Z"}
+{"vendor": "apify", "job": "search", "target": "austin", "page": 0, "status": 201, "seconds": 8.542, "bytes": 435887, "items": 80, "error": null, "at": "2026-12-07T14:38:45Z"}
+{"vendor": "zillapi", "job": "search", "target": "austin", "page": 0, "status": 200, "seconds": 11.299, "bytes": 559145, "items": 50, "error": null, "at": "2026-12-07T14:38:48Z"}
+{"vendor": "openwebninja", "job": "search", "target": "austin", "page": 0, "status": 200, "seconds": 1.945, "bytes": 176709, "items": 41, "error": null, "at": "2026-12-07T14:40:02Z"}
+{"vendor": "openwebninja", "job": "search", "target": "austin", "page": 1, "status": 200, "seconds": 1.432, "bytes": 178639, "items": 41, "error": null, "at": "2026-12-07T14:40:04Z"}
+{"vendor": "realtyapi", "job": "get", "target": "125901499", "page": 0, "status": 200, "seconds": 1.443, "bytes": 112044, "items": 1, "error": null, "at": "2026-12-07T14:40:30Z"}
+{"vendor": "openwebninja", "job": "get", "target": "125901499", "page": 0, "status": 200, "seconds": 1.742, "bytes": 224625, "items": 1, "error": null, "at": "2026-12-07T14:40:30Z"}
+{"vendor": "lobstr", "job": "get", "target": "125901499", "page": 0, "status": 200, "seconds": 2.582, "bytes": 23232, "items": 1, "error": null, "at": "2026-12-07T14:40:31Z"}
+{"vendor": "realtyapi", "job": "get", "target": "29434579", "page": 0, "status": 200, "seconds": 1.183, "bytes": 100127, "items": 1, "error": null, "at": "2026-12-07T14:40:31Z"}
+{"vendor": "openwebninja", "job": "get", "target": "29434579", "page": 0, "status": 200, "seconds": 1.129, "bytes": 169983, "items": 1, "error": null, "at": "2026-12-07T14:40:31Z"}
+{"vendor": "realtyapi", "job": "get", "target": "58299358", "page": 0, "status": 200, "seconds": 1.016, "bytes": 107082, "items": 1, "error": null, "at": "2026-12-07T14:40:32Z"}
+{"vendor": "hasdata", "job": "get", "target": "125901499", "page": 0, "status": 200, "seconds": 3.806, "bytes": 24639, "items": 1, "error": null, "at": "2026-12-07T14:40:32Z"}
+{"vendor": "openwebninja", "job": "get", "target": "58299358", "page": 0, "status": 200, "seconds": 1.292, "bytes": 194073, "items": 1, "error": null, "at": "2026-12-07T14:40:33Z"}
+{"vendor": "lobstr", "job": "get", "target": "29434579", "page": 0, "status": 200, "seconds": 1.806, "bytes": 20646, "items": 1, "error": null, "at": "2026-12-07T14:40:33Z"}
+{"vendor": "realtyapi", "job": "get", "target": "29461521", "page": 0, "status": 200, "seconds": 1.109, "bytes": 118588, "items": 1, "error": null, "at": "2026-12-07T14:40:33Z"}
+{"vendor": "openwebninja", "job": "get", "target": "29461521", "page": 0, "status": 200, "seconds": 1.201, "bytes": 236883, "items": 1, "error": null, "at": "2026-12-07T14:40:34Z"}
+{"vendor": "lobstr", "job": "get", "target": "58299358", "page": 0, "status": 200, "seconds": 1.201, "bytes": 23654, "items": 1, "error": null, "at": "2026-12-07T14:40:34Z"}
+{"vendor": "realtyapi", "job": "get", "target": "70346078", "page": 0, "status": 200, "seconds": 1.005, "bytes": 105486, "items": 1, "error": null, "at": "2026-12-07T14:40:34Z"}
+{"vendor": "hasdata", "job": "get", "target": "29434579", "page": 0, "status": 200, "seconds": 2.525, "bytes": 23030, "items": 1, "error": null, "at": "2026-12-07T14:40:35Z"}
+{"vendor": "realtyapi", "job": "get", "target": "251032847", "page": 0, "status": 200, "seconds": 0.995, "bytes": 99571, "items": 1, "error": null, "at": "2026-12-07T14:40:35Z"}
+{"vendor": "openwebninja", "job": "get", "target": "70346078", "page": 0, "status": 200, "seconds": 1.528, "bytes": 179253, "items": 1, "error": null, "at": "2026-12-07T14:40:35Z"}
+{"vendor": "realtyapi", "job": "get", "target": "111969970", "page": 0, "status": 200, "seconds": 0.915, "bytes": 106622, "items": 1, "error": null, "at": "2026-12-07T14:40:36Z"}
+{"vendor": "lobstr", "job": "get", "target": "29461521", "page": 0, "status": 200, "seconds": 2.225, "bytes": 24557, "items": 1, "error": null, "at": "2026-12-07T14:40:36Z"}
+{"vendor": "realtyapi", "job": "get", "target": "29486382", "page": 0, "status": 200, "seconds": 0.893, "bytes": 87002, "items": 1, "error": null, "at": "2026-12-07T14:40:37Z"}
+{"vendor": "openwebninja", "job": "get", "target": "251032847", "page": 0, "status": 200, "seconds": 1.958, "bytes": 178043, "items": 1, "error": null, "at": "2026-12-07T14:40:37Z"}
+{"vendor": "hasdata", "job": "get", "target": "58299358", "page": 0, "status": 200, "seconds": 3.059, "bytes": 24552, "items": 1, "error": null, "at": "2026-12-07T14:40:38Z"}
+{"vendor": "lobstr", "job": "get", "target": "70346078", "page": 0, "status": 200, "seconds": 1.627, "bytes": 24363, "items": 1, "error": null, "at": "2026-12-07T14:40:38Z"}
+{"vendor": "realtyapi", "job": "get", "target": "29425809", "page": 0, "status": 200, "seconds": 0.938, "bytes": 107086, "items": 1, "error": null, "at": "2026-12-07T14:40:38Z"}
+{"vendor": "openwebninja", "job": "get", "target": "111969970", "page": 0, "status": 200, "seconds": 1.185, "bytes": 196490, "items": 1, "error": null, "at": "2026-12-07T14:40:39Z"}
+{"vendor": "realtyapi", "job": "get", "target": "80127469", "page": 0, "status": 200, "seconds": 0.969, "bytes": 108630, "items": 1, "error": null, "at": "2026-12-07T14:40:39Z"}
+{"vendor": "apify", "job": "get", "target": "125901499", "page": 0, "status": 201, "seconds": 10.797, "bytes": 130533, "items": 1, "error": null, "at": "2026-12-07T14:40:39Z"}
+{"vendor": "openwebninja", "job": "get", "target": "29486382", "page": 0, "status": 200, "seconds": 1.259, "bytes": 131362, "items": 1, "error": null, "at": "2026-12-07T14:40:40Z"}
+{"vendor": "lobstr", "job": "get", "target": "251032847", "page": 0, "status": 200, "seconds": 1.916, "bytes": 18887, "items": 1, "error": null, "at": "2026-12-07T14:40:40Z"}
+{"vendor": "realtyapi", "job": "get", "target": "442024655", "page": 0, "status": 200, "seconds": 0.883, "bytes": 102716, "items": 1, "error": null, "at": "2026-12-07T14:40:40Z"}
+{"vendor": "hasdata", "job": "get", "target": "29461521", "page": 0, "status": 200, "seconds": 3.012, "bytes": 26659, "items": 1, "error": null, "at": "2026-12-07T14:40:41Z"}
+{"vendor": "realtyapi", "job": "get", "target": "119625622", "page": 0, "status": 200, "seconds": 1.146, "bytes": 115191, "items": 1, "error": null, "at": "2026-12-07T14:40:41Z"}
+{"vendor": "zillapi", "job": "get", "target": "125901499", "page": 0, "status": 200, "seconds": 12.658, "bytes": 177192, "items": 1, "error": null, "at": "2026-12-07T14:40:41Z"}
+{"vendor": "openwebninja", "job": "get", "target": "29425809", "page": 0, "status": 200, "seconds": 1.502, "bytes": 202645, "items": 1, "error": null, "at": "2026-12-07T14:40:41Z"}
+{"vendor": "lobstr", "job": "get", "target": "111969970", "page": 0, "status": 200, "seconds": 1.699, "bytes": 23474, "items": 1, "error": null, "at": "2026-12-07T14:40:42Z"}
+{"vendor": "realtyapi", "job": "get", "target": "29490019", "page": 0, "status": 200, "seconds": 1.052, "bytes": 103352, "items": 1, "error": null, "at": "2026-12-07T14:40:42Z"}
+{"vendor": "openwebninja", "job": "get", "target": "80127469", "page": 0, "status": 200, "seconds": 1.29, "bytes": 215520, "items": 1, "error": null, "at": "2026-12-07T14:40:43Z"}
+{"vendor": "realtyapi", "job": "get", "target": "28594164", "page": 0, "status": 200, "seconds": 1.046, "bytes": 115905, "items": 1, "error": null, "at": "2026-12-07T14:40:43Z"}
+{"vendor": "lobstr", "job": "get", "target": "29486382", "page": 0, "status": 200, "seconds": 1.648, "bytes": 17716, "items": 1, "error": null, "at": "2026-12-07T14:40:43Z"}
+{"vendor": "openwebninja", "job": "get", "target": "442024655", "page": 0, "status": 200, "seconds": 1.195, "bytes": 175476, "items": 1, "error": null, "at": "2026-12-07T14:40:44Z"}
+{"vendor": "hasdata", "job": "get", "target": "70346078", "page": 0, "status": 200, "seconds": 3.106, "bytes": 23800, "items": 1, "error": null, "at": "2026-12-07T14:40:44Z"}
+{"vendor": "realtyapi", "job": "get", "target": "29359181", "page": 0, "status": 200, "seconds": 0.925, "bytes": 118350, "items": 1, "error": null, "at": "2026-12-07T14:40:44Z"}
+{"vendor": "hasdata", "job": "get", "target": "251032847", "page": 0, "status": 403, "seconds": 0.566, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:45Z"}
+{"vendor": "realtyapi", "job": "get", "target": "29491233", "page": 0, "status": 200, "seconds": 0.92, "bytes": 114011, "items": 1, "error": null, "at": "2026-12-07T14:40:45Z"}
+{"vendor": "openwebninja", "job": "get", "target": "119625622", "page": 0, "status": 200, "seconds": 1.268, "bytes": 230617, "items": 1, "error": null, "at": "2026-12-07T14:40:45Z"}
+{"vendor": "lobstr", "job": "get", "target": "29425809", "page": 0, "status": 200, "seconds": 1.885, "bytes": 21993, "items": 1, "error": null, "at": "2026-12-07T14:40:45Z"}
+{"vendor": "hasdata", "job": "get", "target": "111969970", "page": 0, "status": 403, "seconds": 0.649, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:45Z"}
+{"vendor": "apify", "job": "get", "target": "29434579", "page": 0, "status": 201, "seconds": 6.087, "bytes": 109021, "items": 1, "error": null, "at": "2026-12-07T14:40:45Z"}
+{"vendor": "hasdata", "job": "get", "target": "29486382", "page": 0, "status": 403, "seconds": 0.58, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:46Z"}
+{"vendor": "realtyapi", "job": "get", "target": "29323832", "page": 0, "status": 200, "seconds": 1.065, "bytes": 111930, "items": 1, "error": null, "at": "2026-12-07T14:40:46Z"}
+{"vendor": "openwebninja", "job": "get", "target": "29490019", "page": 0, "status": 200, "seconds": 1.215, "bytes": 190396, "items": 1, "error": null, "at": "2026-12-07T14:40:46Z"}
+{"vendor": "hasdata", "job": "get", "target": "29425809", "page": 0, "status": 403, "seconds": 0.535, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:46Z"}
+{"vendor": "hasdata", "job": "get", "target": "80127469", "page": 0, "status": 403, "seconds": 0.571, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:47Z"}
+{"vendor": "realtyapi", "job": "get", "target": "445752337", "page": 0, "status": 200, "seconds": 0.967, "bytes": 108006, "items": 1, "error": null, "at": "2026-12-07T14:40:47Z"}
+{"vendor": "lobstr", "job": "get", "target": "80127469", "page": 0, "status": 200, "seconds": 1.964, "bytes": 21855, "items": 1, "error": null, "at": "2026-12-07T14:40:47Z"}
+{"vendor": "hasdata", "job": "get", "target": "442024655", "page": 0, "status": 403, "seconds": 0.6, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:47Z"}
+{"vendor": "realtyapi", "job": "get", "target": "305429454", "page": 0, "status": 200, "seconds": 0.947, "bytes": 104235, "items": 1, "error": null, "at": "2026-12-07T14:40:48Z"}
+{"vendor": "hasdata", "job": "get", "target": "119625622", "page": 0, "status": 403, "seconds": 0.571, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:48Z"}
+{"vendor": "openwebninja", "job": "get", "target": "28594164", "page": 0, "status": 200, "seconds": 2.105, "bytes": 228494, "items": 1, "error": null, "at": "2026-12-07T14:40:48Z"}
+{"vendor": "hasdata", "job": "get", "target": "29490019", "page": 0, "status": 403, "seconds": 0.552, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:49Z"}
+{"vendor": "lobstr", "job": "get", "target": "442024655", "page": 0, "status": 200, "seconds": 1.686, "bytes": 16410, "items": 1, "error": null, "at": "2026-12-07T14:40:49Z"}
+{"vendor": "realtyapi", "job": "get", "target": "29421414", "page": 0, "status": 200, "seconds": 1.008, "bytes": 106459, "items": 1, "error": null, "at": "2026-12-07T14:40:49Z"}
+{"vendor": "hasdata", "job": "get", "target": "28594164", "page": 0, "status": 403, "seconds": 0.601, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:49Z"}
+{"vendor": "openwebninja", "job": "get", "target": "29359181", "page": 0, "status": 200, "seconds": 1.187, "bytes": 225156, "items": 1, "error": null, "at": "2026-12-07T14:40:50Z"}
+{"vendor": "hasdata", "job": "get", "target": "29359181", "page": 0, "status": 403, "seconds": 0.521, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:50Z"}
+{"vendor": "lobstr", "job": "get", "target": "119625622", "page": 0, "status": 200, "seconds": 1.433, "bytes": 23534, "items": 1, "error": null, "at": "2026-12-07T14:40:50Z"}
+{"vendor": "hasdata", "job": "get", "target": "29491233", "page": 0, "status": 403, "seconds": 0.542, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:50Z"}
+{"vendor": "openwebninja", "job": "get", "target": "29491233", "page": 0, "status": 200, "seconds": 1.221, "bytes": 232296, "items": 1, "error": null, "at": "2026-12-07T14:40:51Z"}
+{"vendor": "hasdata", "job": "get", "target": "29323832", "page": 0, "status": 403, "seconds": 0.53, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:51Z"}
+{"vendor": "hasdata", "job": "get", "target": "445752337", "page": 0, "status": 403, "seconds": 0.568, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:51Z"}
+{"vendor": "lobstr", "job": "get", "target": "29490019", "page": 0, "status": 200, "seconds": 1.861, "bytes": 16763, "items": 1, "error": null, "at": "2026-12-07T14:40:52Z"}
+{"vendor": "hasdata", "job": "get", "target": "305429454", "page": 0, "status": 403, "seconds": 0.639, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:52Z"}
+{"vendor": "openwebninja", "job": "get", "target": "29323832", "page": 0, "status": 200, "seconds": 1.409, "bytes": 232270, "items": 1, "error": null, "at": "2026-12-07T14:40:52Z"}
+{"vendor": "brightdata", "job": "get", "target": "125901499", "page": 0, "status": 200, "seconds": 24.076, "bytes": 92617, "items": 1, "error": null, "at": "2026-12-07T14:40:53Z"}
+{"vendor": "hasdata", "job": "get", "target": "29421414", "page": 0, "status": 403, "seconds": 0.548, "bytes": 172, "items": 0, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-07T14:40:53Z"}
+{"vendor": "openwebninja", "job": "get", "target": "445752337", "page": 0, "status": 200, "seconds": 1.149, "bytes": 197860, "items": 1, "error": null, "at": "2026-12-07T14:40:53Z"}
+{"vendor": "lobstr", "job": "get", "target": "28594164", "page": 0, "status": 200, "seconds": 2.11, "bytes": 24786, "items": 1, "error": null, "at": "2026-12-07T14:40:54Z"}
+{"vendor": "openwebninja", "job": "get", "target": "305429454", "page": 0, "status": 200, "seconds": 1.25, "bytes": 194019, "items": 1, "error": null, "at": "2026-12-07T14:40:55Z"}
+{"vendor": "lobstr", "job": "get", "target": "29359181", "page": 0, "status": 200, "seconds": 1.635, "bytes": 30368, "items": 1, "error": null, "at": "2026-12-07T14:40:56Z"}
+{"vendor": "openwebninja", "job": "get", "target": "29421414", "page": 0, "status": 200, "seconds": 1.247, "bytes": 197267, "items": 1, "error": null, "at": "2026-12-07T14:40:56Z"}
+{"vendor": "lobstr", "job": "get", "target": "29491233", "page": 0, "status": 200, "seconds": 1.806, "bytes": 22188, "items": 1, "error": null, "at": "2026-12-07T14:40:58Z"}
+{"vendor": "lobstr", "job": "get", "target": "29323832", "page": 0, "status": 200, "seconds": 1.81, "bytes": 22752, "items": 1, "error": null, "at": "2026-12-07T14:40:59Z"}
+{"vendor": "lobstr", "job": "get", "target": "445752337", "page": 0, "status": 200, "seconds": 2.082, "bytes": 18935, "items": 1, "error": null, "at": "2026-12-07T14:41:01Z"}
+{"vendor": "lobstr", "job": "get", "target": "305429454", "page": 0, "status": 200, "seconds": 2.299, "bytes": 19077, "items": 1, "error": null, "at": "2026-12-07T14:41:04Z"}
+{"vendor": "lobstr", "job": "get", "target": "29421414", "page": 0, "status": 200, "seconds": 1.627, "bytes": 25210, "items": 1, "error": null, "at": "2026-12-07T14:41:05Z"}
+{"vendor": "zillapi", "job": "get", "target": "29434579", "page": 0, "status": 200, "seconds": 30.051, "bytes": 133173, "items": 1, "error": null, "at": "2026-12-07T14:41:11Z"}
+{"vendor": "zillapi", "job": "get", "target": "58299358", "page": 0, "status": 200, "seconds": 7.705, "bytes": 154183, "items": 1, "error": null, "at": "2026-12-07T14:41:19Z"}
+{"vendor": "apify", "job": "get", "target": "58299358", "page": 0, "status": 201, "seconds": 37.069, "bytes": 120657, "items": 1, "error": null, "at": "2026-12-07T14:41:22Z"}
+{"vendor": "zillapi", "job": "get", "target": "29461521", "page": 0, "status": 200, "seconds": 10.108, "bytes": 189915, "items": 1, "error": null, "at": "2026-12-07T14:41:29Z"}
+{"vendor": "apify", "job": "get", "target": "29461521", "page": 0, "status": 201, "seconds": 8.523, "bytes": 137100, "items": 1, "error": null, "at": "2026-12-07T14:41:31Z"}
+{"vendor": "zillapi", "job": "get", "target": "70346078", "page": 0, "status": 200, "seconds": 8.667, "bytes": 144071, "items": 1, "error": null, "at": "2026-12-07T14:41:38Z"}
+{"vendor": "apify", "job": "get", "target": "70346078", "page": 0, "status": 201, "seconds": 8.913, "bytes": 116157, "items": 1, "error": null, "at": "2026-12-07T14:41:40Z"}
+{"vendor": "apify", "job": "get", "target": "251032847", "page": 0, "status": 201, "seconds": 9.433, "bytes": 111822, "items": 1, "error": null, "at": "2026-12-07T14:41:49Z"}
+{"vendor": "zillapi", "job": "get", "target": "251032847", "page": 0, "status": 504, "seconds": 61.296, "bytes": 210, "items": 0, "error": "{\"error\": {\"code\": \"lookup_timeout\", \"message\": \"The lookup took too long. Please retry. For bulk requests use POST /v1/properties/batch instead \\u2014 sync calls have a 60s ceiling.\", \"request_id\": \"a6644ad6b952c7df\"}}", "at": "2026-12-07T14:42:39Z"}
+{"vendor": "zillapi", "job": "get", "target": "111969970", "page": 0, "status": 200, "seconds": 10.721, "bytes": 155723, "items": 1, "error": null, "at": "2026-12-07T14:42:50Z"}
+{"vendor": "zillapi", "job": "get", "target": "29486382", "page": 0, "status": 200, "seconds": 36.659, "bytes": 99312, "items": 1, "error": null, "at": "2026-12-07T14:43:26Z"}
+{"vendor": "brightdata", "job": "get", "target": "29434579", "page": 0, "status": 200, "seconds": 187.155, "bytes": 75060, "items": 1, "error": null, "at": "2026-12-07T14:44:00Z"}
+{"vendor": "openwebninja", "job": "sold", "target": "miami", "page": 0, "status": 200, "seconds": 1.965, "bytes": 127473, "items": 41, "error": null, "at": "2026-12-07T14:44:18Z"}
+{"vendor": "realtyapi", "job": "sold", "target": "miami", "page": 0, "status": 200, "seconds": 2.177, "bytes": 1174490, "items": 200, "error": null, "at": "2026-12-07T14:44:19Z"}
+{"vendor": "lobstr", "job": "sold", "target": "miami", "page": 0, "status": 200, "seconds": 2.695, "bytes": 83728, "items": 41, "error": null, "at": "2026-12-07T14:44:19Z"}
+{"vendor": "zillapi", "job": "get", "target": "29425809", "page": 0, "status": 504, "seconds": 61.161, "bytes": 210, "items": 0, "error": "{\"error\": {\"code\": \"lookup_timeout\", \"message\": \"The lookup took too long. Please retry. For bulk requests use POST /v1/properties/batch instead \\u2014 sync calls have a 60s ceiling.\", \"request_id\": \"a6644d7df992c806\"}}", "at": "2026-12-07T14:44:28Z"}
+{"vendor": "zillapi", "job": "get", "target": "80127469", "page": 0, "status": 200, "seconds": 9.929, "bytes": 171773, "items": 1, "error": null, "at": "2026-12-07T14:44:37Z"}
+{"vendor": "zillapi", "job": "get", "target": "442024655", "page": 0, "status": 200, "seconds": 20.282, "bytes": 135119, "items": 1, "error": null, "at": "2026-12-07T14:44:58Z"}
+{"vendor": "zillapi", "job": "get", "target": "119625622", "page": 0, "status": 200, "seconds": 11.191, "bytes": 183973, "items": 1, "error": null, "at": "2026-12-07T14:45:09Z"}
+{"vendor": "zillapi", "job": "get", "target": "29490019", "page": 0, "status": 200, "seconds": 6.859, "bytes": 150950, "items": 1, "error": null, "at": "2026-12-07T14:45:16Z"}
+{"vendor": "zillapi", "job": "get", "target": "28594164", "page": 0, "status": 200, "seconds": 8.953, "bytes": 184096, "items": 1, "error": null, "at": "2026-12-07T14:45:25Z"}
+{"vendor": "zillapi", "job": "get", "target": "29359181", "page": 0, "status": 200, "seconds": 37.968, "bytes": 178888, "items": 1, "error": null, "at": "2026-12-07T14:46:03Z"}
+{"vendor": "zillapi", "job": "get", "target": "29491233", "page": 0, "status": 200, "seconds": 7.152, "bytes": 186363, "items": 1, "error": null, "at": "2026-12-07T14:46:10Z"}
+{"vendor": "zillapi", "job": "get", "target": "29323832", "page": 0, "status": 200, "seconds": 6.707, "bytes": 186008, "items": 1, "error": null, "at": "2026-12-07T14:46:17Z"}
+{"vendor": "zillapi", "job": "get", "target": "445752337", "page": 0, "status": 200, "seconds": 10.418, "bytes": 153710, "items": 1, "error": null, "at": "2026-12-07T14:46:27Z"}
+{"vendor": "zillapi", "job": "get", "target": "305429454", "page": 0, "status": 200, "seconds": 7.554, "bytes": 153143, "items": 1, "error": null, "at": "2026-12-07T14:46:35Z"}
+{"vendor": "zillapi", "job": "get", "target": "29421414", "page": 0, "status": 200, "seconds": 6.056, "bytes": 156160, "items": 1, "error": null, "at": "2026-12-07T14:46:41Z"}
+{"vendor": "apify", "job": "get", "target": "111969970", "page": 0, "status": 408, "seconds": 300.833, "bytes": 141, "items": 0, "error": "{\"error\": {\"type\": \"run-timeout-exceeded\", \"message\": \"Actor run exceeded the timeout of 300 seconds for this API endpoint\"}}", "at": "2026-12-07T14:46:50Z"}
+{"vendor": "apify", "job": "get", "target": "29486382", "page": 0, "status": 201, "seconds": 39.119, "bytes": 92436, "items": 1, "error": null, "at": "2026-12-07T14:47:29Z"}
+{"vendor": "apify", "job": "get", "target": "29425809", "page": 0, "status": 201, "seconds": 8.751, "bytes": 123683, "items": 1, "error": null, "at": "2026-12-07T14:47:38Z"}
+{"vendor": "apify", "job": "get", "target": "80127469", "page": 0, "status": 201, "seconds": 52.733, "bytes": 128297, "items": 1, "error": null, "at": "2026-12-07T14:48:31Z"}
+{"vendor": "apify", "job": "get", "target": "442024655", "page": 0, "status": 201, "seconds": 11.219, "bytes": 110037, "items": 1, "error": null, "at": "2026-12-07T14:48:42Z"}
+{"vendor": "apify", "job": "get", "target": "119625622", "page": 0, "status": 201, "seconds": 10.126, "bytes": 133876, "items": 1, "error": null, "at": "2026-12-07T14:48:52Z"}
+{"vendor": "apify", "job": "get", "target": "29490019", "page": 0, "status": 201, "seconds": 11.656, "bytes": 118039, "items": 1, "error": null, "at": "2026-12-07T14:49:04Z"}
+{"vendor": "apify", "job": "get", "target": "28594164", "page": 0, "status": 201, "seconds": 37.784, "bytes": 134859, "items": 1, "error": null, "at": "2026-12-07T14:49:42Z"}
+{"vendor": "brightdata", "job": "search", "target": "austin", "page": 0, "status": 200, "seconds": 678.013, "bytes": 7021598, "items": 79, "error": null, "at": "2026-12-07T14:49:55Z"}
+{"vendor": "apify", "job": "get", "target": "29359181", "page": 0, "status": 201, "seconds": 17.78, "bytes": 136260, "items": 1, "error": null, "at": "2026-12-07T14:49:59Z"}
+{"vendor": "apify", "job": "get", "target": "29491233", "page": 0, "status": 201, "seconds": 40.906, "bytes": 134803, "items": 1, "error": null, "at": "2026-12-07T14:50:40Z"}
+{"vendor": "brightdata", "job": "get", "target": "58299358", "page": 0, "status": 200, "seconds": 408.174, "bytes": 87383, "items": 1, "error": null, "at": "2026-12-07T14:50:48Z"}
+{"vendor": "apify", "job": "get", "target": "29323832", "page": 0, "status": 201, "seconds": 9.843, "bytes": 134811, "items": 1, "error": null, "at": "2026-12-07T14:50:50Z"}
+{"vendor": "apify", "job": "get", "target": "445752337", "page": 0, "status": 201, "seconds": 10.023, "bytes": 119367, "items": 1, "error": null, "at": "2026-12-07T14:51:00Z"}
+{"vendor": "apify", "job": "get", "target": "305429454", "page": 0, "status": 201, "seconds": 41.724, "bytes": 118077, "items": 1, "error": null, "at": "2026-12-07T14:51:42Z"}
+{"vendor": "apify", "job": "get", "target": "29421414", "page": 0, "status": 201, "seconds": 21.053, "bytes": 122044, "items": 1, "error": null, "at": "2026-12-07T14:52:03Z"}
+{"vendor": "brightdata", "job": "get", "target": "29461521", "page": 0, "status": 200, "seconds": 156.109, "bytes": 101990, "items": 1, "error": null, "at": "2026-12-07T14:53:24Z"}
+{"vendor": "brightdata", "job": "get", "target": "70346078", "page": 0, "status": 200, "seconds": 106.883, "bytes": 82278, "items": 1, "error": null, "at": "2026-12-07T14:58:33Z"}
+{"vendor": "brightdata", "job": "get", "target": "251032847", "page": 0, "status": 200, "seconds": 145.694, "bytes": 74063, "items": 1, "error": null, "at": "2026-12-07T15:17:50Z"}
+{"vendor": "zillapi", "job": "sold", "target": "miami", "page": 0, "status": 200, "seconds": 8.021, "bytes": 70327, "items": 20, "error": null, "at": "2026-12-07T15:26:32Z"}
+{"vendor": "apify", "job": "sold", "target": "miami", "page": 0, "status": 201, "seconds": 9.352, "bytes": 48592, "items": 20, "error": null, "at": "2026-12-07T15:26:34Z"}
+{"vendor": "brightdata", "job": "get", "target": "111969970", "page": 0, "status": null, "seconds": 376.083, "bytes": 0, "items": 0, "error": "ReadError: [Errno 54] Connection reset by peer", "at": "2026-12-07T15:31:07Z"}
+{"vendor": "brightdata", "job": "get", "target": "29486382", "page": 0, "status": 200, "seconds": 178.709, "bytes": 58301, "items": 1, "error": null, "at": "2026-12-07T15:34:06Z"}
+{"vendor": "brightdata", "job": "get", "target": "29425809", "page": 0, "status": 200, "seconds": 526.408, "bytes": 100285, "items": 1, "error": null, "at": "2026-12-07T15:42:52Z"}
+{"vendor": "brightdata", "job": "get", "target": "80127469", "page": 0, "status": 200, "seconds": 82.569, "bytes": 91654, "items": 1, "error": null, "at": "2026-12-07T15:44:15Z"}
+{"vendor": "brightdata", "job": "get", "target": "442024655", "page": 0, "status": 200, "seconds": 261.804, "bytes": 80751, "items": 1, "error": null, "at": "2026-12-07T15:48:36Z"}
+{"vendor": "brightdata", "job": "get", "target": "119625622", "page": 0, "status": 200, "seconds": 314.536, "bytes": 117693, "items": 1, "error": null, "at": "2026-12-07T15:53:51Z"}
+{"vendor": "brightdata", "job": "get", "target": "29490019", "page": 0, "status": 200, "seconds": 155.811, "bytes": 83051, "items": 1, "error": null, "at": "2026-12-07T15:56:27Z"}
+{"vendor": "brightdata", "job": "get", "target": "28594164", "page": 0, "status": 200, "seconds": 379.981, "bytes": 100698, "items": 1, "error": null, "at": "2026-12-07T16:02:47Z"}
+{"vendor": "brightdata", "job": "get", "target": "29359181", "page": 0, "status": 200, "seconds": 135.061, "bytes": 110762, "items": 1, "error": null, "at": "2026-12-07T16:05:02Z"}

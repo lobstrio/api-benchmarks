@@ -8,6 +8,7 @@ its method, its code, its inputs and its measures (raw answers stay private: the
 |---|---|---|---|
 | [google-maps](google-maps/) | 1 December 2026 | 12, Google Places API (New) included | 4 searches, 20 places, their reviews and photos |
 | [yelp](yelp/) | 6 December 2026 | 9, Yelp Places API included | a search, 20 businesses, every review of one business |
+| [zillow](zillow/) | 7 December 2026 | 7 (Zillow's own APIs are invite only) | a search, 20 homes, a page of sold homes |
 
 The Google Maps test lived at `lobstrio/google-maps-apis-comparison-benchmark` until 6 December 2026; GitHub sends
 that address here.

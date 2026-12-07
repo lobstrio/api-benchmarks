@@ -1,0 +1,163 @@
+{
+ "apify": {
+  "calls": 1,
+  "answered": 1,
+  "homes": 80,
+  "counted": 80,
+  "median_seconds": 8.5,
+  "total_seconds": 8.5,
+  "kb_per_home": 5.4,
+  "fields": {
+   "price": 80,
+   "Zestimate": 19,
+   "rent Zestimate": 20,
+   "beds": 80,
+   "living area": 80,
+   "ZIP code": 80,
+   "coordinates": 80,
+   "photos": 80,
+   "days on Zillow": 80,
+   "brokerage": 74,
+   "open house": 5,
+   "tax assessed value": 75
+  }
+ },
+ "brightdata": {
+  "calls": 1,
+  "answered": 1,
+  "homes": 79,
+  "counted": 79,
+  "median_seconds": 678.0,
+  "total_seconds": 678.0,
+  "kb_per_home": 88.9,
+  "fields": {
+   "price": 79,
+   "Zestimate": 15,
+   "rent Zestimate": 18,
+   "beds": 78,
+   "living area": 79,
+   "ZIP code": 79,
+   "coordinates": 79,
+   "photos": 79,
+   "days on Zillow": 63,
+   "brokerage": 15,
+   "open house": 0,
+   "tax assessed value": 66
+  }
+ },
+ "hasdata": {
+  "calls": 2,
+  "answered": 2,
+  "homes": 82,
+  "counted": 80,
+  "median_seconds": 3.3,
+  "total_seconds": 6.6,
+  "kb_per_home": 2.7,
+  "fields": {
+   "price": 79,
+   "Zestimate": 25,
+   "rent Zestimate": 34,
+   "beds": 78,
+   "living area": 78,
+   "ZIP code": 80,
+   "coordinates": 80,
+   "photos": 80,
+   "days on Zillow": 58,
+   "brokerage": 47,
+   "open house": 3,
+   "tax assessed value": 0
+  }
+ },
+ "lobstr": {
+  "calls": 2,
+  "answered": 2,
+  "homes": 82,
+  "counted": 80,
+  "median_seconds": 2.7,
+  "total_seconds": 5.4,
+  "kb_per_home": 4.0,
+  "fields": {
+   "price": 80,
+   "Zestimate": 15,
+   "rent Zestimate": 17,
+   "beds": 80,
+   "living area": 80,
+   "ZIP code": 80,
+   "coordinates": 80,
+   "photos": 80,
+   "days on Zillow": 80,
+   "brokerage": 74,
+   "open house": 6,
+   "tax assessed value": 72
+  }
+ },
+ "openwebninja": {
+  "calls": 2,
+  "answered": 2,
+  "homes": 82,
+  "counted": 80,
+  "median_seconds": 1.7,
+  "total_seconds": 3.4,
+  "kb_per_home": 4.3,
+  "fields": {
+   "price": 80,
+   "Zestimate": 15,
+   "rent Zestimate": 17,
+   "beds": 80,
+   "living area": 80,
+   "ZIP code": 80,
+   "coordinates": 80,
+   "photos": 80,
+   "days on Zillow": 80,
+   "brokerage": 74,
+   "open house": 6,
+   "tax assessed value": 72
+  }
+ },
+ "realtyapi": {
+  "calls": 1,
+  "answered": 1,
+  "homes": 200,
+  "counted": 80,
+  "median_seconds": 1.9,
+  "total_seconds": 1.9,
+  "kb_per_home": 7.5,
+  "fields": {
+   "price": 80,
+   "Zestimate": 12,
+   "rent Zestimate": 14,
+   "beds": 80,
+   "living area": 80,
+   "ZIP code": 80,
+   "coordinates": 80,
+   "photos": 80,
+   "days on Zillow": 80,
+   "brokerage": 77,
+   "open house": 6,
+   "tax assessed value": 72
+  }
+ },
+ "zillapi": {
+  "calls": 1,
+  "answered": 1,
+  "homes": 50,
+  "counted": 50,
+  "median_seconds": 11.3,
+  "total_seconds": 11.3,
+  "kb_per_home": 11.2,
+  "fields": {
+   "price": 50,
+   "Zestimate": 10,
+   "rent Zestimate": 13,
+   "beds": 50,
+   "living area": 50,
+   "ZIP code": 50,
+   "coordinates": 50,
+   "photos": 50,
+   "days on Zillow": 50,
+   "brokerage": 45,
+   "open house": 6,
+   "tax assessed value": 45
+  }
+ }
+}
