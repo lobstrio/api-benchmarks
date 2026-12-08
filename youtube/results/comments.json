@@ -1,0 +1,86 @@
+{
+ "google": {
+  "comments": 20,
+  "calls": 1,
+  "seconds": 1.1,
+  "fields": {
+   "text": 20,
+   "author": 20,
+   "likes": 20,
+   "replies": 20,
+   "date": 20
+  }
+ },
+ "lobstr": {
+  "comments": 20,
+  "calls": 1,
+  "seconds": 2.3,
+  "fields": {
+   "text": 20,
+   "author": 20,
+   "likes": 20,
+   "replies": 20,
+   "date": 20
+  }
+ },
+ "serpapi": {
+  "comments": 20,
+  "calls": 2,
+  "seconds": 2.5,
+  "fields": {
+   "text": 20,
+   "author": 20,
+   "likes": 17,
+   "replies": 17,
+   "date": 20
+  }
+ },
+ "searchapi": {
+  "comments": 20,
+  "calls": 1,
+  "seconds": 3.7,
+  "fields": {
+   "text": 20,
+   "author": 20,
+   "likes": 20,
+   "replies": 18,
+   "date": 20
+  }
+ },
+ "scrapecreators": {
+  "comments": 20,
+  "calls": 1,
+  "seconds": 4.6,
+  "fields": {
+   "text": 20,
+   "author": 20,
+   "likes": 20,
+   "replies": 20,
+   "date": 20
+  }
+ },
+ "apify": {
+  "comments": 20,
+  "calls": 1,
+  "seconds": 64.3,
+  "fields": {
+   "text": 20,
+   "author": 20,
+   "likes": 20,
+   "replies": 20,
+   "date": 20
+  }
+ },
+ "brightdata": {
+  "comments": 1740,
+  "calls": 1,
+  "seconds": 192.3,
+  "fields": {
+   "text": 1740,
+   "author": 1740,
+   "likes": 1740,
+   "replies": 1740,
+   "date": 1740
+  }
+ }
+}

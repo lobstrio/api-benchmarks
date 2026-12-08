@@ -1,0 +1,56 @@
+{
+ "google": {
+  "status": 200,
+  "seconds": 0.792,
+  "videos": 20,
+  "in_the_20": 13
+ },
+ "lobstr": {
+  "status": 200,
+  "seconds": 3.778,
+  "videos": 20,
+  "in_the_20": 18
+ },
+ "serpapi": {
+  "status": 200,
+  "seconds": 4.352,
+  "videos": 15,
+  "in_the_20": 14
+ },
+ "searchapi": {
+  "status": 200,
+  "seconds": 2.363,
+  "videos": 20,
+  "in_the_20": 16
+ },
+ "supadata": {
+  "status": 200,
+  "seconds": 3.147,
+  "videos": 19,
+  "in_the_20": 16
+ },
+ "transcriptapi": {
+  "status": 200,
+  "seconds": 4.984,
+  "videos": 20,
+  "in_the_20": 13
+ },
+ "scrapecreators": {
+  "status": 200,
+  "seconds": 3.79,
+  "videos": 20,
+  "in_the_20": 16
+ },
+ "apify": {
+  "status": 201,
+  "seconds": 81.254,
+  "videos": 20,
+  "in_the_20": 16
+ },
+ "brightdata": {
+  "status": 200,
+  "seconds": 38.56,
+  "videos": 20,
+  "in_the_20": 16
+ }
+}
