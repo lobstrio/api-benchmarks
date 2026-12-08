@@ -1,4 +1,4 @@
-# Results, 6 December 2026
+# Results, 6 December 2026 (lobstr.io's search: 8 December 2026, after it moved to 20 businesses a page)
 
 ## Search: "pizza" in Brooklyn, NY, first 50 organic results
 
@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|
 | Apify | 1 | 7.5 | 50 | 0 | 20 |
 | HasData | 5 | 18.3 | 50 | 14 | 18 |
-| lobstr.io | 5 | 37.1 | 50 | 10 | 19 |
+| lobstr.io | 3 | 23.2 | 50 | 4 | 18 |
 | Outscraper | 1 | 811.9 | 50 | 0 | 18 |
 | SearchApi | 1 | 4.1 | 50 | 2 | 20 |
 | SerpApi | 4 | 9.3 | 25 | 0 | 17 |

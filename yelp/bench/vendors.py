@@ -226,8 +226,8 @@ class brightdata:
                                                              "sort_by": "DATE_DESC"}]) if n == 0 else None
 
 
-# lobstr.io: api.lobstr.io/v2 (yelp/businesses/search 5 credits a page of 10, businesses/get 1, reviews/list 1 a page
-# of 49), following `next`.
+# lobstr.io: api.lobstr.io/v2 (yelp/businesses/search 1 credit a page of 20 since 8 December 2026, 5 a page of 10
+# before; businesses/get 1, reviews/list 1 a page of 49), following `next`.
 class lobstr:
     def _run(body):
         return call("POST", "https://api.lobstr.io/v2/run", headers={"Authorization": f"Bearer {env()['LOBSTR_API_KEY']}"},

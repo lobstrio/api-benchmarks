@@ -231,3 +231,6 @@
 {"vendor": "brightdata", "job": "get", "target": "l-and-b-spumoni-gardens-brooklyn", "page": 0, "status": 200, "seconds": 303.189, "bytes": 268, "items": 1, "error": null}
 {"vendor": "brightdata", "job": "get", "target": "lucali-brooklyn-3", "page": 0, "status": 200, "seconds": 838.651, "bytes": 253, "items": 1, "error": null}
 {"vendor": "brightdata", "job": "reviews", "target": "brooklyn-dop-brooklyn-2", "page": 0, "status": 200, "seconds": 208.765, "bytes": 370, "items": 0, "error": null}
+{"vendor": "lobstr", "job": "search", "target": "pizza-brooklyn", "page": 0, "status": 200, "seconds": 8.483, "bytes": 58002, "items": 24, "error": null}
+{"vendor": "lobstr", "job": "search", "target": "pizza-brooklyn", "page": 1, "status": 200, "seconds": 7.482, "bytes": 48063, "items": 20, "error": null}
+{"vendor": "lobstr", "job": "search", "target": "pizza-brooklyn", "page": 2, "status": 200, "seconds": 7.193, "bytes": 48083, "items": 20, "error": null}

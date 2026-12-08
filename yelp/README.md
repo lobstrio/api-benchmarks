@@ -44,7 +44,11 @@ each API returned that day, not as a score.
 - Bright Data: each business by its page answered "Block was detected" (detect_block) after 4 to 14 minutes; stopped
   after 4. Its reviews answered "Peer blocked" after 209 s.
 - Sponsored results: HasData (14 over five pages) and SearchApi (2 on its single page) return them apart, in an `ads`
-  list; lobstr.io (10) marks them in its results, with where each was shown, its slot and its campaign.
+  list; lobstr.io (4, on its first page: 3 above the list, 1 below) marks them in its results, with where each was
+  shown, its slot and its campaign.
+- lobstr.io's search, run again on 8 December 2026: yelp/businesses/search 2.1.0 gives 20 businesses a page at 1
+  credit (10 a page at 5 credits on 6 December). 3 calls of 7 to 8.5 seconds for 60 organic results; 18 of the 20
+  businesses picked on 6 December in its first 50 (19 then). Its 6 December row is kept in `results/calls.jsonl`.
 - Left out: Scrapingdog and ScrapeBadger (no credits left on our accounts, search only), Piloterr (our account
   suspended). Their adapters stay in `bench/vendors.py`.
 

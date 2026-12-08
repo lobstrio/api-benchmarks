@@ -16,7 +16,7 @@ def table(head, rows):
 if __name__ == "__main__":
     R = ROOT / "results"
     s, g, r = (json.loads((R / f).read_text()) for f in ("search.json", "get.json", "reviews.json"))
-    md = ["# Results, 6 December 2026", "", "## Search: \"pizza\" in Brooklyn, NY, first 50 organic results", ""]
+    md = ["# Results, 6 December 2026 (lobstr.io's search: 8 December 2026, after it moved to 20 businesses a page)", "", "## Search: \"pizza\" in Brooklyn, NY, first 50 organic results", ""]
     md.append(table(["API", "calls", "seconds", "organic", "sponsored", "of the 20 businesses"],
                     [[NAMES[v], x["calls"], x["seconds"], x["organic"], x["sponsored"], x["found_of_20"]] for v, x in s.items()]))
     md += ["", "## 20 businesses: answered, median seconds, and how many of them hold each field", ""]

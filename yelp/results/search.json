@@ -24,18 +24,16 @@
   "found_of_20": 18
  },
  "lobstr": {
-  "calls": 5,
+  "calls": 3,
   "statuses": [
-   200,
-   200,
    200,
    200,
    200
   ],
-  "seconds": 37.1,
+  "seconds": 23.2,
   "organic": 50,
-  "sponsored": 10,
-  "found_of_20": 19
+  "sponsored": 4,
+  "found_of_20": 18
  },
  "outscraper": {
   "calls": 1,
