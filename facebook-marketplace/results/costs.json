@@ -1,0 +1,82 @@
+{
+ "lobstr": {
+  "plan": "Starter, $2 per 1,000 credits; 1 credit a call",
+  "listings_per_call": 24.0,
+  "pages_read": 3,
+  "searched": 0.08,
+  "read_whole": 2.0,
+  "sellers": 2.0
+ },
+ "apify": {
+  "plan": "Starter $19/mo; $0.005 a listing, $0.005 more with details",
+  "listings_per_call": 24,
+  "pages_read": 1,
+  "searched": 5.0,
+  "read_whole": 10.0,
+  "sellers": null
+ },
+ "apify_cc": {
+  "plan": "any plan; $0.0005 a listing, $0.001 more with details",
+  "listings_per_call": 25,
+  "pages_read": 1,
+  "searched": 1.5,
+  "read_whole": 1.5,
+  "sellers": null
+ },
+ "brightdata": {
+  "plan": "pay as you go, $1.50 per 1,000 records",
+  "listings_per_call": 24,
+  "pages_read": 1,
+  "searched": 1.5,
+  "read_whole": 1.5,
+  "sellers": null
+ },
+ "scrapecreators": {
+  "plan": "Freelance $47 for 25,000 credits; 1 credit a call",
+  "listings_per_call": 19.3,
+  "pages_read": 3,
+  "searched": 0.1,
+  "read_whole": 1.88,
+  "sellers": null
+ },
+ "sociavault": {
+  "plan": "Starter $29 for 6,000 credits; 1 credit a call",
+  "listings_per_call": 19.7,
+  "pages_read": 3,
+  "searched": 0.25,
+  "read_whole": 4.83,
+  "sellers": null
+ },
+ "searchapi": {
+  "plan": "Developer $40/mo for 10,000 searches",
+  "listings_per_call": 20.0,
+  "pages_read": 3,
+  "searched": 0.2,
+  "read_whole": 4.0,
+  "sellers": null
+ },
+ "serpapi": {
+  "plan": "Starter $25/mo for 1,000 searches",
+  "listings_per_call": 22.7,
+  "pages_read": 3,
+  "searched": 1.1,
+  "read_whole": null,
+  "sellers": null
+ },
+ "socialapis": {
+  "plan": "Pro $4.99/mo for 1,500 credits; 1 credit a call",
+  "listings_per_call": 15.3,
+  "pages_read": 3,
+  "searched": 0.22,
+  "read_whole": 3.33,
+  "sellers": 3.33
+ },
+ "captapi": {
+  "plan": "Basic $9/mo for 2,000 credits; 2 credits a call",
+  "listings_per_call": 14.0,
+  "pages_read": 1,
+  "searched": 0.64,
+  "read_whole": 9.0,
+  "sellers": null
+ }
+}

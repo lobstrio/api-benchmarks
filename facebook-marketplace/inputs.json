@@ -1,0 +1,11 @@
+{
+ "search": {
+  "query": "honda civic",
+  "url": "https://www.facebook.com/marketplace/nyc/search/?query=honda%20civic",
+  "slug": "nyc",
+  "lat": 40.7128,
+  "lng": -74.006,
+  "city": "New York, NY",
+  "place": "New York, New York, United States"
+ }
+}

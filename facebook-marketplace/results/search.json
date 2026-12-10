@@ -1,0 +1,202 @@
+{
+ "lobstr": {
+  "status": 200,
+  "seconds": 7.245,
+  "listings": 11,
+  "fields": {
+   "link": 11,
+   "title": 11,
+   "price": 11,
+   "city": 11,
+   "date listed": 11,
+   "photo": 11,
+   "seller name": 11,
+   "seller id": 11,
+   "sold or pending": 11,
+   "delivery": 11,
+   "mileage": 10,
+   "category": 11
+  },
+  "fields_held": 12
+ },
+ "apify": {
+  "status": 201,
+  "seconds": 15.089,
+  "listings": 24,
+  "fields": {
+   "link": 24,
+   "title": 24,
+   "price": 24,
+   "city": 24,
+   "date listed": 0,
+   "photo": 24,
+   "seller name": 24,
+   "seller id": 24,
+   "sold or pending": 24,
+   "delivery": 24,
+   "mileage": 20,
+   "category": 24
+  },
+  "fields_held": 11
+ },
+ "apify_cc": {
+  "status": 201,
+  "seconds": 26.441,
+  "listings": 25,
+  "fields": {
+   "link": 25,
+   "title": 25,
+   "price": 25,
+   "city": 25,
+   "date listed": 25,
+   "photo": 25,
+   "seller name": 25,
+   "seller id": 25,
+   "sold or pending": 25,
+   "delivery": 25,
+   "mileage": 25,
+   "category": 25
+  },
+  "fields_held": 12
+ },
+ "brightdata": {
+  "status": 200,
+  "seconds": 434.151,
+  "listings": 24,
+  "fields": {
+   "link": 24,
+   "title": 24,
+   "price": 24,
+   "city": 24,
+   "date listed": 24,
+   "photo": 24,
+   "seller name": 0,
+   "seller id": 24,
+   "sold or pending": 24,
+   "delivery": 0,
+   "mileage": 21,
+   "category": 0
+  },
+  "fields_held": 9
+ },
+ "scrapecreators": {
+  "status": 200,
+  "seconds": 2.698,
+  "listings": 14,
+  "fields": {
+   "link": 14,
+   "title": 14,
+   "price": 14,
+   "city": 14,
+   "date listed": 14,
+   "photo": 14,
+   "seller name": 0,
+   "seller id": 0,
+   "sold or pending": 14,
+   "delivery": 14,
+   "mileage": 13,
+   "category": 14
+  },
+  "fields_held": 10
+ },
+ "sociavault": {
+  "status": 200,
+  "seconds": 3.959,
+  "listings": 14,
+  "fields": {
+   "link": 14,
+   "title": 14,
+   "price": 14,
+   "city": 14,
+   "date listed": 14,
+   "photo": 14,
+   "seller name": 0,
+   "seller id": 0,
+   "sold or pending": 14,
+   "delivery": 14,
+   "mileage": 13,
+   "category": 14
+  },
+  "fields_held": 10
+ },
+ "searchapi": {
+  "status": 200,
+  "seconds": 2.391,
+  "listings": 11,
+  "fields": {
+   "link": 11,
+   "title": 11,
+   "price": 11,
+   "city": 11,
+   "date listed": 11,
+   "photo": 11,
+   "seller name": 0,
+   "seller id": 0,
+   "sold or pending": 11,
+   "delivery": 11,
+   "mileage": 0,
+   "category": 11
+  },
+  "fields_held": 9
+ },
+ "serpapi": {
+  "status": 200,
+  "seconds": 3.745,
+  "listings": 24,
+  "fields": {
+   "link": 24,
+   "title": 24,
+   "price": 24,
+   "city": 24,
+   "date listed": 24,
+   "photo": 24,
+   "seller name": 24,
+   "seller id": 24,
+   "sold or pending": 0,
+   "delivery": 24,
+   "mileage": 24,
+   "category": 24
+  },
+  "fields_held": 11
+ },
+ "socialapis": {
+  "status": 200,
+  "seconds": 10.346,
+  "listings": 14,
+  "fields": {
+   "link": 14,
+   "title": 14,
+   "price": 14,
+   "city": 14,
+   "date listed": 0,
+   "photo": 14,
+   "seller name": 14,
+   "seller id": 14,
+   "sold or pending": 14,
+   "delivery": 14,
+   "mileage": 13,
+   "category": 14
+  },
+  "fields_held": 11
+ },
+ "captapi": {
+  "status": 200,
+  "seconds": 6.049,
+  "listings": 11,
+  "fields": {
+   "link": 11,
+   "title": 11,
+   "price": 11,
+   "city": 11,
+   "date listed": 11,
+   "photo": 11,
+   "seller name": 11,
+   "seller id": 11,
+   "sold or pending": 11,
+   "delivery": 11,
+   "mileage": 0,
+   "category": 11
+  },
+  "fields_held": 11
+ }
+}
