@@ -3,7 +3,7 @@
 Run by lobstr.io, which sells Pinterest data itself. This is not an independent benchmark: it is a small, open test,
 so that anyone can check it or run it again with their own keys.
 
-**Who**: 10 APIs that read Pinterest: lobstr.io, Apify (two actors: `epctex/pinterest-scraper`, the most used, and
+**Who**: 9 APIs that read Pinterest: lobstr.io, Apify (two actors: `epctex/pinterest-scraper`, the most used, and
 `silentflow/pinterest-scraper-ppr`, first on Google for "pinterest scraper api"), Bright Data, ScrapeCreators,
 SociaVault, SearchApi, SerpApi, CaptAPI and RapidAPI's most subscribed Pinterest API ("Pinterest Scraper" by Premium
 API); lobstr.io called through its public API like the others. Pinterest's own API (v5) reads the pins of the account

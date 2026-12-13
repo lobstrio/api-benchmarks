@@ -11,7 +11,7 @@ its method, its code, its inputs and its measures (raw answers stay private: the
 | [zillow](zillow/) | 7 December 2026 | 7 (Zillow's own APIs are invite only) | a search, 20 homes, a page of sold homes |
 | [youtube](youtube/) | 8 December 2026 | 9, YouTube Data API v3 included | a search, 20 videos, their transcripts, a page of comments |
 | [facebook-marketplace](facebook-marketplace/) | 10 December 2026 | 9 (Meta has no public API to read Marketplace) | a search, 3 pages, 20 listings, their sellers |
-| [pinterest](pinterest/) | 13 December 2026 | 10 (Pinterest's own API reads your own pins) | a search, 3 pages, 20 pins, their images, the Less AI filter |
+| [pinterest](pinterest/) | 13 December 2026 | 9 (Pinterest's own API reads your own pins) | a search, 3 pages, 20 pins, their images, the Less AI filter |
 
 The Google Maps test lived at `lobstrio/google-maps-apis-comparison-benchmark` until 6 December 2026; GitHub sends
 that address here.
