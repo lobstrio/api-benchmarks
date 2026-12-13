@@ -3,3 +3,4 @@
 **/raw-left-out/
 **/__pycache__/
 facebook-marketplace/results/*.log
+pinterest/results/*.log
