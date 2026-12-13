@@ -44,6 +44,9 @@ one computer. 20 pins do not rank anyone: read the tables as what each API retur
   ScrapeCreators, SociaVault and Apify silentflow (22 of 25) give pins with their number; ScrapeCreators cannot open
   an `e1_` address ("Invalid link"). Signed in, Pinterest gives a different, personal ranking (lobstr.io with a
   connected account: 18 pins, 4 of them ads, none in common with the signed-out page).
+- lobstr.io's pins/search 2.5.0, live the same afternoon, gives most pins their number signed out: the same search, 3
+  pages, 47 of 70 pins numbered (18, 18 and 11), the 41 that another API also numbered with the same number, 3.4 to 3.9
+  seconds a page (`raw/lobstr/after-2.5.0/`). The tables above were measured before it.
 - Apify epctex, on our account's free plan, read 4 pins, then returned rows `{"demo": true}`: its README says
   "Free-tier runs use the item limit of the free tier". Its search worked (10 pins).
 - CaptAPI writes each full-size image as `/originals/<...>.jpg`: for the 6 pins whose original is a PNG, and the 2
