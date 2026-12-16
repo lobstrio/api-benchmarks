@@ -3,8 +3,8 @@
 Run by lobstr.io, which sells Reddit data itself. This is not an independent benchmark: it is a small, open test,
 so that anyone can check it or run it again with their own keys.
 
-**Who**: 10 APIs that read Reddit: lobstr.io, Apify (two actors: `trudax/reddit-scraper-lite`, the most used Reddit
-actor still listed, and `automation-lab/reddit-scraper`, the most started over the last 30 days), Bright Data,
+**Who**: 10 APIs that read Reddit: lobstr.io, Apify (two actors: `trudax/reddit-scraper-lite`, first in Apify Store's
+Reddit results, and `automation-lab/reddit-scraper`, the most users over the last 30 days), Bright Data,
 ScrapeCreators, SociaVault, SearchApi, CaptAPI, redditapis.com, apidirect.io and RapidAPI's "Reddit" by SteadyAPI.com
 (reddit3; the most subscribed Reddit API there, reddit34, has no free plan). lobstr.io was called through its public
 API like the others. Reddit's own Data API was not: it has taken no new access request since 31 October 2026.
