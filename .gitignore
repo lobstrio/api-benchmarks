@@ -4,3 +4,4 @@
 **/__pycache__/
 facebook-marketplace/results/*.log
 pinterest/results/*.log
+reddit/results/*.log
