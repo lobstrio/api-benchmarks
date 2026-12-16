@@ -87,7 +87,7 @@ One search and one post do not rank anyone: read the tables as what each API ret
 - lobstr.io's reddit/comments/list 1.2.0, live the same evening, gives up to 200 comments a page: the post's 249 in
   11 calls. Before it (1.1.0, 8 comments a page), the same job took 48 calls for 247 of them.
 - ScrapeCreators and SociaVault take the same parameters and gave the same comments; both still had cursors after
-  80 calls (224 comments, then 1 to 3 a call, a thread's folded replies).
+  80 calls (224 comments; 15 of the last 20 calls added no new one).
 - CaptAPI returned 25 comments with `limit=500` (its maximum) and `hasMore`; its next page answered 502
   ("UPSTREAM_UNAVAILABLE") twice that day.
 - redditapis.com's first answer says `listing_status: truncated`; its `/expanded` call added 2 comments.
