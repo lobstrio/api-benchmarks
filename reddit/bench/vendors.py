@@ -133,7 +133,7 @@ class brightdata:
 class scrapecreators:
     def _get(path, q):
         return call("GET", f"https://api.scrapecreators.com/v1/reddit/{path}", params=q,
-                    headers={"x-api-key": env()["SCRAPECREATORS_API_KEY"]})
+                    headers={"x-api-key": env()["SCRAPECREATORS_API_KEY_2"]})
 
     def search(q):
         return scrapecreators._get("search", {"query": q})
@@ -166,7 +166,7 @@ class sociavault:
 # with next_page_token.
 class searchapi:
     def _get(q):
-        return call("GET", "https://www.searchapi.io/api/v1/search", params={**q, "api_key": env()["SEARCHAPI_API_KEY_2"]})
+        return call("GET", "https://www.searchapi.io/api/v1/search", params={**q, "api_key": env()["SEARCHAPI_API_KEY_3"]})
 
     def search(q):
         return searchapi._get({"engine": "reddit_search", "q": q})

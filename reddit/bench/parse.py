@@ -2,7 +2,7 @@
 comments (comments), at any depth, each once, without the t3_ or t1_ prefix."""
 import re
 
-POST = re.compile(r"/comments/([a-z0-9]{5,10})(?:/|$)")
+POST = re.compile(r"/comments/([a-z0-9]{5,16})(?:/|$)")
 TEXT = ("body", "text", "comment", "content")
 CID = ("comment_id", "id", "name")
 
@@ -30,18 +30,18 @@ def post_id(x):
             return m.group(1)
     for k in ("post_id", "parsedId", "id"):
         v = str(x.get(k) or "")
-        if re.fullmatch(r"(t3_)?[a-z0-9]{5,10}", v):
+        if re.fullmatch(r"(t3_)?[a-z0-9]{5,16}", v):
             return v.removeprefix("t3_")
 
 
 def _comments(o, out):
     if isinstance(o, dict):
         d = o["data"] if o.get("kind") == "t1" and isinstance(o.get("data"), dict) else o
-        if "title" not in d and any(isinstance(d.get(k), str) for k in TEXT) and d.get("type", "comment") == "comment" \
+        if "title" not in d and any(k in d for k in TEXT) and d.get("type", "comment") == "comment" \
                 and d.get("dataType", "comment") == "comment" and d.get("object", "comment") == "comment":
             for k in CID:
                 v = str(d.get(k) or "")
-                if re.fullmatch(r"(t1_)?[a-z0-9]{5,10}", v):
+                if re.fullmatch(r"(t1_)?[a-z0-9]{5,16}", v):
                     out.append(v.removeprefix("t1_"))
                     break
         for v in o.values():

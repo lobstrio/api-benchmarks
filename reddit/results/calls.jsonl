@@ -1,0 +1,343 @@
+{"api": "searchapi", "job": "comments", "call": 1, "status": 200, "seconds": 1.984, "bytes": 40878, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:31:59Z"}
+{"api": "lobstr", "job": "comments", "call": 1, "status": 200, "seconds": 2.414, "bytes": 20619, "items": 8, "new": 8, "total": 8, "error": null, "at": "2026-12-16T15:31:59Z"}
+{"api": "apidirect", "job": "comments", "call": 1, "status": 200, "seconds": 2.873, "bytes": 238564, "items": 247, "new": 247, "total": 247, "error": null, "at": "2026-12-16T15:31:59Z"}
+{"api": "lobstr", "job": "comments", "call": 2, "status": 200, "seconds": 1.411, "bytes": 27342, "items": 8, "new": 8, "total": 16, "error": null, "at": "2026-12-16T15:32:00Z"}
+{"api": "sociavault", "job": "comments", "call": 1, "status": 200, "seconds": 4.206, "bytes": 86582, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:32:01Z"}
+{"api": "redditapis", "job": "comments", "call": 1, "status": 200, "seconds": 4.406, "bytes": 132284, "items": 98, "new": 98, "total": 98, "error": null, "at": "2026-12-16T15:32:01Z"}
+{"api": "lobstr", "job": "comments", "call": 3, "status": 200, "seconds": 1.495, "bytes": 36376, "items": 8, "new": 8, "total": 24, "error": null, "at": "2026-12-16T15:32:02Z"}
+{"api": "searchapi", "job": "comments", "call": 2, "status": 200, "seconds": 4.174, "bytes": 75452, "items": 89, "new": 89, "total": 114, "error": null, "at": "2026-12-16T15:32:03Z"}
+{"api": "lobstr", "job": "comments", "call": 4, "status": 200, "seconds": 1.546, "bytes": 17357, "items": 8, "new": 8, "total": 32, "error": null, "at": "2026-12-16T15:32:03Z"}
+{"api": "sociavault", "job": "comments", "call": 2, "status": 200, "seconds": 2.677, "bytes": 18783, "items": 10, "new": 10, "total": 35, "error": null, "at": "2026-12-16T15:32:03Z"}
+{"api": "searchapi", "job": "comments", "call": 3, "status": 200, "seconds": 0.847, "bytes": 4476, "items": 4, "new": 4, "total": 118, "error": null, "at": "2026-12-16T15:32:04Z"}
+{"api": "captapi", "job": "comments", "call": 1, "status": 200, "seconds": 7.142, "bytes": 42821, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:32:04Z"}
+{"api": "searchapi", "job": "comments", "call": 4, "status": 200, "seconds": 1.249, "bytes": 7765, "items": 6, "new": 6, "total": 124, "error": null, "at": "2026-12-16T15:32:05Z"}
+{"api": "lobstr", "job": "comments", "call": 5, "status": 200, "seconds": 1.389, "bytes": 18328, "items": 8, "new": 8, "total": 40, "error": null, "at": "2026-12-16T15:32:05Z"}
+{"api": "sociavault", "job": "comments", "call": 3, "status": 200, "seconds": 2.271, "bytes": 6509, "items": 4, "new": 4, "total": 39, "error": null, "at": "2026-12-16T15:32:06Z"}
+{"api": "searchapi", "job": "comments", "call": 5, "status": 200, "seconds": 1.087, "bytes": 2499, "items": 2, "new": 2, "total": 126, "error": null, "at": "2026-12-16T15:32:06Z"}
+{"api": "lobstr", "job": "comments", "call": 6, "status": 200, "seconds": 1.421, "bytes": 17494, "items": 8, "new": 8, "total": 48, "error": null, "at": "2026-12-16T15:32:06Z"}
+{"api": "searchapi", "job": "comments", "call": 6, "status": 200, "seconds": 0.935, "bytes": 4322, "items": 5, "new": 5, "total": 131, "error": null, "at": "2026-12-16T15:32:07Z"}
+{"api": "lobstr", "job": "comments", "call": 7, "status": 200, "seconds": 1.397, "bytes": 16933, "items": 8, "new": 8, "total": 56, "error": null, "at": "2026-12-16T15:32:08Z"}
+{"api": "searchapi", "job": "comments", "call": 7, "status": 200, "seconds": 1.136, "bytes": 1905, "items": 1, "new": 1, "total": 132, "error": null, "at": "2026-12-16T15:32:08Z"}
+{"api": "searchapi", "job": "comments", "call": 8, "status": 200, "seconds": 0.692, "bytes": 12034, "items": 3, "new": 3, "total": 135, "error": null, "at": "2026-12-16T15:32:09Z"}
+{"api": "sociavault", "job": "comments", "call": 4, "status": 200, "seconds": 3.049, "bytes": 14667, "items": 6, "new": 6, "total": 45, "error": null, "at": "2026-12-16T15:32:09Z"}
+{"api": "lobstr", "job": "comments", "call": 8, "status": 200, "seconds": 1.418, "bytes": 16741, "items": 8, "new": 8, "total": 64, "error": null, "at": "2026-12-16T15:32:09Z"}
+{"api": "sociavault", "job": "comments", "call": 5, "status": 200, "seconds": 1.478, "bytes": 2923, "items": 2, "new": 2, "total": 47, "error": null, "at": "2026-12-16T15:32:10Z"}
+{"api": "lobstr", "job": "comments", "call": 9, "status": 200, "seconds": 1.525, "bytes": 17796, "items": 8, "new": 8, "total": 72, "error": null, "at": "2026-12-16T15:32:11Z"}
+{"api": "searchapi", "job": "comments", "call": 9, "status": 200, "seconds": 2.338, "bytes": 16386, "items": 5, "new": 5, "total": 140, "error": null, "at": "2026-12-16T15:32:11Z"}
+{"api": "searchapi", "job": "comments", "call": 10, "status": 200, "seconds": 0.921, "bytes": 1837, "items": 1, "new": 1, "total": 141, "error": null, "at": "2026-12-16T15:32:12Z"}
+{"api": "lobstr", "job": "comments", "call": 10, "status": 200, "seconds": 1.372, "bytes": 19061, "items": 8, "new": 8, "total": 80, "error": null, "at": "2026-12-16T15:32:12Z"}
+{"api": "captapi", "job": "comments", "call": 2, "status": 502, "seconds": 8.384, "bytes": 157, "items": 0, "new": 0, "total": 25, "error": "{\"success\": false, \"error\": {\"code\": \"UPSTREAM_UNAVAILABLE\", \"message\": \"Reddit did not answer this request. Please retry.\", \"retryable\": true, \"retryAfterMs\": 60000}}", "at": "2026-12-16T15:32:12Z"}
+{"api": "sociavault", "job": "comments", "call": 6, "status": 200, "seconds": 2.919, "bytes": 1782, "items": 2, "new": 2, "total": 49, "error": null, "at": "2026-12-16T15:32:13Z"}
+{"api": "scrapecreators", "job": "comments", "call": 1, "status": 200, "seconds": 16.744, "bytes": 101630, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:32:13Z"}
+{"api": "lobstr", "job": "comments", "call": 11, "status": 200, "seconds": 1.369, "bytes": 18073, "items": 7, "new": 7, "total": 87, "error": null, "at": "2026-12-16T15:32:13Z"}
+{"api": "searchapi", "job": "comments", "call": 11, "status": 200, "seconds": 1.905, "bytes": 1630, "items": 1, "new": 1, "total": 142, "error": null, "at": "2026-12-16T15:32:14Z"}
+{"api": "searchapi", "job": "comments", "call": 12, "status": 200, "seconds": 0.923, "bytes": 2267, "items": 2, "new": 2, "total": 144, "error": null, "at": "2026-12-16T15:32:15Z"}
+{"api": "lobstr", "job": "comments", "call": 12, "status": 200, "seconds": 1.568, "bytes": 18479, "items": 7, "new": 7, "total": 94, "error": null, "at": "2026-12-16T15:32:15Z"}
+{"api": "apify_automation", "job": "comments", "call": 1, "status": 200, "seconds": 18.356, "bytes": 56059, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:32:15Z"}
+{"api": "searchapi", "job": "comments", "call": 13, "status": 200, "seconds": 0.725, "bytes": 1298, "items": 1, "new": 1, "total": 145, "error": null, "at": "2026-12-16T15:32:16Z"}
+{"api": "sociavault", "job": "comments", "call": 7, "status": 200, "seconds": 2.82, "bytes": 3015, "items": 2, "new": 2, "total": 51, "error": null, "at": "2026-12-16T15:32:16Z"}
+{"api": "lobstr", "job": "comments", "call": 13, "status": 200, "seconds": 1.426, "bytes": 16684, "items": 8, "new": 8, "total": 102, "error": null, "at": "2026-12-16T15:32:16Z"}
+{"api": "searchapi", "job": "comments", "call": 14, "status": 200, "seconds": 0.91, "bytes": 5287, "items": 5, "new": 5, "total": 150, "error": null, "at": "2026-12-16T15:32:16Z"}
+{"api": "scrapecreators", "job": "comments", "call": 2, "status": 200, "seconds": 4.238, "bytes": 18744, "items": 10, "new": 10, "total": 35, "error": null, "at": "2026-12-16T15:32:18Z"}
+{"api": "lobstr", "job": "comments", "call": 14, "status": 200, "seconds": 1.44, "bytes": 17693, "items": 8, "new": 8, "total": 110, "error": null, "at": "2026-12-16T15:32:18Z"}
+{"api": "sociavault", "job": "comments", "call": 8, "status": 200, "seconds": 2.688, "bytes": 5912, "items": 5, "new": 5, "total": 56, "error": null, "at": "2026-12-16T15:32:19Z"}
+{"api": "searchapi", "job": "comments", "call": 15, "status": 200, "seconds": 2.456, "bytes": 1365, "items": 1, "new": 1, "total": 151, "error": null, "at": "2026-12-16T15:32:19Z"}
+{"api": "scrapecreators", "job": "comments", "call": 3, "status": 200, "seconds": 1.464, "bytes": 6494, "items": 4, "new": 4, "total": 39, "error": null, "at": "2026-12-16T15:32:19Z"}
+{"api": "lobstr", "job": "comments", "call": 15, "status": 200, "seconds": 1.408, "bytes": 16013, "items": 8, "new": 8, "total": 118, "error": null, "at": "2026-12-16T15:32:19Z"}
+{"api": "searchapi", "job": "comments", "call": 16, "status": 200, "seconds": 1.542, "bytes": 1920, "items": 2, "new": 2, "total": 153, "error": null, "at": "2026-12-16T15:32:20Z"}
+{"api": "lobstr", "job": "comments", "call": 16, "status": 200, "seconds": 1.422, "bytes": 16349, "items": 8, "new": 8, "total": 126, "error": null, "at": "2026-12-16T15:32:21Z"}
+{"api": "scrapecreators", "job": "comments", "call": 4, "status": 200, "seconds": 1.804, "bytes": 14644, "items": 6, "new": 6, "total": 45, "error": null, "at": "2026-12-16T15:32:21Z"}
+{"api": "sociavault", "job": "comments", "call": 9, "status": 200, "seconds": 2.799, "bytes": 2180, "items": 1, "new": 1, "total": 57, "error": null, "at": "2026-12-16T15:32:21Z"}
+{"api": "lobstr", "job": "comments", "call": 17, "status": 200, "seconds": 1.449, "bytes": 16674, "items": 8, "new": 8, "total": 134, "error": null, "at": "2026-12-16T15:32:22Z"}
+{"api": "redditapis", "job": "comments", "call": 2, "status": 200, "seconds": 22.101, "bytes": 142401, "items": 98, "new": 0, "total": 98, "error": null, "at": "2026-12-16T15:32:23Z"}
+{"api": "lobstr", "job": "comments", "call": 18, "status": 200, "seconds": 1.393, "bytes": 17463, "items": 8, "new": 8, "total": 142, "error": null, "at": "2026-12-16T15:32:23Z"}
+{"api": "scrapecreators", "job": "comments", "call": 5, "status": 200, "seconds": 2.845, "bytes": 2916, "items": 2, "new": 2, "total": 47, "error": null, "at": "2026-12-16T15:32:24Z"}
+{"api": "searchapi", "job": "comments", "call": 17, "status": 200, "seconds": 3.441, "bytes": 10166, "items": 11, "new": 11, "total": 164, "error": null, "at": "2026-12-16T15:32:24Z"}
+{"api": "sociavault", "job": "comments", "call": 10, "status": 200, "seconds": 2.745, "bytes": 23587, "items": 3, "new": 3, "total": 60, "error": null, "at": "2026-12-16T15:32:24Z"}
+{"api": "lobstr", "job": "comments", "call": 19, "status": 200, "seconds": 1.492, "bytes": 16864, "items": 8, "new": 8, "total": 150, "error": null, "at": "2026-12-16T15:32:25Z"}
+{"api": "scrapecreators", "job": "comments", "call": 6, "status": 200, "seconds": 1.524, "bytes": 1775, "items": 2, "new": 2, "total": 49, "error": null, "at": "2026-12-16T15:32:25Z"}
+{"api": "searchapi", "job": "comments", "call": 18, "status": 200, "seconds": 1.54, "bytes": 1990, "items": 2, "new": 2, "total": 166, "error": null, "at": "2026-12-16T15:32:25Z"}
+{"api": "sociavault", "job": "comments", "call": 11, "status": 200, "seconds": 1.556, "bytes": 33279, "items": 5, "new": 5, "total": 65, "error": null, "at": "2026-12-16T15:32:26Z"}
+{"api": "lobstr", "job": "comments", "call": 20, "status": 200, "seconds": 1.357, "bytes": 19130, "items": 8, "new": 8, "total": 158, "error": null, "at": "2026-12-16T15:32:26Z"}
+{"api": "searchapi", "job": "comments", "call": 19, "status": 200, "seconds": 0.966, "bytes": 1949, "items": 2, "new": 2, "total": 168, "error": null, "at": "2026-12-16T15:32:26Z"}
+{"api": "searchapi", "job": "comments", "call": 20, "status": 200, "seconds": 1.145, "bytes": 1971, "items": 2, "new": 2, "total": 170, "error": null, "at": "2026-12-16T15:32:28Z"}
+{"api": "lobstr", "job": "comments", "call": 21, "status": 200, "seconds": 1.429, "bytes": 18778, "items": 8, "new": 8, "total": 166, "error": null, "at": "2026-12-16T15:32:28Z"}
+{"api": "scrapecreators", "job": "comments", "call": 7, "status": 200, "seconds": 3.116, "bytes": 3008, "items": 2, "new": 2, "total": 51, "error": null, "at": "2026-12-16T15:32:28Z"}
+{"api": "sociavault", "job": "comments", "call": 12, "status": 200, "seconds": 2.945, "bytes": 1988, "items": 1, "new": 1, "total": 66, "error": null, "at": "2026-12-16T15:32:29Z"}
+{"api": "lobstr", "job": "comments", "call": 22, "status": 200, "seconds": 1.519, "bytes": 16723, "items": 8, "new": 8, "total": 174, "error": null, "at": "2026-12-16T15:32:29Z"}
+{"api": "searchapi", "job": "comments", "call": 21, "status": 200, "seconds": 1.999, "bytes": 1276, "items": 1, "new": 1, "total": 171, "error": null, "at": "2026-12-16T15:32:30Z"}
+{"api": "lobstr", "job": "comments", "call": 23, "status": 200, "seconds": 1.551, "bytes": 16501, "items": 7, "new": 7, "total": 181, "error": null, "at": "2026-12-16T15:32:31Z"}
+{"api": "searchapi", "job": "comments", "call": 22, "status": 200, "seconds": 1.333, "bytes": 1274, "items": 1, "new": 1, "total": 172, "error": null, "at": "2026-12-16T15:32:31Z"}
+{"api": "scrapecreators", "job": "comments", "call": 8, "status": 200, "seconds": 2.893, "bytes": 5893, "items": 5, "new": 5, "total": 56, "error": null, "at": "2026-12-16T15:32:31Z"}
+{"api": "sociavault", "job": "comments", "call": 13, "status": 200, "seconds": 2.765, "bytes": 1576, "items": 1, "new": 1, "total": 67, "error": null, "at": "2026-12-16T15:32:31Z"}
+{"api": "lobstr", "job": "comments", "call": 24, "status": 200, "seconds": 1.519, "bytes": 15025, "items": 7, "new": 7, "total": 188, "error": null, "at": "2026-12-16T15:32:32Z"}
+{"api": "searchapi", "job": "comments", "call": 23, "status": 200, "seconds": 2.165, "bytes": 1220, "items": 1, "new": 1, "total": 173, "error": null, "at": "2026-12-16T15:32:33Z"}
+{"api": "lobstr", "job": "comments", "call": 25, "status": 200, "seconds": 1.292, "bytes": 3056, "items": 1, "new": 1, "total": 189, "error": null, "at": "2026-12-16T15:32:34Z"}
+{"api": "searchapi", "job": "comments", "call": 24, "status": 200, "seconds": 0.685, "bytes": 1363, "items": 1, "new": 1, "total": 174, "error": null, "at": "2026-12-16T15:32:34Z"}
+{"api": "sociavault", "job": "comments", "call": 14, "status": 200, "seconds": 2.483, "bytes": 3619, "items": 2, "new": 2, "total": 69, "error": null, "at": "2026-12-16T15:32:34Z"}
+{"api": "scrapecreators", "job": "comments", "call": 9, "status": 200, "seconds": 2.81, "bytes": 2177, "items": 1, "new": 1, "total": 57, "error": null, "at": "2026-12-16T15:32:34Z"}
+{"api": "searchapi", "job": "comments", "call": 25, "status": 200, "seconds": 0.875, "bytes": 1543, "items": 1, "new": 1, "total": 175, "error": null, "at": "2026-12-16T15:32:35Z"}
+{"api": "lobstr", "job": "comments", "call": 26, "status": 200, "seconds": 1.404, "bytes": 17254, "items": 8, "new": 8, "total": 197, "error": null, "at": "2026-12-16T15:32:35Z"}
+{"api": "searchapi", "job": "comments", "call": 26, "status": 200, "seconds": 1.482, "bytes": 4941, "items": 3, "new": 3, "total": 178, "error": null, "at": "2026-12-16T15:32:36Z"}
+{"api": "lobstr", "job": "comments", "call": 27, "status": 200, "seconds": 1.327, "bytes": 6338, "items": 3, "new": 3, "total": 200, "error": null, "at": "2026-12-16T15:32:36Z"}
+{"api": "sociavault", "job": "comments", "call": 15, "status": 200, "seconds": 2.663, "bytes": 874, "items": 1, "new": 1, "total": 70, "error": null, "at": "2026-12-16T15:32:37Z"}
+{"api": "scrapecreators", "job": "comments", "call": 10, "status": 200, "seconds": 3.324, "bytes": 23576, "items": 3, "new": 3, "total": 60, "error": null, "at": "2026-12-16T15:32:37Z"}
+{"api": "lobstr", "job": "comments", "call": 28, "status": 200, "seconds": 1.365, "bytes": 4554, "items": 2, "new": 2, "total": 202, "error": null, "at": "2026-12-16T15:32:38Z"}
+{"api": "sociavault", "job": "comments", "call": 16, "status": 200, "seconds": 1.318, "bytes": 7593, "items": 5, "new": 5, "total": 75, "error": null, "at": "2026-12-16T15:32:38Z"}
+{"api": "brightdata", "job": "comments", "call": 1, "status": 200, "seconds": 42.245, "bytes": 311339, "items": 110, "new": 110, "total": 110, "error": null, "at": "2026-12-16T15:32:39Z"}
+{"api": "lobstr", "job": "comments", "call": 29, "status": 200, "seconds": 1.26, "bytes": 6029, "items": 2, "new": 2, "total": 204, "error": null, "at": "2026-12-16T15:32:39Z"}
+{"api": "scrapecreators", "job": "comments", "call": 11, "status": 200, "seconds": 2.841, "bytes": 33260, "items": 5, "new": 5, "total": 65, "error": null, "at": "2026-12-16T15:32:40Z"}
+{"api": "lobstr", "job": "comments", "call": 30, "status": 200, "seconds": 1.49, "bytes": 7936, "items": 3, "new": 3, "total": 207, "error": null, "at": "2026-12-16T15:32:40Z"}
+{"api": "scrapecreators", "job": "comments", "call": 12, "status": 402, "seconds": 0.727, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:41Z"}
+{"api": "scrapecreators", "job": "comments", "call": 13, "status": 402, "seconds": 0.73, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:42Z"}
+{"api": "lobstr", "job": "comments", "call": 31, "status": 200, "seconds": 1.421, "bytes": 8916, "items": 4, "new": 4, "total": 211, "error": null, "at": "2026-12-16T15:32:42Z"}
+{"api": "scrapecreators", "job": "comments", "call": 14, "status": 402, "seconds": 0.734, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:42Z"}
+{"api": "scrapecreators", "job": "comments", "call": 15, "status": 402, "seconds": 0.744, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:43Z"}
+{"api": "lobstr", "job": "comments", "call": 32, "status": 200, "seconds": 1.508, "bytes": 7336, "items": 3, "new": 3, "total": 214, "error": null, "at": "2026-12-16T15:32:43Z"}
+{"api": "scrapecreators", "job": "comments", "call": 16, "status": 402, "seconds": 0.777, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:44Z"}
+{"api": "scrapecreators", "job": "comments", "call": 17, "status": 402, "seconds": 0.732, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:45Z"}
+{"api": "lobstr", "job": "comments", "call": 33, "status": 200, "seconds": 1.295, "bytes": 4364, "items": 2, "new": 2, "total": 216, "error": null, "at": "2026-12-16T15:32:45Z"}
+{"api": "scrapecreators", "job": "comments", "call": 18, "status": 402, "seconds": 0.809, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:45Z"}
+{"api": "sociavault", "job": "comments", "call": 17, "status": 200, "seconds": 7.933, "bytes": 1114, "items": 1, "new": 1, "total": 76, "error": null, "at": "2026-12-16T15:32:46Z"}
+{"api": "lobstr", "job": "comments", "call": 34, "status": 200, "seconds": 1.448, "bytes": 37702, "items": 8, "new": 8, "total": 224, "error": null, "at": "2026-12-16T15:32:46Z"}
+{"api": "scrapecreators", "job": "comments", "call": 19, "status": 402, "seconds": 0.715, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:46Z"}
+{"api": "scrapecreators", "job": "comments", "call": 20, "status": 402, "seconds": 0.765, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:47Z"}
+{"api": "apify_trudax", "job": "comments", "call": 1, "status": 200, "seconds": 50.394, "bytes": 89937, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:32:47Z"}
+{"api": "lobstr", "job": "comments", "call": 35, "status": 200, "seconds": 1.351, "bytes": 2978, "items": 1, "new": 1, "total": 225, "error": null, "at": "2026-12-16T15:32:48Z"}
+{"api": "scrapecreators", "job": "comments", "call": 21, "status": 402, "seconds": 0.736, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:48Z"}
+{"api": "scrapecreators", "job": "comments", "call": 22, "status": 402, "seconds": 0.734, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:48Z"}
+{"api": "lobstr", "job": "comments", "call": 36, "status": 200, "seconds": 1.365, "bytes": 3334, "items": 1, "new": 1, "total": 226, "error": null, "at": "2026-12-16T15:32:49Z"}
+{"api": "scrapecreators", "job": "comments", "call": 23, "status": 402, "seconds": 0.707, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:49Z"}
+{"api": "scrapecreators", "job": "comments", "call": 24, "status": 402, "seconds": 0.726, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:50Z"}
+{"api": "lobstr", "job": "comments", "call": 37, "status": 200, "seconds": 1.333, "bytes": 4768, "items": 2, "new": 2, "total": 228, "error": null, "at": "2026-12-16T15:32:50Z"}
+{"api": "scrapecreators", "job": "comments", "call": 25, "status": 402, "seconds": 0.721, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:51Z"}
+{"api": "scrapecreators", "job": "comments", "call": 26, "status": 402, "seconds": 0.72, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:51Z"}
+{"api": "lobstr", "job": "comments", "call": 38, "status": 200, "seconds": 1.349, "bytes": 6200, "items": 3, "new": 3, "total": 231, "error": null, "at": "2026-12-16T15:32:52Z"}
+{"api": "scrapecreators", "job": "comments", "call": 27, "status": 402, "seconds": 0.751, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:52Z"}
+{"api": "scrapecreators", "job": "comments", "call": 28, "status": 402, "seconds": 0.721, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:53Z"}
+{"api": "lobstr", "job": "comments", "call": 39, "status": 200, "seconds": 1.411, "bytes": 2368, "items": 1, "new": 1, "total": 232, "error": null, "at": "2026-12-16T15:32:53Z"}
+{"api": "scrapecreators", "job": "comments", "call": 29, "status": 402, "seconds": 0.745, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:53Z"}
+{"api": "scrapecreators", "job": "comments", "call": 30, "status": 402, "seconds": 0.789, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:54Z"}
+{"api": "lobstr", "job": "comments", "call": 40, "status": 200, "seconds": 1.396, "bytes": 2716, "items": 1, "new": 1, "total": 233, "error": null, "at": "2026-12-16T15:32:54Z"}
+{"api": "scrapecreators", "job": "comments", "call": 31, "status": 402, "seconds": 0.773, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:55Z"}
+{"api": "scrapecreators", "job": "comments", "call": 32, "status": 402, "seconds": 0.803, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:56Z"}
+{"api": "lobstr", "job": "comments", "call": 41, "status": 200, "seconds": 1.505, "bytes": 4523, "items": 2, "new": 2, "total": 235, "error": null, "at": "2026-12-16T15:32:56Z"}
+{"api": "scrapecreators", "job": "comments", "call": 33, "status": 402, "seconds": 0.737, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:57Z"}
+{"api": "scrapecreators", "job": "comments", "call": 34, "status": 402, "seconds": 0.75, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:57Z"}
+{"api": "lobstr", "job": "comments", "call": 42, "status": 200, "seconds": 1.485, "bytes": 2928, "items": 1, "new": 1, "total": 236, "error": null, "at": "2026-12-16T15:32:57Z"}
+{"api": "scrapecreators", "job": "comments", "call": 35, "status": 402, "seconds": 1.069, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:58Z"}
+{"api": "scrapecreators", "job": "comments", "call": 36, "status": 402, "seconds": 0.722, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:32:59Z"}
+{"api": "lobstr", "job": "comments", "call": 43, "status": 200, "seconds": 2.154, "bytes": 2976, "items": 1, "new": 1, "total": 237, "error": null, "at": "2026-12-16T15:33:00Z"}
+{"api": "scrapecreators", "job": "comments", "call": 37, "status": 402, "seconds": 0.737, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:33:00Z"}
+{"api": "scrapecreators", "job": "comments", "call": 38, "status": 402, "seconds": 0.753, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:33:01Z"}
+{"api": "lobstr", "job": "comments", "call": 44, "status": 200, "seconds": 1.431, "bytes": 2520, "items": 1, "new": 1, "total": 238, "error": null, "at": "2026-12-16T15:33:01Z"}
+{"api": "scrapecreators", "job": "comments", "call": 39, "status": 402, "seconds": 0.712, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:33:01Z"}
+{"api": "scrapecreators", "job": "comments", "call": 40, "status": 402, "seconds": 0.777, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:33:02Z"}
+{"api": "lobstr", "job": "comments", "call": 45, "status": 200, "seconds": 1.507, "bytes": 2741, "items": 1, "new": 1, "total": 239, "error": null, "at": "2026-12-16T15:33:02Z"}
+{"api": "scrapecreators", "job": "comments", "call": 41, "status": 402, "seconds": 0.729, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:33:03Z"}
+{"api": "scrapecreators", "job": "comments", "call": 42, "status": 402, "seconds": 0.732, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:33:04Z"}
+{"api": "lobstr", "job": "comments", "call": 46, "status": 200, "seconds": 1.402, "bytes": 2681, "items": 1, "new": 1, "total": 240, "error": null, "at": "2026-12-16T15:33:04Z"}
+{"api": "scrapecreators", "job": "comments", "call": 43, "status": 402, "seconds": 0.76, "bytes": 120, "items": 0, "new": 0, "total": 65, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:33:04Z"}
+{"api": "lobstr", "job": "comments", "call": 47, "status": 200, "seconds": 1.35, "bytes": 4842, "items": 1, "new": 1, "total": 241, "error": null, "at": "2026-12-16T15:33:05Z"}
+{"api": "lobstr", "job": "comments", "call": 48, "status": 200, "seconds": 1.366, "bytes": 7488, "items": 2, "new": 2, "total": 243, "error": null, "at": "2026-12-16T15:33:07Z"}
+{"api": "sociavault", "job": "comments", "call": 18, "status": 200, "seconds": 32.786, "bytes": 1851, "items": 2, "new": 2, "total": 78, "error": null, "at": "2026-12-16T15:33:19Z"}
+{"api": "sociavault", "job": "comments", "call": 19, "status": 200, "seconds": 4.339, "bytes": 120597, "items": 89, "new": 89, "total": 167, "error": null, "at": "2026-12-16T15:33:23Z"}
+{"api": "sociavault", "job": "comments", "call": 20, "status": 200, "seconds": 2.831, "bytes": 688, "items": 1, "new": 1, "total": 168, "error": null, "at": "2026-12-16T15:33:26Z"}
+{"api": "sociavault", "job": "comments", "call": 21, "status": 200, "seconds": 1.556, "bytes": 3428, "items": 3, "new": 3, "total": 171, "error": null, "at": "2026-12-16T15:33:27Z"}
+{"api": "sociavault", "job": "comments", "call": 22, "status": 200, "seconds": 1.96, "bytes": 1283, "items": 1, "new": 0, "total": 171, "error": null, "at": "2026-12-16T15:33:29Z"}
+{"api": "sociavault", "job": "comments", "call": 23, "status": 200, "seconds": 2.578, "bytes": 2893, "items": 3, "new": 3, "total": 174, "error": null, "at": "2026-12-16T15:33:32Z"}
+{"api": "sociavault", "job": "comments", "call": 24, "status": 200, "seconds": 4.742, "bytes": 1193, "items": 1, "new": 0, "total": 174, "error": null, "at": "2026-12-16T15:33:37Z"}
+{"api": "sociavault", "job": "comments", "call": 25, "status": 200, "seconds": 2.728, "bytes": 1647, "items": 2, "new": 2, "total": 176, "error": null, "at": "2026-12-16T15:33:39Z"}
+{"api": "sociavault", "job": "comments", "call": 26, "status": 200, "seconds": 1.891, "bytes": 7914, "items": 3, "new": 3, "total": 179, "error": null, "at": "2026-12-16T15:33:41Z"}
+{"api": "sociavault", "job": "comments", "call": 27, "status": 200, "seconds": 3.413, "bytes": 71, "items": 0, "new": 0, "total": 179, "error": null, "at": "2026-12-16T15:33:45Z"}
+{"api": "sociavault", "job": "comments", "call": 28, "status": 200, "seconds": 3.467, "bytes": 71, "items": 0, "new": 0, "total": 179, "error": null, "at": "2026-12-16T15:33:48Z"}
+{"api": "sociavault", "job": "comments", "call": 29, "status": 200, "seconds": 3.604, "bytes": 4700, "items": 4, "new": 4, "total": 183, "error": null, "at": "2026-12-16T15:33:52Z"}
+{"api": "sociavault", "job": "comments", "call": 30, "status": 200, "seconds": 3.384, "bytes": 1428, "items": 1, "new": 1, "total": 184, "error": null, "at": "2026-12-16T15:33:55Z"}
+{"api": "sociavault", "job": "comments", "call": 31, "status": 200, "seconds": 5.313, "bytes": 71, "items": 0, "new": 0, "total": 184, "error": null, "at": "2026-12-16T15:34:01Z"}
+{"api": "sociavault", "job": "comments", "call": 32, "status": 200, "seconds": 1.855, "bytes": 1390, "items": 1, "new": 0, "total": 184, "error": null, "at": "2026-12-16T15:34:02Z"}
+{"api": "sociavault", "job": "comments", "call": 33, "status": 200, "seconds": 3.286, "bytes": 897, "items": 1, "new": 0, "total": 184, "error": null, "at": "2026-12-16T15:34:06Z"}
+{"api": "sociavault", "job": "comments", "call": 34, "status": 200, "seconds": 3.235, "bytes": 897, "items": 1, "new": 0, "total": 184, "error": null, "at": "2026-12-16T15:34:09Z"}
+{"api": "sociavault", "job": "comments", "call": 35, "status": 200, "seconds": 4.849, "bytes": 1408, "items": 1, "new": 0, "total": 184, "error": null, "at": "2026-12-16T15:34:14Z"}
+{"api": "sociavault", "job": "comments", "call": 36, "status": 200, "seconds": 3.182, "bytes": 1878, "items": 2, "new": 2, "total": 186, "error": null, "at": "2026-12-16T15:34:17Z"}
+{"api": "sociavault", "job": "comments", "call": 37, "status": 200, "seconds": 2.866, "bytes": 1614, "items": 1, "new": 0, "total": 186, "error": null, "at": "2026-12-16T15:34:20Z"}
+{"api": "sociavault", "job": "comments", "call": 38, "status": 200, "seconds": 2.259, "bytes": 4627, "items": 3, "new": 3, "total": 189, "error": null, "at": "2026-12-16T15:34:22Z"}
+{"api": "sociavault", "job": "comments", "call": 39, "status": 200, "seconds": 3.532, "bytes": 893, "items": 1, "new": 0, "total": 189, "error": null, "at": "2026-12-16T15:34:26Z"}
+{"api": "sociavault", "job": "comments", "call": 40, "status": 200, "seconds": 1.84, "bytes": 7898, "items": 1, "new": 0, "total": 189, "error": null, "at": "2026-12-16T15:34:27Z"}
+{"api": "sociavault", "job": "comments", "call": 41, "status": 200, "seconds": 2.996, "bytes": 30352, "items": 6, "new": 6, "total": 195, "error": null, "at": "2026-12-16T15:34:30Z"}
+{"api": "sociavault", "job": "comments", "call": 42, "status": 200, "seconds": 1.901, "bytes": 4267, "items": 1, "new": 0, "total": 195, "error": null, "at": "2026-12-16T15:34:32Z"}
+{"api": "sociavault", "job": "comments", "call": 43, "status": 200, "seconds": 2.943, "bytes": 2911, "items": 1, "new": 0, "total": 195, "error": null, "at": "2026-12-16T15:34:35Z"}
+{"api": "sociavault", "job": "comments", "call": 44, "status": 200, "seconds": 3.146, "bytes": 2045, "items": 0, "new": 0, "total": 195, "error": null, "at": "2026-12-16T15:34:38Z"}
+{"api": "sociavault", "job": "comments", "call": 45, "status": 200, "seconds": 1.746, "bytes": 1561, "items": 1, "new": 0, "total": 195, "error": null, "at": "2026-12-16T15:34:40Z"}
+{"api": "sociavault", "job": "comments", "call": 46, "status": 200, "seconds": 2.969, "bytes": 1553, "items": 1, "new": 0, "total": 195, "error": null, "at": "2026-12-16T15:34:43Z"}
+{"api": "sociavault", "job": "comments", "call": 47, "status": 200, "seconds": 1.8, "bytes": 1193, "items": 1, "new": 0, "total": 195, "error": null, "at": "2026-12-16T15:34:45Z"}
+{"api": "sociavault", "job": "comments", "call": 48, "status": 200, "seconds": 2.873, "bytes": 10725, "items": 7, "new": 7, "total": 202, "error": null, "at": "2026-12-16T15:34:48Z"}
+{"api": "sociavault", "job": "comments", "call": 49, "status": 200, "seconds": 2.928, "bytes": 801, "items": 1, "new": 0, "total": 202, "error": null, "at": "2026-12-16T15:34:51Z"}
+{"api": "sociavault", "job": "comments", "call": 50, "status": 200, "seconds": 1.472, "bytes": 4984, "items": 5, "new": 5, "total": 207, "error": null, "at": "2026-12-16T15:34:52Z"}
+{"api": "sociavault", "job": "comments", "call": 51, "status": 200, "seconds": 3.3, "bytes": 1125, "items": 1, "new": 0, "total": 207, "error": null, "at": "2026-12-16T15:34:56Z"}
+{"api": "sociavault", "job": "comments", "call": 52, "status": 200, "seconds": 2.253, "bytes": 2560, "items": 3, "new": 3, "total": 210, "error": null, "at": "2026-12-16T15:34:58Z"}
+{"api": "sociavault", "job": "comments", "call": 53, "status": 200, "seconds": 7.308, "bytes": 2131, "items": 2, "new": 2, "total": 212, "error": null, "at": "2026-12-16T15:35:05Z"}
+{"api": "sociavault", "job": "comments", "call": 54, "status": 200, "seconds": 1.708, "bytes": 1021, "items": 1, "new": 0, "total": 212, "error": null, "at": "2026-12-16T15:35:07Z"}
+{"api": "sociavault", "job": "comments", "call": 55, "status": 200, "seconds": 1.304, "bytes": 678, "items": 1, "new": 1, "total": 213, "error": null, "at": "2026-12-16T15:35:08Z"}
+{"api": "sociavault", "job": "comments", "call": 56, "status": 200, "seconds": 3.174, "bytes": 1739, "items": 1, "new": 0, "total": 213, "error": null, "at": "2026-12-16T15:35:11Z"}
+{"api": "sociavault", "job": "comments", "call": 57, "status": 200, "seconds": 2.199, "bytes": 808, "items": 1, "new": 0, "total": 213, "error": null, "at": "2026-12-16T15:35:13Z"}
+{"api": "sociavault", "job": "comments", "call": 58, "status": 200, "seconds": 3.107, "bytes": 708, "items": 1, "new": 1, "total": 214, "error": null, "at": "2026-12-16T15:35:17Z"}
+{"api": "sociavault", "job": "comments", "call": 59, "status": 200, "seconds": 2.894, "bytes": 591, "items": 1, "new": 0, "total": 214, "error": null, "at": "2026-12-16T15:35:19Z"}
+{"api": "sociavault", "job": "comments", "call": 60, "status": 200, "seconds": 5.097, "bytes": 724, "items": 1, "new": 1, "total": 215, "error": null, "at": "2026-12-16T15:35:25Z"}
+{"api": "sociavault", "job": "comments", "call": 61, "status": 200, "seconds": 2.905, "bytes": 839, "items": 1, "new": 0, "total": 215, "error": null, "at": "2026-12-16T15:35:27Z"}
+{"api": "sociavault", "job": "comments", "call": 62, "status": 200, "seconds": 2.334, "bytes": 2139, "items": 2, "new": 2, "total": 217, "error": null, "at": "2026-12-16T15:35:30Z"}
+{"api": "sociavault", "job": "comments", "call": 63, "status": 200, "seconds": 3.287, "bytes": 913, "items": 1, "new": 0, "total": 217, "error": null, "at": "2026-12-16T15:35:33Z"}
+{"api": "sociavault", "job": "comments", "call": 64, "status": 200, "seconds": 3.25, "bytes": 1466, "items": 1, "new": 0, "total": 217, "error": null, "at": "2026-12-16T15:35:36Z"}
+{"api": "sociavault", "job": "comments", "call": 65, "status": 200, "seconds": 3.534, "bytes": 984, "items": 1, "new": 0, "total": 217, "error": null, "at": "2026-12-16T15:35:40Z"}
+{"api": "sociavault", "job": "comments", "call": 66, "status": 200, "seconds": 3.259, "bytes": 1082, "items": 1, "new": 1, "total": 218, "error": null, "at": "2026-12-16T15:35:43Z"}
+{"api": "sociavault", "job": "comments", "call": 67, "status": 200, "seconds": 1.368, "bytes": 1770, "items": 1, "new": 1, "total": 219, "error": null, "at": "2026-12-16T15:35:45Z"}
+{"api": "sociavault", "job": "comments", "call": 68, "status": 200, "seconds": 2.789, "bytes": 764, "items": 1, "new": 1, "total": 220, "error": null, "at": "2026-12-16T15:35:47Z"}
+{"api": "sociavault", "job": "comments", "call": 69, "status": 200, "seconds": 4.059, "bytes": 1370, "items": 1, "new": 0, "total": 220, "error": null, "at": "2026-12-16T15:35:51Z"}
+{"api": "sociavault", "job": "comments", "call": 70, "status": 200, "seconds": 3.624, "bytes": 1370, "items": 1, "new": 0, "total": 220, "error": null, "at": "2026-12-16T15:35:55Z"}
+{"api": "sociavault", "job": "comments", "call": 71, "status": 200, "seconds": 3.386, "bytes": 1009, "items": 1, "new": 0, "total": 220, "error": null, "at": "2026-12-16T15:35:58Z"}
+{"api": "sociavault", "job": "comments", "call": 72, "status": 200, "seconds": 2.548, "bytes": 868, "items": 1, "new": 0, "total": 220, "error": null, "at": "2026-12-16T15:36:01Z"}
+{"api": "sociavault", "job": "comments", "call": 73, "status": 200, "seconds": 3.542, "bytes": 671, "items": 1, "new": 0, "total": 220, "error": null, "at": "2026-12-16T15:36:05Z"}
+{"api": "sociavault", "job": "comments", "call": 74, "status": 200, "seconds": 2.686, "bytes": 958, "items": 1, "new": 1, "total": 221, "error": null, "at": "2026-12-16T15:36:07Z"}
+{"api": "sociavault", "job": "comments", "call": 75, "status": 200, "seconds": 1.892, "bytes": 2431, "items": 1, "new": 0, "total": 221, "error": null, "at": "2026-12-16T15:36:09Z"}
+{"api": "sociavault", "job": "comments", "call": 76, "status": 200, "seconds": 2.937, "bytes": 71, "items": 0, "new": 0, "total": 221, "error": null, "at": "2026-12-16T15:36:12Z"}
+{"api": "sociavault", "job": "comments", "call": 77, "status": 200, "seconds": 3.15, "bytes": 869, "items": 1, "new": 0, "total": 221, "error": null, "at": "2026-12-16T15:36:15Z"}
+{"api": "sociavault", "job": "comments", "call": 78, "status": 200, "seconds": 3.155, "bytes": 1175, "items": 1, "new": 0, "total": 221, "error": null, "at": "2026-12-16T15:36:18Z"}
+{"api": "sociavault", "job": "comments", "call": 79, "status": 200, "seconds": 3.453, "bytes": 11224, "items": 1, "new": 0, "total": 221, "error": null, "at": "2026-12-16T15:36:22Z"}
+{"api": "sociavault", "job": "comments", "call": 80, "status": 200, "seconds": 1.578, "bytes": 1357, "items": 1, "new": 0, "total": 221, "error": null, "at": "2026-12-16T15:36:23Z"}
+{"api": "scrapecreators", "job": "subreddit", "call": 1, "status": 402, "seconds": 0.963, "bytes": 120, "items": 0, "new": 0, "total": 0, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-16T15:36:25Z"}
+{"api": "lobstr", "job": "subreddit", "call": 1, "status": 200, "seconds": 1.867, "bytes": 9110, "items": 6, "new": 6, "total": 6, "error": null, "at": "2026-12-16T15:36:26Z"}
+{"api": "searchapi", "job": "subreddit", "call": 1, "status": 200, "seconds": 3.077, "bytes": 41475, "items": 24, "new": 24, "total": 24, "error": null, "at": "2026-12-16T15:36:27Z"}
+{"api": "lobstr", "job": "subreddit", "call": 2, "status": 200, "seconds": 1.262, "bytes": 36306, "items": 24, "new": 24, "total": 30, "error": null, "at": "2026-12-16T15:36:27Z"}
+{"api": "searchapi", "job": "subreddit", "call": 2, "status": 429, "seconds": 0.297, "bytes": 107, "items": 0, "new": 0, "total": 24, "error": "{\"error\": \"You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.\"}", "at": "2026-12-16T15:36:27Z"}
+{"api": "apidirect", "job": "subreddit", "call": 1, "status": 200, "seconds": 3.443, "bytes": 48322, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:36:27Z"}
+{"api": "redditapis", "job": "subreddit", "call": 1, "status": 200, "seconds": 4.335, "bytes": 43210, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:36:28Z"}
+{"api": "sociavault", "job": "subreddit", "call": 1, "status": 200, "seconds": 7.671, "bytes": 81, "items": 0, "new": 0, "total": 0, "error": null, "at": "2026-12-16T15:36:31Z"}
+{"api": "apify_automation", "job": "subreddit", "call": 1, "status": 200, "seconds": 7.973, "bytes": 51375, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:36:32Z"}
+{"api": "captapi", "job": "subreddit", "call": 1, "status": 200, "seconds": 8.995, "bytes": 33750, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:36:33Z"}
+{"api": "apify_trudax", "job": "subreddit", "call": 1, "status": 200, "seconds": 123.51, "bytes": 39000, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:38:27Z"}
+{"api": "brightdata", "job": "subreddit", "call": 1, "status": 200, "seconds": 168.951, "bytes": 427430, "items": 24, "new": 24, "total": 24, "error": null, "at": "2026-12-16T15:39:13Z"}
+{"api": "sociavault", "job": "search", "call": 1, "status": 200, "seconds": 1.462, "bytes": 131122, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:39:34Z"}
+{"api": "apidirect", "job": "search", "call": 1, "status": 200, "seconds": 1.715, "bytes": 25125, "items": 20, "new": 20, "total": 20, "error": null, "at": "2026-12-16T15:39:34Z"}
+{"api": "sociavault", "job": "search", "call": 2, "status": 200, "seconds": 1.134, "bytes": 98843, "items": 25, "new": 25, "total": 50, "error": null, "at": "2026-12-16T15:39:35Z"}
+{"api": "sociavault", "job": "search", "call": 3, "status": 200, "seconds": 1.019, "bytes": 58259, "items": 25, "new": 25, "total": 75, "error": null, "at": "2026-12-16T15:39:36Z"}
+{"api": "lobstr", "job": "search", "call": 1, "status": 200, "seconds": 3.835, "bytes": 88455, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:39:36Z"}
+{"api": "apidirect", "job": "search", "call": 2, "status": 200, "seconds": 2.692, "bytes": 24047, "items": 20, "new": 20, "total": 40, "error": null, "at": "2026-12-16T15:39:37Z"}
+{"api": "lobstr", "job": "search", "call": 2, "status": 200, "seconds": 2.443, "bytes": 99946, "items": 25, "new": 25, "total": 50, "error": null, "at": "2026-12-16T15:39:39Z"}
+{"api": "apidirect", "job": "search", "call": 3, "status": 200, "seconds": 3.448, "bytes": 23084, "items": 20, "new": 19, "total": 59, "error": null, "at": "2026-12-16T15:39:40Z"}
+{"api": "lobstr", "job": "search", "call": 3, "status": 200, "seconds": 2.39, "bytes": 104466, "items": 25, "new": 25, "total": 75, "error": null, "at": "2026-12-16T15:39:41Z"}
+{"api": "apify_automation", "job": "search", "call": 1, "status": 200, "seconds": 11.018, "bytes": 40887, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:39:43Z"}
+{"api": "captapi", "job": "search", "call": 1, "status": 200, "seconds": 13.295, "bytes": 11804, "items": 21, "new": 21, "total": 21, "error": null, "at": "2026-12-16T15:39:46Z"}
+{"api": "redditapis", "job": "search", "call": 1, "status": 200, "seconds": 14.556, "bytes": 21165, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T15:39:47Z"}
+{"api": "redditapis", "job": "search", "call": 2, "status": 200, "seconds": 7.717, "bytes": 21289, "items": 25, "new": 18, "total": 43, "error": null, "at": "2026-12-16T15:39:55Z"}
+{"api": "captapi", "job": "search", "call": 2, "status": 200, "seconds": 12.335, "bytes": 12196, "items": 21, "new": 21, "total": 42, "error": null, "at": "2026-12-16T15:39:58Z"}
+{"api": "redditapis", "job": "search", "call": 3, "status": 200, "seconds": 7.451, "bytes": 21510, "items": 25, "new": 9, "total": 52, "error": null, "at": "2026-12-16T15:40:02Z"}
+{"api": "captapi", "job": "search", "call": 3, "status": 200, "seconds": 22.094, "bytes": 5785, "items": 9, "new": 9, "total": 51, "error": null, "at": "2026-12-16T15:40:20Z"}
+{"api": "brightdata", "job": "search", "call": 1, "status": 200, "seconds": 189.98, "bytes": 531103, "items": 21, "new": 21, "total": 21, "error": null, "at": "2026-12-16T15:42:42Z"}
+{"api": "apify_trudax", "job": "search", "call": 1, "status": 200, "seconds": 566.251, "bytes": 31676, "items": 13, "new": 13, "total": 13, "error": null, "at": "2026-12-16T15:48:59Z"}
+{"api": "rapidapi", "job": "search", "call": 1, "status": 200, "seconds": 0.596, "bytes": 8216, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T16:43:26Z"}
+{"api": "rapidapi", "job": "search", "call": 2, "status": 429, "seconds": 0.37, "bytes": 99, "items": 0, "new": 0, "total": 25, "error": "{\"message\": \"You have exceeded the rate limit per second for your plan, BASIC, by the API provider\"}", "at": "2026-12-16T16:43:27Z"}
+{"api": "rapidapi", "job": "comments", "call": 1, "status": 200, "seconds": 1.034, "bytes": 30559, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T16:43:30Z"}
+{"api": "rapidapi", "job": "subreddit", "call": 1, "status": 200, "seconds": 0.568, "bytes": 11684, "items": 27, "new": 27, "total": 27, "error": null, "at": "2026-12-16T16:43:33Z"}
+{"api": "rapidapi", "job": "search", "call": 1, "status": 200, "seconds": 0.568, "bytes": 8216, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T16:43:44Z"}
+{"api": "rapidapi", "job": "search", "call": 2, "status": 200, "seconds": 4.517, "bytes": 8815, "items": 25, "new": 25, "total": 50, "error": null, "at": "2026-12-16T16:43:50Z"}
+{"api": "rapidapi", "job": "search", "call": 3, "status": 200, "seconds": 4.355, "bytes": 8337, "items": 25, "new": 25, "total": 75, "error": null, "at": "2026-12-16T16:43:55Z"}
+{"api": "scrapecreators", "job": "search", "call": 1, "status": 200, "seconds": 2.12, "bytes": 120868, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T17:01:08Z"}
+{"api": "searchapi", "job": "search", "call": 1, "status": 200, "seconds": 2.989, "bytes": 13171, "items": 7, "new": 7, "total": 7, "error": null, "at": "2026-12-16T17:01:09Z"}
+{"api": "scrapecreators", "job": "search", "call": 2, "status": 200, "seconds": 1.622, "bytes": 92310, "items": 25, "new": 25, "total": 50, "error": null, "at": "2026-12-16T17:01:10Z"}
+{"api": "scrapecreators", "job": "search", "call": 3, "status": 200, "seconds": 1.5, "bytes": 91262, "items": 25, "new": 25, "total": 75, "error": null, "at": "2026-12-16T17:01:11Z"}
+{"api": "searchapi", "job": "search", "call": 2, "status": 200, "seconds": 2.993, "bytes": 15024, "items": 7, "new": 7, "total": 14, "error": null, "at": "2026-12-16T17:01:12Z"}
+{"api": "searchapi", "job": "search", "call": 3, "status": 200, "seconds": 4.121, "bytes": 11184, "items": 7, "new": 4, "total": 18, "error": null, "at": "2026-12-16T17:01:16Z"}
+{"api": "searchapi", "job": "subreddit", "call": 1, "status": 200, "seconds": 2.165, "bytes": 41481, "items": 24, "new": 24, "total": 24, "error": null, "at": "2026-12-16T17:01:19Z"}
+{"api": "searchapi", "job": "subreddit", "call": 2, "status": 200, "seconds": 2.525, "bytes": 44461, "items": 24, "new": 24, "total": 48, "error": null, "at": "2026-12-16T17:01:21Z"}
+{"api": "scrapecreators", "job": "subreddit", "call": 1, "status": 200, "seconds": 7.063, "bytes": 95934, "items": 24, "new": 24, "total": 24, "error": null, "at": "2026-12-16T17:01:23Z"}
+{"api": "scrapecreators", "job": "subreddit", "call": 2, "status": 200, "seconds": 6.203, "bytes": 82683, "items": 24, "new": 24, "total": 48, "error": null, "at": "2026-12-16T17:01:30Z"}
+{"api": "scrapecreators", "job": "comments", "call": 1, "status": 200, "seconds": 7.873, "bytes": 101630, "items": 25, "new": 25, "total": 25, "error": null, "at": "2026-12-16T17:01:38Z"}
+{"api": "scrapecreators", "job": "comments", "call": 2, "status": 200, "seconds": 3.003, "bytes": 18745, "items": 10, "new": 10, "total": 35, "error": null, "at": "2026-12-16T17:01:41Z"}
+{"api": "scrapecreators", "job": "comments", "call": 3, "status": 200, "seconds": 4.522, "bytes": 6495, "items": 4, "new": 4, "total": 39, "error": null, "at": "2026-12-16T17:01:45Z"}
+{"api": "scrapecreators", "job": "comments", "call": 4, "status": 200, "seconds": 3.698, "bytes": 14645, "items": 6, "new": 6, "total": 45, "error": null, "at": "2026-12-16T17:01:49Z"}
+{"api": "scrapecreators", "job": "comments", "call": 5, "status": 200, "seconds": 3.702, "bytes": 2917, "items": 2, "new": 2, "total": 47, "error": null, "at": "2026-12-16T17:01:53Z"}
+{"api": "scrapecreators", "job": "comments", "call": 6, "status": 200, "seconds": 3.675, "bytes": 1776, "items": 2, "new": 2, "total": 49, "error": null, "at": "2026-12-16T17:01:57Z"}
+{"api": "scrapecreators", "job": "comments", "call": 7, "status": 200, "seconds": 3.817, "bytes": 3009, "items": 2, "new": 2, "total": 51, "error": null, "at": "2026-12-16T17:02:00Z"}
+{"api": "scrapecreators", "job": "comments", "call": 8, "status": 200, "seconds": 2.777, "bytes": 5894, "items": 5, "new": 5, "total": 56, "error": null, "at": "2026-12-16T17:02:03Z"}
+{"api": "scrapecreators", "job": "comments", "call": 9, "status": 200, "seconds": 3.276, "bytes": 2178, "items": 1, "new": 1, "total": 57, "error": null, "at": "2026-12-16T17:02:06Z"}
+{"api": "scrapecreators", "job": "comments", "call": 10, "status": 200, "seconds": 5.959, "bytes": 23577, "items": 3, "new": 3, "total": 60, "error": null, "at": "2026-12-16T17:02:12Z"}
+{"api": "scrapecreators", "job": "comments", "call": 11, "status": 200, "seconds": 6.566, "bytes": 33261, "items": 5, "new": 5, "total": 65, "error": null, "at": "2026-12-16T17:02:19Z"}
+{"api": "scrapecreators", "job": "comments", "call": 12, "status": 200, "seconds": 3.539, "bytes": 1986, "items": 1, "new": 1, "total": 66, "error": null, "at": "2026-12-16T17:02:22Z"}
+{"api": "scrapecreators", "job": "comments", "call": 13, "status": 200, "seconds": 3.016, "bytes": 1574, "items": 1, "new": 1, "total": 67, "error": null, "at": "2026-12-16T17:02:26Z"}
+{"api": "scrapecreators", "job": "comments", "call": 14, "status": 200, "seconds": 4.334, "bytes": 3609, "items": 2, "new": 2, "total": 69, "error": null, "at": "2026-12-16T17:02:30Z"}
+{"api": "scrapecreators", "job": "comments", "call": 15, "status": 200, "seconds": 3.203, "bytes": 872, "items": 1, "new": 1, "total": 70, "error": null, "at": "2026-12-16T17:02:33Z"}
+{"api": "scrapecreators", "job": "comments", "call": 16, "status": 200, "seconds": 3.337, "bytes": 7578, "items": 5, "new": 5, "total": 75, "error": null, "at": "2026-12-16T17:02:36Z"}
+{"api": "scrapecreators", "job": "comments", "call": 17, "status": 200, "seconds": 2.728, "bytes": 1112, "items": 1, "new": 1, "total": 76, "error": null, "at": "2026-12-16T17:02:39Z"}
+{"api": "scrapecreators", "job": "comments", "call": 18, "status": 200, "seconds": 3.045, "bytes": 1845, "items": 2, "new": 2, "total": 78, "error": null, "at": "2026-12-16T17:02:42Z"}
+{"api": "scrapecreators", "job": "comments", "call": 19, "status": 200, "seconds": 5.022, "bytes": 120165, "items": 89, "new": 89, "total": 167, "error": null, "at": "2026-12-16T17:02:47Z"}
+{"api": "scrapecreators", "job": "comments", "call": 20, "status": 200, "seconds": 3.254, "bytes": 686, "items": 1, "new": 1, "total": 168, "error": null, "at": "2026-12-16T17:02:50Z"}
+{"api": "scrapecreators", "job": "comments", "call": 21, "status": 200, "seconds": 4.364, "bytes": 3418, "items": 3, "new": 3, "total": 171, "error": null, "at": "2026-12-16T17:02:55Z"}
+{"api": "scrapecreators", "job": "comments", "call": 22, "status": 200, "seconds": 4.492, "bytes": 1281, "items": 1, "new": 0, "total": 171, "error": null, "at": "2026-12-16T17:02:59Z"}
+{"api": "scrapecreators", "job": "comments", "call": 23, "status": 200, "seconds": 4.176, "bytes": 2883, "items": 3, "new": 3, "total": 174, "error": null, "at": "2026-12-16T17:03:03Z"}
+{"api": "scrapecreators", "job": "comments", "call": 24, "status": 200, "seconds": 3.835, "bytes": 73, "items": 0, "new": 0, "total": 174, "error": null, "at": "2026-12-16T17:03:07Z"}
+{"api": "scrapecreators", "job": "comments", "call": 25, "status": 200, "seconds": 4.314, "bytes": 1641, "items": 2, "new": 2, "total": 176, "error": null, "at": "2026-12-16T17:03:12Z"}
+{"api": "scrapecreators", "job": "comments", "call": 26, "status": 200, "seconds": 3.272, "bytes": 7904, "items": 3, "new": 3, "total": 179, "error": null, "at": "2026-12-16T17:03:15Z"}
+{"api": "scrapecreators", "job": "comments", "call": 27, "status": 200, "seconds": 3.775, "bytes": 705, "items": 1, "new": 0, "total": 179, "error": null, "at": "2026-12-16T17:03:19Z"}
+{"api": "scrapecreators", "job": "comments", "call": 28, "status": 200, "seconds": 3.399, "bytes": 899, "items": 1, "new": 0, "total": 179, "error": null, "at": "2026-12-16T17:03:22Z"}
+{"api": "scrapecreators", "job": "comments", "call": 29, "status": 200, "seconds": 2.248, "bytes": 4686, "items": 4, "new": 4, "total": 183, "error": null, "at": "2026-12-16T17:03:24Z"}
+{"api": "scrapecreators", "job": "comments", "call": 30, "status": 200, "seconds": 3.867, "bytes": 1426, "items": 1, "new": 1, "total": 184, "error": null, "at": "2026-12-16T17:03:28Z"}
+{"api": "scrapecreators", "job": "comments", "call": 31, "status": 200, "seconds": 4.432, "bytes": 3234, "items": 1, "new": 0, "total": 184, "error": null, "at": "2026-12-16T17:03:33Z"}
+{"api": "scrapecreators", "job": "comments", "call": 32, "status": 200, "seconds": 3.501, "bytes": 1388, "items": 1, "new": 0, "total": 184, "error": null, "at": "2026-12-16T17:03:36Z"}
+{"api": "scrapecreators", "job": "comments", "call": 33, "status": 200, "seconds": 3.384, "bytes": 895, "items": 1, "new": 0, "total": 184, "error": null, "at": "2026-12-16T17:03:40Z"}
+{"api": "scrapecreators", "job": "comments", "call": 34, "status": 200, "seconds": 4.129, "bytes": 895, "items": 1, "new": 0, "total": 184, "error": null, "at": "2026-12-16T17:03:44Z"}
+{"api": "scrapecreators", "job": "comments", "call": 35, "status": 200, "seconds": 2.34, "bytes": 1406, "items": 1, "new": 0, "total": 184, "error": null, "at": "2026-12-16T17:03:46Z"}
+{"api": "scrapecreators", "job": "comments", "call": 36, "status": 200, "seconds": 2.772, "bytes": 1872, "items": 2, "new": 2, "total": 186, "error": null, "at": "2026-12-16T17:03:49Z"}
+{"api": "scrapecreators", "job": "comments", "call": 37, "status": 200, "seconds": 4.727, "bytes": 1612, "items": 1, "new": 0, "total": 186, "error": null, "at": "2026-12-16T17:03:54Z"}
+{"api": "scrapecreators", "job": "comments", "call": 38, "status": 200, "seconds": 1.939, "bytes": 4617, "items": 3, "new": 3, "total": 189, "error": null, "at": "2026-12-16T17:03:55Z"}
+{"api": "scrapecreators", "job": "comments", "call": 39, "status": 200, "seconds": 3.164, "bytes": 891, "items": 1, "new": 0, "total": 189, "error": null, "at": "2026-12-16T17:03:59Z"}
+{"api": "scrapecreators", "job": "comments", "call": 40, "status": 200, "seconds": 2.088, "bytes": 7896, "items": 1, "new": 0, "total": 189, "error": null, "at": "2026-12-16T17:04:01Z"}
+{"api": "scrapecreators", "job": "comments", "call": 41, "status": 200, "seconds": 14.249, "bytes": 30330, "items": 6, "new": 6, "total": 195, "error": null, "at": "2026-12-16T17:04:15Z"}
+{"api": "scrapecreators", "job": "comments", "call": 42, "status": 200, "seconds": 3.637, "bytes": 4265, "items": 1, "new": 0, "total": 195, "error": null, "at": "2026-12-16T17:04:19Z"}
+{"api": "scrapecreators", "job": "comments", "call": 43, "status": 200, "seconds": 3.377, "bytes": 2909, "items": 1, "new": 0, "total": 195, "error": null, "at": "2026-12-16T17:04:22Z"}
+{"api": "scrapecreators", "job": "comments", "call": 44, "status": 200, "seconds": 3.913, "bytes": 2009, "items": 0, "new": 0, "total": 195, "error": null, "at": "2026-12-16T17:04:26Z"}
+{"api": "scrapecreators", "job": "comments", "call": 45, "status": 200, "seconds": 3.309, "bytes": 1559, "items": 1, "new": 0, "total": 195, "error": null, "at": "2026-12-16T17:04:29Z"}
+{"api": "scrapecreators", "job": "comments", "call": 46, "status": 200, "seconds": 4.611, "bytes": 1551, "items": 1, "new": 0, "total": 195, "error": null, "at": "2026-12-16T17:04:34Z"}
+{"api": "scrapecreators", "job": "comments", "call": 47, "status": 200, "seconds": 3.367, "bytes": 1191, "items": 1, "new": 0, "total": 195, "error": null, "at": "2026-12-16T17:04:37Z"}
+{"api": "scrapecreators", "job": "comments", "call": 48, "status": 200, "seconds": 1.627, "bytes": 10699, "items": 7, "new": 7, "total": 202, "error": null, "at": "2026-12-16T17:04:39Z"}
+{"api": "scrapecreators", "job": "comments", "call": 49, "status": 200, "seconds": 4.223, "bytes": 799, "items": 1, "new": 0, "total": 202, "error": null, "at": "2026-12-16T17:04:43Z"}
+{"api": "scrapecreators", "job": "comments", "call": 50, "status": 200, "seconds": 2.964, "bytes": 4966, "items": 5, "new": 5, "total": 207, "error": null, "at": "2026-12-16T17:04:46Z"}
+{"api": "scrapecreators", "job": "comments", "call": 51, "status": 200, "seconds": 3.394, "bytes": 1123, "items": 1, "new": 0, "total": 207, "error": null, "at": "2026-12-16T17:04:49Z"}
+{"api": "scrapecreators", "job": "comments", "call": 52, "status": 200, "seconds": 3.105, "bytes": 2550, "items": 3, "new": 3, "total": 210, "error": null, "at": "2026-12-16T17:04:52Z"}
+{"api": "scrapecreators", "job": "comments", "call": 53, "status": 200, "seconds": 4.252, "bytes": 2125, "items": 2, "new": 2, "total": 212, "error": null, "at": "2026-12-16T17:04:57Z"}
+{"api": "scrapecreators", "job": "comments", "call": 54, "status": 200, "seconds": 4.146, "bytes": 1019, "items": 1, "new": 0, "total": 212, "error": null, "at": "2026-12-16T17:05:01Z"}
+{"api": "scrapecreators", "job": "comments", "call": 55, "status": 200, "seconds": 3.596, "bytes": 676, "items": 1, "new": 1, "total": 213, "error": null, "at": "2026-12-16T17:05:04Z"}
+{"api": "scrapecreators", "job": "comments", "call": 56, "status": 200, "seconds": 3.317, "bytes": 1737, "items": 1, "new": 0, "total": 213, "error": null, "at": "2026-12-16T17:05:08Z"}
+{"api": "scrapecreators", "job": "comments", "call": 57, "status": 200, "seconds": 5.945, "bytes": 73, "items": 0, "new": 0, "total": 213, "error": null, "at": "2026-12-16T17:05:14Z"}
+{"api": "scrapecreators", "job": "comments", "call": 58, "status": 200, "seconds": 3.797, "bytes": 706, "items": 1, "new": 1, "total": 214, "error": null, "at": "2026-12-16T17:05:18Z"}
+{"api": "scrapecreators", "job": "comments", "call": 59, "status": 200, "seconds": 3.686, "bytes": 589, "items": 1, "new": 0, "total": 214, "error": null, "at": "2026-12-16T17:05:21Z"}
+{"api": "scrapecreators", "job": "comments", "call": 60, "status": 200, "seconds": 1.561, "bytes": 722, "items": 1, "new": 1, "total": 215, "error": null, "at": "2026-12-16T17:05:23Z"}
+{"api": "scrapecreators", "job": "comments", "call": 61, "status": 200, "seconds": 3.732, "bytes": 837, "items": 1, "new": 0, "total": 215, "error": null, "at": "2026-12-16T17:05:27Z"}
+{"api": "scrapecreators", "job": "comments", "call": 62, "status": 200, "seconds": 3.413, "bytes": 2133, "items": 2, "new": 2, "total": 217, "error": null, "at": "2026-12-16T17:05:30Z"}
+{"api": "scrapecreators", "job": "comments", "call": 63, "status": 200, "seconds": 3.804, "bytes": 911, "items": 1, "new": 0, "total": 217, "error": null, "at": "2026-12-16T17:05:34Z"}
+{"api": "scrapecreators", "job": "comments", "call": 64, "status": 200, "seconds": 4.412, "bytes": 1464, "items": 1, "new": 0, "total": 217, "error": null, "at": "2026-12-16T17:05:38Z"}
+{"api": "scrapecreators", "job": "comments", "call": 65, "status": 200, "seconds": 3.236, "bytes": 982, "items": 1, "new": 0, "total": 217, "error": null, "at": "2026-12-16T17:05:41Z"}
+{"api": "scrapecreators", "job": "comments", "call": 66, "status": 200, "seconds": 2.584, "bytes": 1080, "items": 1, "new": 1, "total": 218, "error": null, "at": "2026-12-16T17:05:44Z"}
+{"api": "scrapecreators", "job": "comments", "call": 67, "status": 200, "seconds": 4.348, "bytes": 1768, "items": 1, "new": 1, "total": 219, "error": null, "at": "2026-12-16T17:05:48Z"}
+{"api": "scrapecreators", "job": "comments", "call": 68, "status": 200, "seconds": 3.566, "bytes": 762, "items": 1, "new": 1, "total": 220, "error": null, "at": "2026-12-16T17:05:52Z"}
+{"api": "scrapecreators", "job": "comments", "call": 69, "status": 200, "seconds": 3.468, "bytes": 1368, "items": 1, "new": 0, "total": 220, "error": null, "at": "2026-12-16T17:05:55Z"}
+{"api": "scrapecreators", "job": "comments", "call": 70, "status": 200, "seconds": 4.428, "bytes": 1368, "items": 1, "new": 0, "total": 220, "error": null, "at": "2026-12-16T17:06:00Z"}
+{"api": "scrapecreators", "job": "comments", "call": 71, "status": 200, "seconds": 3.271, "bytes": 1007, "items": 1, "new": 0, "total": 220, "error": null, "at": "2026-12-16T17:06:03Z"}
+{"api": "scrapecreators", "job": "comments", "call": 72, "status": 200, "seconds": 3.873, "bytes": 866, "items": 1, "new": 0, "total": 220, "error": null, "at": "2026-12-16T17:06:07Z"}
+{"api": "scrapecreators", "job": "comments", "call": 73, "status": 200, "seconds": 3.273, "bytes": 669, "items": 1, "new": 0, "total": 220, "error": null, "at": "2026-12-16T17:06:10Z"}
+{"api": "scrapecreators", "job": "comments", "call": 74, "status": 200, "seconds": 4.017, "bytes": 956, "items": 1, "new": 1, "total": 221, "error": null, "at": "2026-12-16T17:06:14Z"}
+{"api": "scrapecreators", "job": "comments", "call": 75, "status": 200, "seconds": 3.327, "bytes": 2429, "items": 1, "new": 0, "total": 221, "error": null, "at": "2026-12-16T17:06:18Z"}
+{"api": "scrapecreators", "job": "comments", "call": 76, "status": 200, "seconds": 6.598, "bytes": 73, "items": 0, "new": 0, "total": 221, "error": null, "at": "2026-12-16T17:06:24Z"}
+{"api": "scrapecreators", "job": "comments", "call": 77, "status": 200, "seconds": 2.56, "bytes": 867, "items": 1, "new": 0, "total": 221, "error": null, "at": "2026-12-16T17:06:27Z"}
+{"api": "scrapecreators", "job": "comments", "call": 78, "status": 200, "seconds": 5.073, "bytes": 1173, "items": 1, "new": 0, "total": 221, "error": null, "at": "2026-12-16T17:06:32Z"}
+{"api": "scrapecreators", "job": "comments", "call": 79, "status": 200, "seconds": 3.143, "bytes": 11222, "items": 1, "new": 0, "total": 221, "error": null, "at": "2026-12-16T17:06:35Z"}
+{"api": "scrapecreators", "job": "comments", "call": 80, "status": 200, "seconds": 2.546, "bytes": 1355, "items": 1, "new": 0, "total": 221, "error": null, "at": "2026-12-16T17:06:38Z"}
+{"api": "lobstr", "job": "comments", "call": 1, "status": 200, "seconds": 4.206, "bytes": 465313, "items": 198, "new": 198, "total": 198, "error": null, "at": "2026-12-16T17:10:34Z"}
+{"api": "lobstr", "job": "comments", "call": 2, "status": 200, "seconds": 1.756, "bytes": 47435, "items": 20, "new": 20, "total": 218, "error": null, "at": "2026-12-16T17:10:36Z"}
+{"api": "lobstr", "job": "comments", "call": 3, "status": 200, "seconds": 1.684, "bytes": 14445, "items": 7, "new": 7, "total": 225, "error": null, "at": "2026-12-16T17:10:37Z"}
+{"api": "lobstr", "job": "comments", "call": 4, "status": 200, "seconds": 2.027, "bytes": 8984, "items": 4, "new": 4, "total": 229, "error": null, "at": "2026-12-16T17:10:39Z"}
+{"api": "lobstr", "job": "comments", "call": 5, "status": 200, "seconds": 1.74, "bytes": 7387, "items": 3, "new": 3, "total": 232, "error": null, "at": "2026-12-16T17:10:41Z"}
+{"api": "lobstr", "job": "comments", "call": 6, "status": 200, "seconds": 1.917, "bytes": 13840, "items": 3, "new": 3, "total": 235, "error": null, "at": "2026-12-16T17:10:43Z"}
+{"api": "lobstr", "job": "comments", "call": 7, "status": 200, "seconds": 1.72, "bytes": 2996, "items": 1, "new": 1, "total": 236, "error": null, "at": "2026-12-16T17:10:45Z"}
+{"api": "lobstr", "job": "comments", "call": 8, "status": 200, "seconds": 1.589, "bytes": 6252, "items": 3, "new": 3, "total": 239, "error": null, "at": "2026-12-16T17:10:46Z"}
+{"api": "lobstr", "job": "comments", "call": 9, "status": 200, "seconds": 1.71, "bytes": 2506, "items": 1, "new": 1, "total": 240, "error": null, "at": "2026-12-16T17:10:48Z"}
+{"api": "lobstr", "job": "comments", "call": 10, "status": 200, "seconds": 1.939, "bytes": 5027, "items": 2, "new": 2, "total": 242, "error": null, "at": "2026-12-16T17:10:50Z"}
+{"api": "lobstr", "job": "comments", "call": 11, "status": 200, "seconds": 1.753, "bytes": 2743, "items": 1, "new": 1, "total": 243, "error": null, "at": "2026-12-16T17:10:52Z"}
