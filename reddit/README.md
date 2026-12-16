@@ -86,6 +86,8 @@ One search and one post do not rank anyone: read the tables as what each API ret
 
 - ScrapeCreators and SociaVault take the same parameters and gave the same comments; both still had cursors after
   80 calls (224 comments; 15 of the last 20 calls added no new one).
+- Every API was called in its default comment order. lobstr.io's default, `best`, took 11 calls for the 249
+  comments (200, then the threads Reddit folds, one call each); with `sort: top` it took 3 (200, 45, 4).
 - CaptAPI returned 25 comments with `limit=500` (its maximum) and `hasMore`; its next page answered 502
   ("UPSTREAM_UNAVAILABLE") twice that day.
 - redditapis.com's first answer says `listing_status: truncated`; its `/expanded` call added 2 comments.
