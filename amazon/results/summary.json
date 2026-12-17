@@ -1,0 +1,671 @@
+{
+ "lobstr": {
+  "product": {
+   "status": 200,
+   "seconds": 11.143,
+   "facts": {
+    "title": true,
+    "author": true,
+    "price": true,
+    "list price": true,
+    "rating": true,
+    "ratings count": true,
+    "best sellers rank": true,
+    "publisher": true,
+    "ISBN-13": true,
+    "other formats": true,
+    "offers count": true,
+    "customers say": true,
+    "description": true
+   },
+   "found": 13,
+   "cost": 0.006
+  },
+  "product_de": {
+   "status": 200,
+   "seconds": 4.631,
+   "facts": {
+    "title": true,
+    "price in euros": true,
+    "rating": true,
+    "ratings count": true
+   },
+   "found": 4,
+   "cost": 0.006
+  },
+  "search": {
+   "calls": 3,
+   "pages": [
+    [
+     14,
+     33
+    ],
+    [
+     14,
+     19
+    ],
+    [
+     14,
+     28
+    ]
+   ],
+   "organic": 41,
+   "sponsored": 61,
+   "seconds": 11.3,
+   "cost": 0.018,
+   "per_1000_organic": 0.44
+  },
+  "offers": {
+   "calls": 17,
+   "offers": 167,
+   "seconds": 52.7,
+   "cost": 0.034
+  }
+ },
+ "rainforest": {
+  "product": {
+   "status": 200,
+   "seconds": 6.092,
+   "facts": {
+    "title": true,
+    "author": true,
+    "price": true,
+    "list price": true,
+    "rating": true,
+    "ratings count": true,
+    "best sellers rank": true,
+    "publisher": true,
+    "ISBN-13": true,
+    "other formats": true,
+    "offers count": true,
+    "customers say": false,
+    "description": true
+   },
+   "found": 12,
+   "cost": 0.046
+  },
+  "product_de": {
+   "status": 200,
+   "seconds": 4.839,
+   "facts": {
+    "title": true,
+    "price in euros": true,
+    "rating": true,
+    "ratings count": true
+   },
+   "found": 4,
+   "cost": 0.046
+  },
+  "search": {
+   "calls": 3,
+   "pages": [
+    [
+     16,
+     18
+    ],
+    [
+     16,
+     30
+    ],
+    [
+     16,
+     30
+    ]
+   ],
+   "organic": 43,
+   "sponsored": 38,
+   "seconds": 15.2,
+   "cost": 0.138,
+   "per_1000_organic": 3.21
+  },
+  "offers": {
+   "calls": 18,
+   "offers": 167,
+   "seconds": 42.2,
+   "cost": 0.828
+  }
+ },
+ "scraperapi": {
+  "product": {
+   "status": 200,
+   "seconds": 3.849,
+   "facts": {
+    "title": true,
+    "author": true,
+    "price": true,
+    "list price": true,
+    "rating": true,
+    "ratings count": true,
+    "best sellers rank": true,
+    "publisher": true,
+    "ISBN-13": true,
+    "other formats": true,
+    "offers count": false,
+    "customers say": false,
+    "description": false
+   },
+   "found": 10,
+   "cost": 0.00245
+  },
+  "product_de": {
+   "status": 200,
+   "seconds": 3.442,
+   "facts": {
+    "title": true,
+    "price in euros": true,
+    "rating": true,
+    "ratings count": true
+   },
+   "found": 4,
+   "cost": 0.00245
+  },
+  "search": {
+   "calls": 3,
+   "pages": [
+    [
+     18,
+     0
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     17,
+     0
+    ]
+   ],
+   "organic": 47,
+   "sponsored": 0,
+   "seconds": 7.0,
+   "cost": 0.00735,
+   "per_1000_organic": 0.16
+  },
+  "offers": {
+   "calls": 1,
+   "offers": 11,
+   "seconds": 3.3,
+   "cost": 0.00245
+  }
+ },
+ "scrapingdog": {
+  "product": {
+   "status": 200,
+   "seconds": 4.866,
+   "facts": {
+    "title": true,
+    "author": true,
+    "price": true,
+    "list price": true,
+    "rating": true,
+    "ratings count": true,
+    "best sellers rank": true,
+    "publisher": true,
+    "ISBN-13": true,
+    "other formats": false,
+    "offers count": false,
+    "customers say": true,
+    "description": true
+   },
+   "found": 11,
+   "cost": 0.0002
+  },
+  "product_de": {
+   "status": 200,
+   "seconds": 3.873,
+   "facts": {
+    "title": true,
+    "price in euros": true,
+    "rating": true,
+    "ratings count": true
+   },
+   "found": 4,
+   "cost": 0.0002
+  },
+  "search": {
+   "calls": 3,
+   "pages": [
+    [
+     16,
+     16
+    ],
+    [
+     16,
+     14
+    ],
+    [
+     16,
+     5
+    ]
+   ],
+   "organic": 44,
+   "sponsored": 22,
+   "seconds": 9.6,
+   "cost": 0.0006,
+   "per_1000_organic": 0.01
+  },
+  "offers": {
+   "calls": 1,
+   "offers": 11,
+   "seconds": 2.2,
+   "cost": 0.0002
+  }
+ },
+ "serpapi": {
+  "product": {
+   "status": 200,
+   "seconds": 7.279,
+   "facts": {
+    "title": true,
+    "author": true,
+    "price": true,
+    "list price": true,
+    "rating": true,
+    "ratings count": true,
+    "best sellers rank": true,
+    "publisher": true,
+    "ISBN-13": true,
+    "other formats": true,
+    "offers count": false,
+    "customers say": true,
+    "description": true
+   },
+   "found": 12,
+   "cost": 0.025
+  },
+  "product_de": {
+   "status": 200,
+   "seconds": 3.818,
+   "facts": {
+    "title": true,
+    "price in euros": true,
+    "rating": true,
+    "ratings count": true
+   },
+   "found": 4,
+   "cost": 0.025
+  },
+  "search": {
+   "calls": 3,
+   "pages": [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     0
+    ]
+   ],
+   "organic": 48,
+   "sponsored": 0,
+   "seconds": 6.2,
+   "cost": 0.075,
+   "per_1000_organic": 1.56
+  },
+  "offers": {
+   "calls": 1,
+   "offers": 10,
+   "seconds": 18.8,
+   "cost": 0.025
+  }
+ },
+ "scrapingbee": {
+  "product": {
+   "status": 200,
+   "seconds": 4.342,
+   "facts": {
+    "title": true,
+    "author": true,
+    "price": true,
+    "list price": true,
+    "rating": true,
+    "ratings count": true,
+    "best sellers rank": true,
+    "publisher": true,
+    "ISBN-13": true,
+    "other formats": true,
+    "offers count": true,
+    "customers say": false,
+    "description": true
+   },
+   "found": 12,
+   "cost": 0.00095
+  },
+  "product_de": {
+   "status": 200,
+   "seconds": 2.996,
+   "facts": {
+    "title": true,
+    "price in euros": true,
+    "rating": true,
+    "ratings count": true
+   },
+   "found": 4,
+   "cost": 0.00095
+  },
+  "search": {
+   "calls": 3,
+   "pages": [
+    [
+     17,
+     21
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     16,
+     10
+    ]
+   ],
+   "organic": 49,
+   "sponsored": 32,
+   "seconds": 8.0,
+   "cost": 0.00285,
+   "per_1000_organic": 0.06
+  },
+  "offers": {
+   "calls": 1,
+   "offers": 10,
+   "seconds": 2.6,
+   "cost": 0.00095
+  }
+ },
+ "oxylabs": {
+  "product": {
+   "status": 200,
+   "seconds": 8.401,
+   "facts": {
+    "title": true,
+    "author": true,
+    "price": true,
+    "list price": true,
+    "rating": true,
+    "ratings count": true,
+    "best sellers rank": true,
+    "publisher": true,
+    "ISBN-13": true,
+    "other formats": true,
+    "offers count": true,
+    "customers say": false,
+    "description": true
+   },
+   "found": 12,
+   "cost": 0.0005
+  },
+  "product_de": {
+   "status": 200,
+   "seconds": 2.522,
+   "facts": {
+    "title": true,
+    "price in euros": true,
+    "rating": true,
+    "ratings count": true
+   },
+   "found": 4,
+   "cost": 0.0005
+  },
+  "search": {
+   "calls": 3,
+   "pages": [
+    [
+     17,
+     10
+    ],
+    [
+     16,
+     12
+    ],
+    [
+     16,
+     14
+    ]
+   ],
+   "organic": 45,
+   "sponsored": 23,
+   "seconds": 7.2,
+   "cost": 0.0015,
+   "per_1000_organic": 0.03
+  },
+  "offers": {
+   "calls": 18,
+   "offers": 167,
+   "seconds": 50.8,
+   "cost": 0.009
+  }
+ },
+ "dataforseo": {
+  "product": {
+   "status": 200,
+   "seconds": 16.723,
+   "facts": {
+    "title": true,
+    "author": true,
+    "price": false,
+    "list price": false,
+    "rating": true,
+    "ratings count": true,
+    "best sellers rank": true,
+    "publisher": true,
+    "ISBN-13": true,
+    "other formats": false,
+    "offers count": false,
+    "customers say": false,
+    "description": true
+   },
+   "found": 8,
+   "cost": 0.005
+  },
+  "product_de": {
+   "status": 200,
+   "seconds": 10.731,
+   "facts": {
+    "title": true,
+    "price in euros": true,
+    "rating": true,
+    "ratings count": true
+   },
+   "found": 4,
+   "cost": 0.005
+  },
+  "search": {
+   "calls": 1,
+   "pages": [
+    [
+     53,
+     7
+    ]
+   ],
+   "organic": 53,
+   "sponsored": 7,
+   "seconds": 50.0,
+   "cost": 0.0066,
+   "per_1000_organic": 0.12
+  },
+  "offers": {
+   "calls": 1,
+   "offers": 101,
+   "seconds": 63.0,
+   "cost": 0.0033
+  }
+ },
+ "brightdata": {
+  "product": {
+   "status": 200,
+   "seconds": 10.284,
+   "facts": {
+    "title": true,
+    "author": true,
+    "price": true,
+    "list price": false,
+    "rating": true,
+    "ratings count": true,
+    "best sellers rank": true,
+    "publisher": true,
+    "ISBN-13": true,
+    "other formats": true,
+    "offers count": false,
+    "customers say": true,
+    "description": true
+   },
+   "found": 11,
+   "cost": 0.0015
+  },
+  "product_de": {
+   "status": 200,
+   "seconds": 8.934,
+   "facts": {
+    "title": true,
+    "price in euros": true,
+    "rating": true,
+    "ratings count": true
+   },
+   "found": 4,
+   "cost": 0.0015
+  },
+  "search": {
+   "calls": 1,
+   "pages": [
+    [
+     48,
+     43
+    ]
+   ],
+   "organic": 48,
+   "sponsored": 43,
+   "seconds": 104.2,
+   "cost": 0.141,
+   "per_1000_organic": 2.94
+  },
+  "offers": {
+   "calls": 1,
+   "offers": 10,
+   "seconds": 35.2,
+   "cost": 0.0015
+  }
+ },
+ "apify": {
+  "product": {
+   "status": 200,
+   "seconds": 8.097,
+   "facts": {
+    "title": true,
+    "author": true,
+    "price": true,
+    "list price": true,
+    "rating": true,
+    "ratings count": true,
+    "best sellers rank": true,
+    "publisher": true,
+    "ISBN-13": true,
+    "other formats": false,
+    "offers count": false,
+    "customers say": true,
+    "description": true
+   },
+   "found": 11,
+   "cost": 0.004
+  },
+  "product_de": {
+   "status": 200,
+   "seconds": 8.667,
+   "facts": {
+    "title": true,
+    "price in euros": true,
+    "rating": true,
+    "ratings count": true
+   },
+   "found": 4,
+   "cost": 0.004
+  },
+  "search": {
+   "calls": 1,
+   "pages": [
+    [
+     43,
+     0
+    ]
+   ],
+   "organic": 43,
+   "sponsored": 0,
+   "seconds": 12.0,
+   "cost": 0.172,
+   "per_1000_organic": 4.0
+  },
+  "offers": {
+   "calls": 1,
+   "offers": 167,
+   "seconds": 17.6,
+   "cost": 0.004
+  }
+ },
+ "rapidapi": {
+  "product": {
+   "status": 200,
+   "seconds": 31.975,
+   "facts": {
+    "title": true,
+    "author": true,
+    "price": true,
+    "list price": true,
+    "rating": true,
+    "ratings count": true,
+    "best sellers rank": true,
+    "publisher": true,
+    "ISBN-13": true,
+    "other formats": true,
+    "offers count": true,
+    "customers say": true,
+    "description": true
+   },
+   "found": 13,
+   "cost": 0.0025
+  },
+  "product_de": {
+   "status": 200,
+   "seconds": 6.724,
+   "facts": {
+    "title": true,
+    "price in euros": true,
+    "rating": true,
+    "ratings count": true
+   },
+   "found": 4,
+   "cost": 0.0025
+  },
+  "search": {
+   "calls": 3,
+   "pages": [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     0
+    ]
+   ],
+   "organic": 47,
+   "sponsored": 0,
+   "seconds": 7.1,
+   "cost": 0.0075,
+   "per_1000_organic": 0.16
+  },
+  "offers": {
+   "calls": 18,
+   "offers": 165,
+   "seconds": 120.4,
+   "cost": 0.045
+  }
+ }
+}
