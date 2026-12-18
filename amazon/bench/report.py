@@ -1,7 +1,7 @@
 """Reads raw/ and results/calls.jsonl, writes results/summary.json and prints the tables of the README.
     python3 bench/report.py
 Prices: the list price of each API's entry paid plan, read on 17 December 2026, applied to the calls that answered
-(a failed call is counted as free); where an answer states its own cost (DataForSEO, lobstr.io), that cost."""
+(a failed call is counted as free); where an answer states its own cost (DataForSEO), that cost."""
 import json, pathlib, sys
 from common import ROOT
 from parse import search_rows, offers
@@ -18,16 +18,12 @@ def _rows(a):
     return j if isinstance(j, list) else []
 
 
-def _lobstr(job, a):
-    return 0.002 * ((a.get("json") or {}).get("cost") or {}).get("credits", 0)
-
-
 def _dfs(job, a):
     return ((a.get("json") or {}).get("tasks") or [{}])[0].get("cost") or 0
 
 
 PRICE = {
-    "lobstr": ("Starter, $20 a month for 10,000 credits; 3 credits a search page or a product, 1 a page of offers", _lobstr),
+    "lobstr": ("Starter, $20 a month for 10,000 credits; 1 credit a call since 17 December 2026, 20:43 UTC", lambda job, a: 0.002),
     "rainforest": ("Hobbyist, $23 a month (billed yearly) for 500 credits; 1 credit a call", lambda job, a: 23 / 500),
     "scraperapi": ("Hobby, $49 a month for 100,000 credits; 5 credits an Amazon call", lambda job, a: 5 * 49 / 100_000),
     "scrapingdog": ("Lite, $40 a month for 200,000 credits; 1 credit an Amazon call", lambda job, a: 40 / 200_000),

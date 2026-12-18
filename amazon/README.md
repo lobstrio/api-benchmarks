@@ -32,7 +32,9 @@ One search and one product do not rank anyone: read the tables as what each API 
   its title, a price in euros, its rating (4.7) and its ratings count; offers as listed, a page that repeats the one
   before counted once.
 - **Prices** (`bench/report.py`): the list price of each API's entry paid plan, read on 17 December 2026, applied to
-  the calls that answered; DataForSEO's and lobstr.io's answers state their own cost, which is used.
+  the calls that answered; DataForSEO's answers state their own cost, which is used. lobstr.io's price went down
+  to 1 credit a call at 20:43 UTC that day, after the run (3 credits a product or a search page before): its calls
+  are priced at 1 credit, $0.002 on Starter.
 - **Raw answers** stay private (they hold sellers' names); `results/` holds only the measures.
 
 ## Results
@@ -41,7 +43,7 @@ One search and one product do not rank anyone: read the tables as what each API 
 
 | API | Facts found (of 13) | Missing | Seconds | Cost |
 |---|---|---|---|---|
-| lobstr.io | 13 | none | 11.143 | $0.0060 |
+| lobstr.io | 13 | none | 11.143 | $0.0020 |
 | RapidAPI (Real-Time Amazon Data) | 13 | none | 31.975 | $0.0025 |
 | Rainforest API | 12 | customers say | 6.092 | $0.0460 |
 | SerpApi | 12 | offers count | 7.279 | $0.0250 |
@@ -57,7 +59,7 @@ One search and one product do not rank anyone: read the tables as what each API 
 
 | API | Facts found: title, price in euros, rating, ratings count (of 4) | Seconds | Cost |
 |---|---|---|---|
-| lobstr.io | 4 | 4.631 | $0.0060 |
+| lobstr.io | 4 | 4.631 | $0.0020 |
 | Rainforest API | 4 | 4.839 | $0.0460 |
 | ScraperAPI | 4 | 3.442 | $0.0024 |
 | Scrapingdog | 4 | 3.873 | $0.0002 |
@@ -77,9 +79,9 @@ One search and one product do not rank anyone: read the tables as what each API 
 | Oxylabs | 17 / 16 / 16 | 10 / 12 / 14 | 45 | 3 | 7.2 | $0.0015 | $0.03 |
 | ScrapingBee | 17 / 16 / 16 | 21 / 17 / 10 | 49 | 3 | 8.0 | $0.0029 | $0.06 |
 | DataForSEO | 53 | 7 | 53 | 1 | 50.0 | $0.0066 | $0.12 |
+| lobstr.io | 14 / 14 / 14 | 33 / 19 / 28 | 41 | 3 | 11.3 | $0.0060 | $0.15 |
 | ScraperAPI | 18 / 21 / 17 | 0 / 0 / 0 | 47 | 3 | 7.0 | $0.0073 | $0.16 |
 | RapidAPI (Real-Time Amazon Data) | 16 / 16 / 16 | 0 / 0 / 0 | 47 | 3 | 7.1 | $0.0075 | $0.16 |
-| lobstr.io | 14 / 14 / 14 | 33 / 19 / 28 | 41 | 3 | 11.3 | $0.0180 | $0.44 |
 | SerpApi | 16 / 16 / 16 | 0 / 0 / 0 | 48 | 3 | 6.2 | $0.0750 | $1.56 |
 | Bright Data | 48 | 43 | 48 | 1 | 104.2 | $0.1410 | $2.94 |
 | Rainforest API | 16 / 16 / 16 | 18 / 30 / 30 | 43 | 3 | 15.2 | $0.1380 | $3.21 |
