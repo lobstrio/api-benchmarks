@@ -24,7 +24,7 @@ def _dfs(job, a):
 
 PRICE = {
     "lobstr": ("Starter, $20 a month for 10,000 credits; 1 credit a call since 17 December 2026, 20:43 UTC", lambda job, a: 0.002),
-    "rainforest": ("Hobbyist, $23 a month (billed yearly) for 500 credits; 1 credit a call", lambda job, a: 23 / 500),
+    "rainforest": ("Hobbyist, $18 a month billed yearly for 500 credits, read again on 18 December 2026; 1 credit a call", lambda job, a: 18 / 500),
     "scraperapi": ("Hobby, $49 a month for 100,000 credits; 5 credits an Amazon call", lambda job, a: 5 * 49 / 100_000),
     "scrapingdog": ("Lite, $40 a month for 200,000 credits; 1 credit an Amazon call", lambda job, a: 40 / 200_000),
     "serpapi": ("Starter, $25 a month for 1,000 searches; 1 search a call", lambda job, a: 25 / 1_000),

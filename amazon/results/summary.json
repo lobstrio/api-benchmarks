@@ -82,7 +82,7 @@
     "description": true
    },
    "found": 12,
-   "cost": 0.046
+   "cost": 0.036
   },
   "product_de": {
    "status": 200,
@@ -94,7 +94,7 @@
     "ratings count": true
    },
    "found": 4,
-   "cost": 0.046
+   "cost": 0.036
   },
   "search": {
    "calls": 3,
@@ -115,14 +115,14 @@
    "organic": 43,
    "sponsored": 38,
    "seconds": 15.2,
-   "cost": 0.138,
-   "per_1000_organic": 3.21
+   "cost": 0.108,
+   "per_1000_organic": 2.51
   },
   "offers": {
    "calls": 18,
    "offers": 167,
    "seconds": 42.2,
-   "cost": 0.828
+   "cost": 0.648
   }
  },
  "scraperapi": {

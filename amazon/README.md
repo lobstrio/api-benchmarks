@@ -45,7 +45,7 @@ One search and one product do not rank anyone: read the tables as what each API 
 |---|---|---|---|---|
 | lobstr.io | 13 | none | 11.143 | $0.0020 |
 | RapidAPI (Real-Time Amazon Data) | 13 | none | 31.975 | $0.0025 |
-| Rainforest API | 12 | customers say | 6.092 | $0.0460 |
+| Rainforest API | 12 | customers say | 6.092 | $0.0360 |
 | SerpApi | 12 | offers count | 7.279 | $0.0250 |
 | ScrapingBee | 12 | customers say | 4.342 | $0.0009 |
 | Oxylabs | 12 | customers say | 8.401 | $0.0005 |
@@ -60,7 +60,7 @@ One search and one product do not rank anyone: read the tables as what each API 
 | API | Facts found: title, price in euros, rating, ratings count (of 4) | Seconds | Cost |
 |---|---|---|---|
 | lobstr.io | 4 | 4.631 | $0.0020 |
-| Rainforest API | 4 | 4.839 | $0.0460 |
+| Rainforest API | 4 | 4.839 | $0.0360 |
 | ScraperAPI | 4 | 3.442 | $0.0024 |
 | Scrapingdog | 4 | 3.873 | $0.0002 |
 | SerpApi | 4 | 3.818 | $0.0250 |
@@ -83,8 +83,8 @@ One search and one product do not rank anyone: read the tables as what each API 
 | ScraperAPI | 18 / 21 / 17 | 0 / 0 / 0 | 47 | 3 | 7.0 | $0.0073 | $0.16 |
 | RapidAPI (Real-Time Amazon Data) | 16 / 16 / 16 | 0 / 0 / 0 | 47 | 3 | 7.1 | $0.0075 | $0.16 |
 | SerpApi | 16 / 16 / 16 | 0 / 0 / 0 | 48 | 3 | 6.2 | $0.0750 | $1.56 |
+| Rainforest API | 16 / 16 / 16 | 18 / 30 / 30 | 43 | 3 | 15.2 | $0.1080 | $2.51 |
 | Bright Data | 48 | 43 | 48 | 1 | 104.2 | $0.1410 | $2.94 |
-| Rainforest API | 16 / 16 / 16 | 18 / 30 / 30 | 43 | 3 | 15.2 | $0.1380 | $3.21 |
 | Apify (junglee/amazon-crawler) | 43 | 0 | 43 | 1 | 12.0 | $0.1720 | $4.00 |
 
 ### Every offer of Atomic Habits on amazon.com
@@ -92,7 +92,7 @@ One search and one product do not rank anyone: read the tables as what each API 
 | API | Offers | Calls | Seconds | Cost |
 |---|---|---|---|---|
 | lobstr.io | 167 | 17 | 52.7 | $0.0340 |
-| Rainforest API | 167 | 18 | 42.2 | $0.8280 |
+| Rainforest API | 167 | 18 | 42.2 | $0.6480 |
 | Oxylabs | 167 | 18 | 50.8 | $0.0090 |
 | Apify (junglee/amazon-crawler) | 167 | 1 | 17.6 | $0.0040 |
 | RapidAPI (Real-Time Amazon Data) | 165 | 18 | 120.4 | $0.0450 |
@@ -115,4 +115,4 @@ One search and one product do not rank anyone: read the tables as what each API 
 - Oxylabs answered pages 18 to 20 of the offers with page 17's 7 offers again; the run stops at the first repeat.
 - DataForSEO's `amazon/asin` answer gives a price range (17.91 to 27), not the buy box's price.
 - Bright Data's search took one call of 104 seconds for its 3 pages; Apify's, 12 seconds.
-- Rainforest API's Hobbyist plan ($23 a month for 500 credits) is billed yearly.
+- Rainforest API's Hobbyist plan, read again on 18 December 2026: $18 a month, billed yearly, for 500 credits (its page shows no monthly price for it). Its calls are priced at that rate.
