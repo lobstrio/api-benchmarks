@@ -1,0 +1,38 @@
+{
+ "apify_epic/search": {
+  "apify-default-dataset-item": 96,
+  "tracked-search": 0,
+  "apify-actor-start": 1,
+  "item-details": 0
+ },
+ "apify_epic/item": {
+  "apify-default-dataset-item": 1,
+  "tracked-search": 0,
+  "apify-actor-start": 1,
+  "item-details": 1
+ },
+ "apify_epic/reviews": {
+  "apify-default-dataset-item": 1,
+  "tracked-search": 0,
+  "apify-actor-start": 1,
+  "item-details": 0
+ },
+ "apify_topapi/search": {
+  "item": 96,
+  "item-details": 0,
+  "seller-details": 0,
+  "seller-review": 0
+ },
+ "apify_topapi/item": {
+  "item": 1,
+  "item-details": 0,
+  "seller-details": 0,
+  "seller-review": 0
+ },
+ "apify_topapi/reviews": {
+  "item": 1,
+  "item-details": 0,
+  "seller-details": 0,
+  "seller-review": 20
+ }
+}
