@@ -1,4 +1,4 @@
-"""Reads raw/ and results/calls.jsonl, prints the three tables of the README:
+"""Reads raw/ and results/calls.jsonl, prints the three tables of the README and writes results/summary.json:
     python3 bench/report.py
 Prices: the list price of each API's entry paid plan, read on 20 December 2026 (PRICE below), applied to what each
 call is billed (its credits, requests or events)."""
@@ -99,6 +99,7 @@ def item_facts(api, r):
 
 def main():
     C = calls()
+    S = {api: {} for api in NAME}
     apis = list(NAME)
     print("## Search: \"levis 501\" on vinted.co.uk, the first page\n")
     print("| API | Items | Shared with the others' 96 | Seconds | Cost | Per 1,000 items |\n|---|---|---|---|---|---|")
@@ -116,6 +117,8 @@ def main():
         ids = {str(r.get("id") or r.get("itemId") or r.get("sku")) for r in rs}
         k = cost(api, "search", a, len(rs))
         print(f"| {NAME[api]} | {len(rs)} | {len(ids & base)} | {a['seconds']:.1f} | ${k:.4f} | ${k / len(rs) * 1000:.3f} |")
+        S[api]["search"] = {"items": len(rs), "shared": len(ids & base), "seconds": a["seconds"], "cost": k,
+                            "per_1000": k / len(rs) * 1000}
 
     print("\n## Item: one item whole (13 facts)\n")
     print("| API | Facts (of 13) | Missing | Seconds | Cost |\n|---|---|---|---|---|")
@@ -127,6 +130,8 @@ def main():
             continue
         r = records(api, "item", a["json"])[0]
         f = item_facts(api, r)
+        S[api]["item"] = {"facts": len(f), "missing": [x for x in FACTS if x not in f], "seconds": a["seconds"],
+                          "cost": cost(api, "item", a, 1)}
         print(f"| {NAME[api]} | {len(f)} | {', '.join(x for x in FACTS if x not in f) or 'none'} | {a['seconds']:.1f} | "
               f"${cost(api, 'item', a, 1):.5f} |")
 
@@ -141,6 +146,8 @@ def main():
         rs = records(api, "reviews", a["json"])
         k = cost(api, "reviews", a, len(rs))
         print(f"| {NAME[api]} | {len(rs)} | {a['seconds']:.1f} | ${k:.5f} | ${k / len(rs) * 1000:.3f} |")
+        S[api]["reviews"] = {"reviews": len(rs), "seconds": a["seconds"], "cost": k, "per_1000": k / len(rs) * 1000}
+    (ROOT / "results" / "summary.json").write_text(json.dumps(S, indent=1))
 
 
 if __name__ == "__main__":

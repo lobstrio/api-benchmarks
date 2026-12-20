@@ -1,0 +1,148 @@
+{
+ "lobstr": {
+  "search": {
+   "items": 96,
+   "shared": 96,
+   "seconds": 2.144,
+   "cost": 0.002,
+   "per_1000": 0.020833333333333332
+  },
+  "item": {
+   "facts": 13,
+   "missing": [],
+   "seconds": 1.402,
+   "cost": 0.002
+  },
+  "reviews": {
+   "reviews": 20,
+   "seconds": 1.609,
+   "cost": 0.002,
+   "per_1000": 0.1
+  }
+ },
+ "reefapi": {
+  "search": {
+   "items": 96,
+   "shared": 96,
+   "seconds": 1.504,
+   "cost": 0.003,
+   "per_1000": 0.03125
+  },
+  "item": {
+   "facts": 10,
+   "missing": [
+    "buyer protection fee",
+    "favourites",
+    "postage"
+   ],
+   "seconds": 3.985,
+   "cost": 0.003
+  },
+  "reviews": {
+   "reviews": 20,
+   "seconds": 0.795,
+   "cost": 0.0015,
+   "per_1000": 0.07500000000000001
+  }
+ },
+ "sellercomps": {
+  "search": {
+   "items": 96,
+   "shared": 96,
+   "seconds": 1.936,
+   "cost": 0.00333,
+   "per_1000": 0.0346875
+  },
+  "item": {
+   "facts": 11,
+   "missing": [
+    "buyer protection fee",
+    "postage"
+   ],
+   "seconds": 2.443,
+   "cost": 0.00333
+  }
+ },
+ "rapidapi": {
+  "item": {
+   "facts": 11,
+   "missing": [
+    "buyer protection fee",
+    "postage"
+   ],
+   "seconds": 11.335,
+   "cost": 0.0026890909090909088
+  },
+  "reviews": {
+   "reviews": 20,
+   "seconds": 1.411,
+   "cost": 0.0026890909090909088,
+   "per_1000": 0.13445454545454544
+  }
+ },
+ "apify_epic": {
+  "search": {
+   "items": 96,
+   "shared": 19,
+   "seconds": 6.483,
+   "cost": 0.09605,
+   "per_1000": 1.0005208333333333
+  },
+  "item": {
+   "facts": 11,
+   "missing": [
+    "buyer protection fee",
+    "postage"
+   ],
+   "seconds": 4.981,
+   "cost": 0.00225
+  },
+  "reviews": {
+   "reviews": 20,
+   "seconds": 5.946,
+   "cost": 0.00105,
+   "per_1000": 0.0525
+  }
+ },
+ "apify_topapi": {
+  "search": {
+   "items": 96,
+   "shared": 14,
+   "seconds": 4.158,
+   "cost": 0.01728,
+   "per_1000": 0.18000000000000002
+  },
+  "item": {
+   "facts": 13,
+   "missing": [],
+   "seconds": 27.487,
+   "cost": 0.00018
+  },
+  "reviews": {
+   "reviews": 20,
+   "seconds": 4.609,
+   "cost": 0.018179999999999998,
+   "per_1000": 0.9089999999999999
+  }
+ },
+ "brightdata": {
+  "search": {
+   "items": 96,
+   "shared": 96,
+   "seconds": 156.563,
+   "cost": 0.14400000000000002,
+   "per_1000": 1.5000000000000002
+  },
+  "item": {
+   "facts": 10,
+   "missing": [
+    "every photo (9)",
+    "favourites",
+    "postage"
+   ],
+   "seconds": 53.705,
+   "cost": 0.0015
+  }
+ },
+ "scrappa": {}
+}

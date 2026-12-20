@@ -89,5 +89,6 @@ not as a score.
 - On the item, Apify topapi billed its `item` event only (no `item-details`) for the item's whole record.
 - The seller is a business: five APIs give the name its page shows (YellowDuckVintage) as the seller's login or
   username, ReefAPI its login (yellowduckvintage), lobstr.io that name in `seller.business.name` and a null login.
+  vinted/items/get 1.0.2, out the same day after the test, gives that login too (yellowduckvintage), in the same call.
 - Apify epicscrapers attaches the reviews to one listing of the seller (its `seller_reviews_list`): it billed that
   listing, not the reviews.
