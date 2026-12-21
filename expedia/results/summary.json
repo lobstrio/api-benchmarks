@@ -59,28 +59,28 @@
     "missing": [],
     "title_field": true,
     "helpful_votes_field": false,
-    "seconds": 2.925,
-    "cost": 0.002,
-    "per_1000": 0.04
+    "seconds": 2.572,
+    "cost": 0.01,
+    "per_1000": 0.2
    },
    "every": {
     "reached": 2678,
-    "minutes": 1.7483499999999998,
+    "minutes": 2.6028499999999997,
     "calls": 54,
-    "cost": 0.108,
-    "per_1000": 0.040328603435399554,
+    "cost": 0.54,
+    "per_1000": 0.20164301717699779,
     "measured": true,
     "call_seconds": {
      "min": 1.575,
-     "median": 1.903,
-     "max": 2.472
+     "median": 2.197,
+     "max": 6.782
     }
    },
    "activity": {
     "supported": true,
     "reviews": 50,
-    "seconds": 4.419,
-    "cost": 0.002,
+    "seconds": 3.885,
+    "cost": 0.01,
     "note": null,
     "call": true
    }
@@ -103,8 +103,8 @@
       "differs": 0
      },
      "date": {
-      "expedia_shows": 14,
-      "holds": 14,
+      "expedia_shows": 20,
+      "holds": 20,
       "differs": 0
      },
      "traveler type": {
@@ -118,8 +118,8 @@
       "differs": 0
      },
      "liked/disliked": {
-      "expedia_shows": 14,
-      "holds": 14,
+      "expedia_shows": 20,
+      "holds": 20,
       "differs": 0
      },
      "hotel response": {
@@ -509,20 +509,29 @@
  "reference_check": {
   "expedia_page": "the 10 newest of the hotel (Most recent), reviews 53 to 60, the activity's count and first 2, read in Chrome on 21 December 2026, 21:10 to 21:22 UTC",
   "lobstr_matches_on_10_newest": "every fact of the 9, but one hotel response: Expedia's page shows a later author and date (same words); the 4 other APIs that returned that review agree with lobstr.io",
-  "lobstr_day_shown_missing": {
-   "reviews": 1150,
-   "pages": 23,
-   "of_pages": 54,
-   "note": "created_at null where the page came in Expedia's layout without the day; submitted_at on all, which can differ from the day shown (Nov 10 vs Nov 30)"
+  "lobstr_completeness": {
+   "version": "3.1.0",
+   "reviews": 2678,
+   "pages": 54,
+   "with_day": 2528,
+   "with_country": 2628,
+   "pages_with_day": 51,
+   "pages_with_country": 53,
+   "before_3_1_0": {
+    "with_day": 1528,
+    "with_country": 1150,
+    "pages_without_day": 23
+   },
+   "note": "submitted_at on every review, from its id; it can differ from the day Expedia shows (Nov 10 vs Nov 30)"
   },
   "helpful_votes": "Expedia shows a count under each review; lobstr.io, Outscraper, StayAPI and memo23 do not return it, h_reviews and factden do"
  },
  "ledger": {
   "lobstr.io": {
    "calls": 57,
-   "credits": 57,
+   "credits": 281,
    "dollars": 0,
-   "spent": "57 credits (56 calls of the bench and 1 before it), on an internal account; $0.114 at Starter"
+   "spent": "281 credits (56 calls of the bench and 1 before it), on an internal account; $0.562 at Starter"
   },
   "Apify": {
    "dollars": 0,

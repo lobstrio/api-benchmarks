@@ -11,7 +11,7 @@ from common import ROOT
 
 # Dollars a credit, request, review or event on the entry paid plan.
 PRICE = {
-    "lobstr": 20 / 10_000,       # Starter, $20 a month for 10,000 credits; 1 credit a call (50 reviews)
+    "lobstr": 20 / 10_000,       # Starter, $20 a month for 10,000 credits; 5 credits a call (50 reviews), 3.1.0
     "outscraper": 3 / 1000,      # $3 per 1,000 reviews past the first 500 of a month (free), to 50,000
     "wextractor": 30 / 5000,     # Developer, $30 a month for 5,000 requests; 10 reviews a request
     "stayapi": 49 / 1500,        # Basic, $49 a month for 1,500 requests; 5 reviews a request
@@ -166,12 +166,31 @@ def facts(api, recs, ref):
     return out, len(matched), mine
 
 
+def completeness():
+    """lobstr.io's full read: the reviews and pages with the day shown (created_at) and the reviewer's country. 3.1.0
+    reads both of Expedia's layouts of a page; 3.0.0 (raw/lobstr-3.0.0, kept) read one: 1,528 of 2,678 with the day,
+    1,150 with the country, 23 of 54 pages without the day."""
+    pages, n = [], 1
+    while raw("lobstr", "every", n):
+        pages.append(records("lobstr", raw("lobstr", "every", n)["json"]))
+        n += 1
+    day = [[bool(r.get("created_at")) for r in p] for p in pages]
+    land = [[bool((r.get("reviewer") or {}).get("country_code")) for r in p] for p in pages]
+    return {"version": "3.1.0", "reviews": sum(map(len, pages)), "pages": len(pages),
+            "with_day": sum(map(sum, day)), "with_country": sum(map(sum, land)),
+            "pages_with_day": sum(all(p) for p in day if p), "pages_with_country": sum(all(p) for p in land if p),
+            "before_3_1_0": {"with_day": 1528, "with_country": 1150, "pages_without_day": 23},
+            "note": "submitted_at on every review, from its id; it can differ from the day Expedia shows (Nov 10 vs Nov 30)"}
+
+
 def cost_first(api, a, n):
     if api in EVENTS:
         ev = charges().get(f"{api}/first/1", {}).get("events") or {}
         return sum(EVENTS[api].get(k, 0) * v for k, v in ev.items())
     if api == "outscraper":
         return n * PRICE[api]
+    if api == "lobstr":                                  # what the call charged (5 credits since 3.1.0)
+        return ((a.get("json") or {}).get("cost") or {}).get("credits", 0) * PRICE[api]
     return PRICE[api]
 
 
@@ -277,9 +296,7 @@ def main():
                         "read in Chrome on 21 December 2026, 21:10 to 21:22 UTC",
         "lobstr_matches_on_10_newest": "every fact of the 9, but one hotel response: Expedia's page shows a later author "
                                        "and date (same words); the 4 other APIs that returned that review agree with lobstr.io",
-        "lobstr_day_shown_missing": {"reviews": sum(1 for r in full.values() if not r["date"]), "pages": 23, "of_pages": 54,
-                                     "note": "created_at null where the page came in Expedia's layout without the day; "
-                                             "submitted_at on all, which can differ from the day shown (Nov 10 vs Nov 30)"},
+        "lobstr_completeness": completeness(),
         "helpful_votes": "Expedia shows a count under each review; lobstr.io, Outscraper, StayAPI and memo23 do not "
                          "return it, h_reviews and factden do",
     }

@@ -34,9 +34,14 @@ as a score.
   reviews). lobstr.io's records match it on the 10 newest but one fact: on one review, Expedia's page shows the
   hotel's response with a later author and date (the same words); the four other APIs that returned that review agree
   with lobstr.io. lobstr.io's full read then serves as the reference, review by review. Where it does not match
-  Expedia's page: 23 of its 54 pages came without the day Expedia shows (`created_at` null on 1,150 reviews;
-  `submitted_at` is on all, and can differ from the day shown, 10 November against 30 November on one), and Expedia
-  shows a helpful-vote count under each review that lobstr.io's records do not hold (Apify h_reviews and factden do).
+  Expedia's page: the day Expedia shows is missing on 150 of the 2,678 reviews (3 of 54 pages) and the reviewer's
+  country on 50 (1 page) (`submitted_at` is on all, and can differ from the day shown, 10 November against 30 November
+  on one); and Expedia shows a helpful-vote count under each review that lobstr.io's records do not hold (Apify
+  h_reviews and factden do).
+- **lobstr.io's version**: expedia/reviews/list 3.1.0, run again on 21 December 2026 at 22:08 to 22:11 UTC, 5 credits a
+  call. The first run, an hour earlier on 3.0.0 at 1 credit a call, found pages that Expedia answers in one of two
+  layouts, one without the day and one without the country: 1,150 reviews without the day, 1,528 without the country.
+  3.1.0 reads both layouts of a page. The other APIs' figures are from the first run.
 - **Every review**: run where the account could pay for it (lobstr.io). Elsewhere estimated: the requests needed times
   the request's price, or the reviews times the review's price. StayAPI's last page (page 535) was read, to see that it
   reaches the oldest review.
@@ -58,7 +63,7 @@ as a score.
 
 | API | Reviews | Of Expedia's 10 newest | Facts (of 9) | Missing | Title field | Seconds | Cost | Per 1,000 |
 |---|---|---|---|---|---|---|---|---|
-| lobstr.io | 50 | 10 | 9 | none | yes | 2.9 | $0.0020 | $0.04 |
+| lobstr.io | 50 | 10 | 9 | none | yes | 2.6 | $0.0100 | $0.20 |
 | Outscraper | 20 | 1 | 6 | stay, photos, verified | no | 6.6 | $0.0600 | $3.00 |
 | Wextractor | refused (403): "You have reached your quota" | | | | | 0.9 | | |
 | StayAPI | 5 | 5 | 4 | traveler type, stay, liked/disliked, photos, verified | no | 4.0 | $0.0327 | $6.53 |
@@ -70,7 +75,7 @@ as a score.
 
 | API | Reached | Minutes | Cost | Per 1,000 reviews | How |
 |---|---|---|---|---|---|
-| lobstr.io | 2,678 of 2,678 | 1.7 | $0.108 | $0.040 | run: 54 calls of 1.6 to 2.5 s (median 1.9) |
+| lobstr.io | 2,678 of 2,678 | 2.6 | $0.540 | $0.202 | run: 54 calls of 2.1 to 6.8 s (median 2.8) |
 | Outscraper | not run | | $8.03 | $3.00 | estimated; the first 500 of a month free: $6.53 |
 | Wextractor | not run | | $1.61 | $0.60 | estimated: 268 requests |
 | StayAPI | not run | | $17.51 | $6.54 | estimated: 536 requests; its last page holds the oldest review |
@@ -82,7 +87,7 @@ as a score.
 
 | API | Activities | Reviews | Seconds | Billed |
 |---|---|---|---|---|
-| lobstr.io | in its docs; read | 50, and the total, 2,033 | 4.4 | $0.0020 |
+| lobstr.io | in its docs; read | 50, and the total, 2,033 | 3.9 | $0.0100 |
 | Outscraper | not in its docs; answered an empty list | 0 | 6.5 | nothing |
 | Wextractor | no call: it takes a hotel's number | | | |
 | StayAPI | no call for an activity | | | |
@@ -92,8 +97,8 @@ as a score.
 
 ## What the test spent
 
-All from what the accounts held, nothing bought (`results/summary.json`, `ledger`): lobstr.io 57 credits (56 calls and
-one call before the bench), $0.114 at Starter; Apify $0.153 of its free plan's $5 a month; Outscraper 20 reviews,
+All from what the accounts held, nothing bought (`results/summary.json`, `ledger`): lobstr.io 281 credits on 3.1.0 (56
+calls at 5 credits and one call before the bench), $0.562 at Starter, after 57 credits on 3.0.0; Apify $0.153 of its free plan's $5 a month; Outscraper 20 reviews,
 billed $0.00 (its free 500 a month); StayAPI 2 of its 50 free requests; Wextractor nothing.
 
 ## Notes from the run
