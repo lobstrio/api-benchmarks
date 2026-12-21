@@ -1,0 +1,12 @@
+{
+ "adults": 1,
+ "cabin": "economy",
+ "currency": "USD",
+ "language": "en",
+ "country": "us",
+ "jobs": {
+  "A": {"label": "One way, JFK to LAX", "origin": "JFK", "destination": "LAX", "departure_date": "2027-02-10", "google_flights_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEFYQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD"},
+  "B": {"label": "One way, JFK to LHR", "origin": "JFK", "destination": "LHR", "departure_date": "2027-02-10", "google_flights_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEhSQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD"},
+  "C": {"label": "Round trip, JFK to LAX, to its booking options", "origin": "JFK", "destination": "LAX", "departure_date": "2027-02-10", "return_date": "2027-02-17", "google_flights_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEFYGh4SCjIwMjctMDItMTdqBwgBEgNMQVhyBwgBEgNKRktAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD"}
+ }
+}

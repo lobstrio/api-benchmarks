@@ -1,0 +1,293 @@
+{
+ "lobstr": {
+  "A": {
+   "itineraries": 62,
+   "priced": 62,
+   "cheapest": 153.4,
+   "seconds": 27.81,
+   "billed": 2,
+   "cost": 0.004,
+   "per_1000_searches": 4.0,
+   "attempts": 2
+  },
+  "B": {
+   "itineraries": 101,
+   "priced": 98,
+   "cheapest": 314.5,
+   "seconds": 15.775,
+   "billed": 2,
+   "cost": 0.004,
+   "per_1000_searches": 4.0,
+   "attempts": 1
+  },
+  "C": {
+   "calls": 3,
+   "cost": 0.012,
+   "seconds": 53.069,
+   "departing": 46,
+   "returns": 81,
+   "booking_options": 4,
+   "sellers": "airline only"
+  },
+  "price": {
+   "billed": "2 credits a call",
+   "plan": "Starter, $0.002 a credit",
+   "per_1000_searches_list": 4.0
+  }
+ },
+ "serpapi": {
+  "A": {
+   "failed": [
+    429
+   ],
+   "errors": [
+    "{\"error\": \"Your account has run out of searches.\"}"
+   ]
+  },
+  "B": {
+   "failed": "not run",
+   "errors": [
+    "the account's free searches or credits were used up (job A's answer); nothing bought"
+   ]
+  },
+  "C": {
+   "failed": "not run",
+   "errors": [
+    "the account's free searches or credits were used up (job A's answer); nothing bought"
+   ]
+  },
+  "price": {
+   "billed": "1 search a call",
+   "plan": "Starter, $25 a month for 1,000 searches",
+   "per_1000_searches_list": 25.0
+  }
+ },
+ "searchapi": {
+  "A": {
+   "failed": [
+    429
+   ],
+   "errors": [
+    "{\"error\": \"You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.\"}"
+   ]
+  },
+  "B": {
+   "failed": "not run",
+   "errors": [
+    "the account's free searches or credits were used up (job A's answer); nothing bought"
+   ]
+  },
+  "C": {
+   "failed": "not run",
+   "errors": [
+    "the account's free searches or credits were used up (job A's answer); nothing bought"
+   ]
+  },
+  "price": {
+   "billed": "1 search a call",
+   "plan": "Developer, $40 a month for 10,000 searches",
+   "per_1000_searches_list": 4.0
+  }
+ },
+ "scrapingdog": {
+  "A": {
+   "itineraries": 28,
+   "priced": 28,
+   "cheapest": 154.0,
+   "seconds": 9.864,
+   "billed": 5,
+   "cost": 0.001,
+   "per_1000_searches": 1.0,
+   "attempts": 2
+  },
+  "B": {
+   "failed": [
+    400,
+    400
+   ],
+   "errors": [
+    "{\"message\": \"Something went wrong, please try again\", \"status\": 400}",
+    "{\"message\": \"Something went wrong, please try again\", \"status\": 400}"
+   ]
+  },
+  "C": {
+   "failed": [
+    400,
+    400
+   ],
+   "errors": [
+    "{\"message\": \"Something went wrong, please try again\", \"status\": 400}",
+    "{\"message\": \"Something went wrong, please try again\", \"status\": 400}"
+   ]
+  },
+  "price": {
+   "billed": "5 credits a call",
+   "plan": "Lite, $40 a month for 200,000 credits",
+   "per_1000_searches_list": 1.0
+  }
+ },
+ "hasdata": {
+  "A": {
+   "failed": [
+    403
+   ],
+   "errors": [
+    "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}"
+   ]
+  },
+  "B": {
+   "failed": "not run",
+   "errors": [
+    "the account's free searches or credits were used up (job A's answer); nothing bought"
+   ]
+  },
+  "C": {
+   "failed": "not run",
+   "errors": [
+    "the account's free searches or credits were used up (job A's answer); nothing bought"
+   ]
+  },
+  "price": {
+   "billed": "15 credits a call",
+   "plan": "Startup, $59 a month (billed monthly) for 200,000 credits",
+   "per_1000_searches_list": 4.425
+  }
+ },
+ "brightdata": {
+  "A": {
+   "failed": [
+    400,
+    "200, no data"
+   ],
+   "errors": [
+    "{\"error\": \"Invalid input provided\", \"code\": \"validation_error\", \"type\": \"validation\", \"line\": \"{\\\"origin\\\":\\\"JFK\\\",\\\"destination\\\":\\\"LAX\\\",\\\"departure\\\":\\\"2027-02-10T00:00:00.000Z\\\",\\\"trip_type\\\":\\\"one_way\\\",\\\"adults\\\":1,\\\"children\\\":0,\\\"infants_in_seat\\\":0,\\\"infants_on_lap\\\":0,\\\"cabin\\\":\\\"economy\\\"",
+    "[{\"timestamp\": \"2026-12-21T20:54:03.226Z\", \"input\": {\"url\": \"https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEFYQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD\"}, \"error\": \"Crawler error: Timeout waiting for field 'bookingResults' value\", \"error_cod"
+   ]
+  },
+  "B": {
+   "failed": [
+    "200, no data"
+   ],
+   "errors": [
+    "[{\"timestamp\": \"2026-12-21T21:06:15.059Z\", \"input\": {\"url\": \"https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEhSQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD\"}, \"error\": \"Crawler error: Timeout waiting for field 'bookingResults' value\", \"error_cod"
+   ]
+  },
+  "C": {
+   "failed": [
+    "200, no data"
+   ],
+   "errors": [
+    "[{\"timestamp\": \"2026-12-21T21:14:00.678Z\", \"input\": {\"url\": \"https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEFYGh4SCjIwMjctMDItMTdqBwgBEgNMQVhyBwgBEgNKRktAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD\"}, \"error\": \"Crawler error: Timeout waiting fo"
+   ]
+  },
+  "price": {
+   "billed": "1 record",
+   "plan": "pay as you go, $1.50 per 1,000 records",
+   "per_1000_searches_list": null
+  }
+ },
+ "rapidapi": {
+  "A": {
+   "itineraries": 104,
+   "priced": 104,
+   "cheapest": 154.0,
+   "seconds": 6.198,
+   "billed": 1,
+   "cost": 0.00032475,
+   "per_1000_searches": 0.32475,
+   "attempts": 1
+  },
+  "B": {
+   "itineraries": 98,
+   "priced": 95,
+   "cheapest": 315.0,
+   "seconds": 8.513,
+   "billed": 1,
+   "cost": 0.00032475,
+   "per_1000_searches": 0.32475,
+   "attempts": 1
+  },
+  "C": {
+   "calls": 3,
+   "cost": 0.0009742500000000001,
+   "seconds": 22.793999999999997,
+   "departing": 42,
+   "returns": 21,
+   "booking_options": 4,
+   "sellers": "airline only"
+  },
+  "price": {
+   "billed": "1 request a call",
+   "plan": "PRO, $12.99 a month for 40,000 requests",
+   "per_1000_searches_list": 0.3247
+  }
+ },
+ "apify": {
+  "A": {
+   "itineraries": 100,
+   "priced": 100,
+   "cheapest": 154.0,
+   "seconds": 8.628,
+   "billed": 100,
+   "cost": 0.09,
+   "per_1000_searches": 90.0,
+   "attempts": 1
+  },
+  "B": {
+   "failed": "not run",
+   "errors": [
+    "the account's free monthly usage ($5) had too little left after A; C was run first, with maxResults 40"
+   ]
+  },
+  "C": {
+   "calls": 1,
+   "cost": 0.036,
+   "seconds": 259.472,
+   "departing": 40,
+   "returns": 20,
+   "booking_options": 4,
+   "sellers": "airline only"
+  },
+  "price": {
+   "billed": "1 flight row ($0.0009)",
+   "plan": "Apify Starter, $19 a month (BRONZE price)",
+   "per_1000_searches_list": 90.0
+  }
+ },
+ "fast_flights": {
+  "A": {
+   "itineraries": 24,
+   "priced": 24,
+   "cheapest": 154.0,
+   "seconds": 0.997,
+   "billed": 1,
+   "cost": 0.0,
+   "per_1000_searches": 0.0,
+   "attempts": 1
+  },
+  "B": {
+   "itineraries": 13,
+   "priced": 13,
+   "cheapest": 315.0,
+   "seconds": 1.364,
+   "billed": 1,
+   "cost": 0.0,
+   "per_1000_searches": 0.0,
+   "attempts": 1
+  },
+  "C": {
+   "calls": 1,
+   "cost": 0.0,
+   "seconds": 1.468,
+   "departing": 24,
+   "returns": "not offered",
+   "booking_options": "not offered",
+   "sellers": ""
+  },
+  "price": {
+   "billed": "free, open source",
+   "plan": "none: one's own IP, proxies extra",
+   "per_1000_searches_list": 0.0
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "apify/A": {
+  "flight": 100
+ },
+ "apify/C": {
+  "flight": 40
+ }
+}

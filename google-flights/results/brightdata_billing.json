@@ -1,0 +1,29 @@
+{
+ "A/search-2": {
+  "status": "ready",
+  "records": 0,
+  "errors": 1,
+  "error_codes": {
+   "crawl_error": 1
+  },
+  "collection_duration": 439142
+ },
+ "B/search-1": {
+  "status": "ready",
+  "records": 0,
+  "errors": 1,
+  "error_codes": {
+   "crawl_error": 1
+  },
+  "collection_duration": 464898
+ },
+ "C/search-1": {
+  "status": "ready",
+  "records": 0,
+  "errors": 1,
+  "error_codes": {
+   "crawl_error": 1
+  },
+  "collection_duration": 429506
+ }
+}
