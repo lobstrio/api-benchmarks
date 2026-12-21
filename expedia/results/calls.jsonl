@@ -1,0 +1,72 @@
+{"api": "wextractor", "job": "first", "n": 1, "status": 403, "seconds": 0.858, "bytes": 40, "error": "{\"detail\": \"You have reached your quota\"}", "at": "2026-12-21T21:06:43Z"}
+{"api": "lobstr", "job": "first", "n": 1, "status": 200, "seconds": 2.925, "bytes": 55138, "error": null, "at": "2026-12-21T21:06:45Z"}
+{"api": "stayapi", "job": "first", "n": 1, "status": 200, "seconds": 4.049, "bytes": 1507, "error": null, "at": "2026-12-21T21:06:46Z"}
+{"api": "apify_memo23", "job": "first", "n": 1, "status": 200, "seconds": 6.493, "bytes": 193621, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.008, "chargedEventCounts": {"apify-default-dataset-item": 0, "apify-actor-start": 1, "additional-cost": 0, "rate-position-report": 0}}, "at": "2026-12-21T21:06:48Z"}
+{"api": "outscraper", "job": "first", "n": 1, "status": 200, "seconds": 6.589, "bytes": 15674, "error": null, "at": "2026-12-21T21:06:49Z"}
+{"api": "apify_factden", "job": "first", "n": 1, "status": 200, "seconds": 8.047, "bytes": 27548, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.005, "chargedEventCounts": {"apify-default-dataset-item": 0, "apify-actor-start": 1, "prices": 0}}, "at": "2026-12-21T21:06:50Z"}
+{"api": "apify_hreviews", "job": "first", "n": 1, "status": 200, "seconds": 10.099, "bytes": 19396, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.001, "chargedEventCounts": {"start": 1, "result": 0}}, "at": "2026-12-21T21:06:52Z"}
+{"api": "wextractor", "job": "activity", "status": "no call", "at": "2026-12-21T21:07:57Z"}
+{"api": "stayapi", "job": "activity", "status": "no call", "at": "2026-12-21T21:07:57Z"}
+{"api": "apify_factden", "job": "activity", "n": 1, "status": 200, "seconds": 3.913, "bytes": 2, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"apify-default-dataset-item": 0, "apify-actor-start": 1, "prices": 0}}, "at": "2026-12-21T21:08:01Z"}
+{"api": "lobstr", "job": "activity", "n": 1, "status": 200, "seconds": 4.419, "bytes": 44733, "error": null, "at": "2026-12-21T21:08:02Z"}
+{"api": "outscraper", "job": "activity", "n": 1, "status": 200, "seconds": 6.51, "bytes": 78, "error": null, "at": "2026-12-21T21:08:04Z"}
+{"api": "apify_hreviews", "job": "activity", "n": 1, "status": 200, "seconds": 13.203, "bytes": 2, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.001, "chargedEventCounts": {"start": 1, "result": 0}}, "at": "2026-12-21T21:08:11Z"}
+{"api": "apify_memo23", "job": "activity", "n": 1, "status": 200, "seconds": 57.221, "bytes": 2, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.008, "chargedEventCounts": {"apify-default-dataset-item": 0, "apify-actor-start": 1, "additional-cost": 0, "rate-position-report": 0}}, "at": "2026-12-21T21:08:55Z"}
+{"api": "lobstr", "job": "every", "n": 1, "status": 200, "seconds": 2.472, "bytes": 55138, "error": null, "at": "2026-12-21T21:09:09Z"}
+{"api": "lobstr", "job": "every", "n": 2, "status": 200, "seconds": 1.992, "bytes": 53979, "error": null, "at": "2026-12-21T21:09:11Z"}
+{"api": "lobstr", "job": "every", "n": 3, "status": 200, "seconds": 2.247, "bytes": 53479, "error": null, "at": "2026-12-21T21:09:13Z"}
+{"api": "lobstr", "job": "every", "n": 4, "status": 200, "seconds": 2.033, "bytes": 58207, "error": null, "at": "2026-12-21T21:09:15Z"}
+{"api": "lobstr", "job": "every", "n": 5, "status": 200, "seconds": 1.845, "bytes": 54771, "error": null, "at": "2026-12-21T21:09:17Z"}
+{"api": "lobstr", "job": "every", "n": 6, "status": 200, "seconds": 1.905, "bytes": 60218, "error": null, "at": "2026-12-21T21:09:19Z"}
+{"api": "lobstr", "job": "every", "n": 7, "status": 200, "seconds": 2.101, "bytes": 58706, "error": null, "at": "2026-12-21T21:09:21Z"}
+{"api": "lobstr", "job": "every", "n": 8, "status": 200, "seconds": 1.983, "bytes": 61157, "error": null, "at": "2026-12-21T21:09:23Z"}
+{"api": "lobstr", "job": "every", "n": 9, "status": 200, "seconds": 2.173, "bytes": 57339, "error": null, "at": "2026-12-21T21:09:25Z"}
+{"api": "lobstr", "job": "every", "n": 10, "status": 200, "seconds": 2.0, "bytes": 54842, "error": null, "at": "2026-12-21T21:09:27Z"}
+{"api": "lobstr", "job": "every", "n": 11, "status": 200, "seconds": 1.992, "bytes": 55623, "error": null, "at": "2026-12-21T21:09:29Z"}
+{"api": "lobstr", "job": "every", "n": 12, "status": 200, "seconds": 1.857, "bytes": 66797, "error": null, "at": "2026-12-21T21:09:31Z"}
+{"api": "lobstr", "job": "every", "n": 13, "status": 200, "seconds": 1.808, "bytes": 53649, "error": null, "at": "2026-12-21T21:09:33Z"}
+{"api": "lobstr", "job": "every", "n": 14, "status": 200, "seconds": 1.895, "bytes": 52585, "error": null, "at": "2026-12-21T21:09:35Z"}
+{"api": "lobstr", "job": "every", "n": 15, "status": 200, "seconds": 1.955, "bytes": 51072, "error": null, "at": "2026-12-21T21:09:37Z"}
+{"api": "lobstr", "job": "every", "n": 16, "status": 200, "seconds": 2.281, "bytes": 55416, "error": null, "at": "2026-12-21T21:09:39Z"}
+{"api": "lobstr", "job": "every", "n": 17, "status": 200, "seconds": 1.818, "bytes": 54034, "error": null, "at": "2026-12-21T21:09:41Z"}
+{"api": "lobstr", "job": "every", "n": 18, "status": 200, "seconds": 1.762, "bytes": 53502, "error": null, "at": "2026-12-21T21:09:43Z"}
+{"api": "lobstr", "job": "every", "n": 19, "status": 200, "seconds": 1.987, "bytes": 51161, "error": null, "at": "2026-12-21T21:09:45Z"}
+{"api": "lobstr", "job": "every", "n": 20, "status": 200, "seconds": 1.764, "bytes": 53562, "error": null, "at": "2026-12-21T21:09:46Z"}
+{"api": "lobstr", "job": "every", "n": 21, "status": 200, "seconds": 1.905, "bytes": 53557, "error": null, "at": "2026-12-21T21:09:48Z"}
+{"api": "lobstr", "job": "every", "n": 22, "status": 200, "seconds": 1.796, "bytes": 54456, "error": null, "at": "2026-12-21T21:09:50Z"}
+{"api": "lobstr", "job": "every", "n": 23, "status": 200, "seconds": 2.03, "bytes": 52195, "error": null, "at": "2026-12-21T21:09:52Z"}
+{"api": "lobstr", "job": "every", "n": 24, "status": 200, "seconds": 2.254, "bytes": 54984, "error": null, "at": "2026-12-21T21:09:54Z"}
+{"api": "lobstr", "job": "every", "n": 25, "status": 200, "seconds": 1.852, "bytes": 54235, "error": null, "at": "2026-12-21T21:09:56Z"}
+{"api": "lobstr", "job": "every", "n": 26, "status": 200, "seconds": 1.903, "bytes": 52930, "error": null, "at": "2026-12-21T21:09:58Z"}
+{"api": "lobstr", "job": "every", "n": 27, "status": 200, "seconds": 1.741, "bytes": 50333, "error": null, "at": "2026-12-21T21:10:00Z"}
+{"api": "lobstr", "job": "every", "n": 28, "status": 200, "seconds": 2.022, "bytes": 56732, "error": null, "at": "2026-12-21T21:10:02Z"}
+{"api": "lobstr", "job": "every", "n": 29, "status": 200, "seconds": 2.088, "bytes": 53263, "error": null, "at": "2026-12-21T21:10:04Z"}
+{"api": "lobstr", "job": "every", "n": 30, "status": 200, "seconds": 1.772, "bytes": 60639, "error": null, "at": "2026-12-21T21:10:06Z"}
+{"api": "lobstr", "job": "every", "n": 31, "status": 200, "seconds": 1.902, "bytes": 54102, "error": null, "at": "2026-12-21T21:10:08Z"}
+{"api": "lobstr", "job": "every", "n": 32, "status": 200, "seconds": 1.887, "bytes": 59412, "error": null, "at": "2026-12-21T21:10:10Z"}
+{"api": "lobstr", "job": "every", "n": 33, "status": 200, "seconds": 1.873, "bytes": 57771, "error": null, "at": "2026-12-21T21:10:12Z"}
+{"api": "lobstr", "job": "every", "n": 34, "status": 200, "seconds": 2.081, "bytes": 56308, "error": null, "at": "2026-12-21T21:10:14Z"}
+{"api": "lobstr", "job": "every", "n": 35, "status": 200, "seconds": 2.429, "bytes": 55273, "error": null, "at": "2026-12-21T21:10:16Z"}
+{"api": "lobstr", "job": "every", "n": 36, "status": 200, "seconds": 2.181, "bytes": 53694, "error": null, "at": "2026-12-21T21:10:18Z"}
+{"api": "lobstr", "job": "every", "n": 37, "status": 200, "seconds": 1.907, "bytes": 54816, "error": null, "at": "2026-12-21T21:10:20Z"}
+{"api": "lobstr", "job": "every", "n": 38, "status": 200, "seconds": 1.879, "bytes": 58036, "error": null, "at": "2026-12-21T21:10:22Z"}
+{"api": "lobstr", "job": "every", "n": 39, "status": 200, "seconds": 1.972, "bytes": 51527, "error": null, "at": "2026-12-21T21:10:24Z"}
+{"api": "lobstr", "job": "every", "n": 40, "status": 200, "seconds": 1.632, "bytes": 50415, "error": null, "at": "2026-12-21T21:10:26Z"}
+{"api": "lobstr", "job": "every", "n": 41, "status": 200, "seconds": 1.844, "bytes": 57129, "error": null, "at": "2026-12-21T21:10:28Z"}
+{"api": "lobstr", "job": "every", "n": 42, "status": 200, "seconds": 1.75, "bytes": 51640, "error": null, "at": "2026-12-21T21:10:29Z"}
+{"api": "lobstr", "job": "every", "n": 43, "status": 200, "seconds": 1.684, "bytes": 53601, "error": null, "at": "2026-12-21T21:10:31Z"}
+{"api": "lobstr", "job": "every", "n": 44, "status": 200, "seconds": 1.787, "bytes": 57851, "error": null, "at": "2026-12-21T21:10:33Z"}
+{"api": "lobstr", "job": "every", "n": 45, "status": 200, "seconds": 1.853, "bytes": 53145, "error": null, "at": "2026-12-21T21:10:35Z"}
+{"api": "lobstr", "job": "every", "n": 46, "status": 200, "seconds": 1.649, "bytes": 53990, "error": null, "at": "2026-12-21T21:10:36Z"}
+{"api": "lobstr", "job": "every", "n": 47, "status": 200, "seconds": 2.234, "bytes": 59116, "error": null, "at": "2026-12-21T21:10:39Z"}
+{"api": "lobstr", "job": "every", "n": 48, "status": 200, "seconds": 1.861, "bytes": 60810, "error": null, "at": "2026-12-21T21:10:40Z"}
+{"api": "lobstr", "job": "every", "n": 49, "status": 200, "seconds": 1.998, "bytes": 67049, "error": null, "at": "2026-12-21T21:10:42Z"}
+{"api": "lobstr", "job": "every", "n": 50, "status": 200, "seconds": 1.675, "bytes": 51068, "error": null, "at": "2026-12-21T21:10:44Z"}
+{"api": "lobstr", "job": "every", "n": 51, "status": 200, "seconds": 1.706, "bytes": 53787, "error": null, "at": "2026-12-21T21:10:46Z"}
+{"api": "lobstr", "job": "every", "n": 52, "status": 200, "seconds": 2.187, "bytes": 55388, "error": null, "at": "2026-12-21T21:10:48Z"}
+{"api": "lobstr", "job": "every", "n": 53, "status": 200, "seconds": 1.856, "bytes": 54222, "error": null, "at": "2026-12-21T21:10:50Z"}
+{"api": "lobstr", "job": "every", "n": 54, "status": 200, "seconds": 1.575, "bytes": 33511, "error": null, "at": "2026-12-21T21:10:51Z"}
+{"api": "lobstr", "job": "every", "status": "done", "calls": 54, "seconds": 104.901, "at": "2026-12-21T21:10:51Z"}
+{"api": "stayapi", "job": "stayapi_page50", "n": 1, "status": 422, "seconds": 0.618, "bytes": 528, "error": "{\"errors\": [{\"type\": \"less_than_equal\", \"loc\": [\"query\", \"per_page\"], \"msg\": \"Input should be less than or equal to 5\", \"input\": \"50\", \"ctx\": {\"le\": 5}, \"url\": \"https://errors.pydantic.dev/2.14/v/less_than_equal\"}], \"error\": \"Validation Error\", \"status_code\": 422, \"type\": \"https://api.stayapi.com/er", "at": "2026-12-21T21:11:09Z"}
+{"api": "stayapi", "job": "stayapi_last", "n": 1, "status": 200, "seconds": 1.177, "bytes": 1414, "error": null, "at": "2026-12-21T21:11:15Z"}
+{"api": "apify_memo23", "job": "activity", "n": 1, "status": 200, "seconds": 55.506, "bytes": 2, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.008, "chargedEventCounts": {"apify-default-dataset-item": 0, "apify-actor-start": 1, "additional-cost": 0, "rate-position-report": 0}}, "at": "2026-12-21T21:29:11Z"}

@@ -1,0 +1,73 @@
+{
+ "apify_factden/activity/1": {
+  "events": {
+   "apify-default-dataset-item": 0,
+   "apify-actor-start": 1,
+   "prices": 0
+  },
+  "usageTotalUsd": 0.005,
+  "status": "SUCCEEDED",
+  "statusMessage": "No valid Expedia Group hotel URLs or IDs in hotelUrls."
+ },
+ "apify_factden/first/1": {
+  "events": {
+   "apify-default-dataset-item": 18,
+   "apify-actor-start": 1,
+   "prices": 0
+  },
+  "usageTotalUsd": 0.049999999999999996,
+  "status": "SUCCEEDED",
+  "statusMessage": "Halted at PPE cap - 20 reviews from 0/1 hotels."
+ },
+ "apify_hreviews/activity/1": {
+  "events": {
+   "start": 1,
+   "result": 0
+  },
+  "usageTotalUsd": 0.001,
+  "status": "SUCCEEDED",
+  "statusMessage": "Finished! Total 2 requests: 2 succeeded, 0 failed."
+ },
+ "apify_hreviews/first/1": {
+  "events": {
+   "start": 1,
+   "result": 20
+  },
+  "usageTotalUsd": 0.021,
+  "status": "SUCCEEDED",
+  "statusMessage": "Finished! Total 1 requests: 1 succeeded, 0 failed."
+ },
+ "apify_memo23/activity/1": {
+  "events": {
+   "apify-default-dataset-item": 0,
+   "apify-actor-start": 1,
+   "additional-cost": 0,
+   "rate-position-report": 0
+  },
+  "usageTotalUsd": 0.008,
+  "status": "SUCCEEDED",
+  "statusMessage": "Expedia/Hotels.com did not return data for this run (2 request(s) failed after retries), so nothing was read. Nothing about your input is wrong, so please run it again. Details: NO_RESULTS record in this run's key-value store."
+ },
+ "apify_memo23/activity_try1/1": {
+  "events": {
+   "apify-default-dataset-item": 0,
+   "apify-actor-start": 1,
+   "additional-cost": 0,
+   "rate-position-report": 0
+  },
+  "usageTotalUsd": 0.008,
+  "status": "SUCCEEDED",
+  "statusMessage": "Expedia/Hotels.com did not return data for this run (2 request(s) failed after retries), so nothing was read. Nothing about your input is wrong, so please run it again. Details: NO_RESULTS record in this run's key-value store."
+ },
+ "apify_memo23/first/1": {
+  "events": {
+   "apify-default-dataset-item": 20,
+   "apify-actor-start": 1,
+   "additional-cost": 2,
+   "rate-position-report": 0
+  },
+  "usageTotalUsd": 0.060000000000000005,
+  "status": "SUCCEEDED",
+  "statusMessage": null
+ }
+}

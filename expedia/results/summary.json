@@ -1,0 +1,549 @@
+{
+ "date": "2026-12-21",
+ "hotel": "h15236",
+ "activity": "a183589",
+ "apis": {
+  "lobstr": {
+   "first": {
+    "reviews": 50,
+    "of_expedia_newest_10": 10,
+    "matched_to_reference": 50,
+    "facts": 9,
+    "facts_detail": {
+     "rating": {
+      "expedia_shows": 50,
+      "holds": 50,
+      "differs": 0
+     },
+     "text": {
+      "expedia_shows": 29,
+      "holds": 29,
+      "differs": 0
+     },
+     "date": {
+      "expedia_shows": 50,
+      "holds": 50,
+      "differs": 0
+     },
+     "traveler type": {
+      "expedia_shows": 29,
+      "holds": 29,
+      "differs": 0
+     },
+     "stay": {
+      "expedia_shows": 50,
+      "holds": 50,
+      "differs": 0
+     },
+     "liked/disliked": {
+      "expedia_shows": 33,
+      "holds": 33,
+      "differs": 0
+     },
+     "hotel response": {
+      "expedia_shows": 49,
+      "holds": 49,
+      "differs": 0
+     },
+     "photos": {
+      "expedia_shows": 3,
+      "holds": 3,
+      "differs": 0
+     },
+     "verified": {
+      "expedia_shows": 50,
+      "holds": 50,
+      "differs": 0
+     }
+    },
+    "missing": [],
+    "title_field": true,
+    "helpful_votes_field": false,
+    "seconds": 2.925,
+    "cost": 0.002,
+    "per_1000": 0.04
+   },
+   "every": {
+    "reached": 2678,
+    "minutes": 1.7483499999999998,
+    "calls": 54,
+    "cost": 0.108,
+    "per_1000": 0.040328603435399554,
+    "measured": true,
+    "call_seconds": {
+     "min": 1.575,
+     "median": 1.903,
+     "max": 2.472
+    }
+   },
+   "activity": {
+    "supported": true,
+    "reviews": 50,
+    "seconds": 4.419,
+    "cost": 0.002,
+    "note": null,
+    "call": true
+   }
+  },
+  "outscraper": {
+   "first": {
+    "reviews": 20,
+    "of_expedia_newest_10": 1,
+    "matched_to_reference": 20,
+    "facts": 6,
+    "facts_detail": {
+     "rating": {
+      "expedia_shows": 20,
+      "holds": 20,
+      "differs": 0
+     },
+     "text": {
+      "expedia_shows": 20,
+      "holds": 20,
+      "differs": 0
+     },
+     "date": {
+      "expedia_shows": 14,
+      "holds": 14,
+      "differs": 0
+     },
+     "traveler type": {
+      "expedia_shows": 20,
+      "holds": 20,
+      "differs": 0
+     },
+     "stay": {
+      "expedia_shows": 20,
+      "holds": 0,
+      "differs": 0
+     },
+     "liked/disliked": {
+      "expedia_shows": 14,
+      "holds": 14,
+      "differs": 0
+     },
+     "hotel response": {
+      "expedia_shows": 20,
+      "holds": 20,
+      "differs": 0
+     },
+     "photos": {
+      "expedia_shows": 1,
+      "holds": 0,
+      "differs": 0
+     },
+     "verified": {
+      "expedia_shows": 20,
+      "holds": 0,
+      "differs": 0
+     }
+    },
+    "missing": [
+     "stay",
+     "photos",
+     "verified"
+    ],
+    "title_field": false,
+    "helpful_votes_field": false,
+    "seconds": 6.589,
+    "cost": 0.06,
+    "per_1000": 3.0
+   },
+   "every": {
+    "reached": null,
+    "minutes": null,
+    "cost": 8.034,
+    "per_1000": 3.0,
+    "measured": false,
+    "estimate": "not run: $3 per 1,000 past 500 free a month ($6.53 for the first such read of a month)"
+   },
+   "activity": {
+    "supported": false,
+    "reviews": 0,
+    "seconds": 6.51,
+    "cost": 0,
+    "note": null,
+    "call": true
+   }
+  },
+  "wextractor": {
+   "first": {
+    "status": 403,
+    "error": "{\"detail\": \"You have reached your quota\"}",
+    "seconds": 0.858
+   },
+   "every": {
+    "reached": null,
+    "minutes": null,
+    "cost": 1.608,
+    "per_1000": 0.6004480955937267,
+    "measured": false,
+    "estimate": "not run: 268 requests at $0.0060"
+   },
+   "activity": {
+    "supported": false,
+    "reviews": 0,
+    "call": false
+   }
+  },
+  "stayapi": {
+   "first": {
+    "reviews": 5,
+    "of_expedia_newest_10": 5,
+    "matched_to_reference": 5,
+    "facts": 4,
+    "facts_detail": {
+     "rating": {
+      "expedia_shows": 5,
+      "holds": 5,
+      "differs": 0
+     },
+     "text": {
+      "expedia_shows": 3,
+      "holds": 3,
+      "differs": 0
+     },
+     "date": {
+      "expedia_shows": 5,
+      "holds": 5,
+      "differs": 0
+     },
+     "traveler type": {
+      "expedia_shows": 4,
+      "holds": 0,
+      "differs": 0
+     },
+     "stay": {
+      "expedia_shows": 5,
+      "holds": 0,
+      "differs": 0
+     },
+     "liked/disliked": {
+      "expedia_shows": 3,
+      "holds": 0,
+      "differs": 0
+     },
+     "hotel response": {
+      "expedia_shows": 4,
+      "holds": 4,
+      "differs": 0
+     },
+     "photos": {
+      "expedia_shows": 0,
+      "holds": 0,
+      "differs": 0
+     },
+     "verified": {
+      "expedia_shows": 5,
+      "holds": 0,
+      "differs": 0
+     }
+    },
+    "missing": [
+     "traveler type",
+     "stay",
+     "liked/disliked",
+     "photos",
+     "verified"
+    ],
+    "title_field": false,
+    "helpful_votes_field": false,
+    "seconds": 4.049,
+    "cost": 0.03266666666666666,
+    "per_1000": 6.533333333333333
+   },
+   "every": {
+    "reached": null,
+    "minutes": null,
+    "cost": 17.50933333333333,
+    "per_1000": 6.538212596465022,
+    "measured": false,
+    "estimate": "not run: 536 requests at $0.0327"
+   },
+   "activity": {
+    "supported": false,
+    "reviews": 0,
+    "call": false
+   }
+  },
+  "apify_memo23": {
+   "first": {
+    "reviews": 20,
+    "of_expedia_newest_10": 10,
+    "matched_to_reference": 20,
+    "facts": 9,
+    "facts_detail": {
+     "rating": {
+      "expedia_shows": 20,
+      "holds": 20,
+      "differs": 0
+     },
+     "text": {
+      "expedia_shows": 10,
+      "holds": 10,
+      "differs": 0
+     },
+     "date": {
+      "expedia_shows": 20,
+      "holds": 20,
+      "differs": 0
+     },
+     "traveler type": {
+      "expedia_shows": 10,
+      "holds": 10,
+      "differs": 0
+     },
+     "stay": {
+      "expedia_shows": 20,
+      "holds": 20,
+      "differs": 0
+     },
+     "liked/disliked": {
+      "expedia_shows": 11,
+      "holds": 11,
+      "differs": 0
+     },
+     "hotel response": {
+      "expedia_shows": 19,
+      "holds": 19,
+      "differs": 0
+     },
+     "photos": {
+      "expedia_shows": 1,
+      "holds": 1,
+      "differs": 0
+     },
+     "verified": {
+      "expedia_shows": 20,
+      "holds": 20,
+      "differs": 0
+     }
+    },
+    "missing": [],
+    "title_field": true,
+    "helpful_votes_field": false,
+    "seconds": 6.493,
+    "cost": 0.060000000000000005,
+    "per_1000": 3.0
+   },
+   "every": {
+    "reached": null,
+    "minutes": null,
+    "cost": 6.704000000000001,
+    "per_1000": 2.50336071695295,
+    "measured": false,
+    "estimate": "not run: $2.50 per 1,000 reviews + $0.009 a run (Starter)"
+   },
+   "activity": {
+    "supported": false,
+    "reviews": 0,
+    "seconds": 55.506,
+    "cost": 0.008,
+    "note": "Expedia/Hotels.com did not return data for this run (2 request(s) failed after retries), so nothing was read. Nothing about your input is wrong, so please run it again. Details: NO_RESULTS record in this run's key-value store.",
+    "call": true
+   }
+  },
+  "apify_hreviews": {
+   "first": {
+    "reviews": 20,
+    "of_expedia_newest_10": 8,
+    "matched_to_reference": 20,
+    "facts": 7,
+    "facts_detail": {
+     "rating": {
+      "expedia_shows": 20,
+      "holds": 20,
+      "differs": 0
+     },
+     "text": {
+      "expedia_shows": 15,
+      "holds": 15,
+      "differs": 0
+     },
+     "date": {
+      "expedia_shows": 20,
+      "holds": 20,
+      "differs": 0
+     },
+     "traveler type": {
+      "expedia_shows": 14,
+      "holds": 0,
+      "differs": 0
+     },
+     "stay": {
+      "expedia_shows": 20,
+      "holds": 20,
+      "differs": 0
+     },
+     "liked/disliked": {
+      "expedia_shows": 15,
+      "holds": 15,
+      "differs": 0
+     },
+     "hotel response": {
+      "expedia_shows": 19,
+      "holds": 19,
+      "differs": 0
+     },
+     "photos": {
+      "expedia_shows": 2,
+      "holds": 2,
+      "differs": 0
+     },
+     "verified": {
+      "expedia_shows": 20,
+      "holds": 0,
+      "differs": 0
+     }
+    },
+    "missing": [
+     "traveler type",
+     "verified"
+    ],
+    "title_field": true,
+    "helpful_votes_field": true,
+    "seconds": 10.099,
+    "cost": 0.017,
+    "per_1000": 0.8500000000000001
+   },
+   "every": {
+    "reached": null,
+    "minutes": null,
+    "cost": 2.1434,
+    "per_1000": 0.8003734129947724,
+    "measured": false,
+    "estimate": "not run: $0.80 per 1,000 reviews + $0.001 a run (Starter)"
+   },
+   "activity": {
+    "supported": false,
+    "reviews": 0,
+    "seconds": 13.203,
+    "cost": 0.001,
+    "note": "Finished! Total 2 requests: 2 succeeded, 0 failed.",
+    "call": true
+   }
+  },
+  "apify_factden": {
+   "first": {
+    "reviews": 18,
+    "of_expedia_newest_10": 8,
+    "matched_to_reference": 18,
+    "facts": 7,
+    "facts_detail": {
+     "rating": {
+      "expedia_shows": 18,
+      "holds": 18,
+      "differs": 0
+     },
+     "text": {
+      "expedia_shows": 13,
+      "holds": 13,
+      "differs": 0
+     },
+     "date": {
+      "expedia_shows": 18,
+      "holds": 18,
+      "differs": 0
+     },
+     "traveler type": {
+      "expedia_shows": 12,
+      "holds": 0,
+      "differs": 0
+     },
+     "stay": {
+      "expedia_shows": 18,
+      "holds": 0,
+      "differs": 0
+     },
+     "liked/disliked": {
+      "expedia_shows": 13,
+      "holds": 13,
+      "differs": 0
+     },
+     "hotel response": {
+      "expedia_shows": 17,
+      "holds": 17,
+      "differs": 0
+     },
+     "photos": {
+      "expedia_shows": 2,
+      "holds": 2,
+      "differs": 0
+     },
+     "verified": {
+      "expedia_shows": 18,
+      "holds": 18,
+      "differs": 0
+     }
+    },
+    "missing": [
+     "traveler type",
+     "stay"
+    ],
+    "title_field": false,
+    "helpful_votes_field": true,
+    "seconds": 8.047,
+    "cost": 0.0464,
+    "per_1000": 2.577777777777778
+   },
+   "every": {
+    "reached": null,
+    "minutes": null,
+    "cost": 6.1644,
+    "per_1000": 2.301867064973861,
+    "measured": false,
+    "estimate": "not run: $2.30 per 1,000 reviews + $0.005 a run (Starter)"
+   },
+   "activity": {
+    "supported": false,
+    "reviews": 0,
+    "seconds": 3.913,
+    "cost": 0.005,
+    "note": "No valid Expedia Group hotel URLs or IDs in hotelUrls.",
+    "call": true
+   }
+  }
+ },
+ "hotel_total": 2678,
+ "activity_total": 2033,
+ "reference_check": {
+  "expedia_page": "the 10 newest of the hotel (Most recent), reviews 53 to 60, the activity's count and first 2, read in Chrome on 21 December 2026, 21:10 to 21:22 UTC",
+  "lobstr_matches_on_10_newest": "every fact of the 9, but one hotel response: Expedia's page shows a later author and date (same words); the 4 other APIs that returned that review agree with lobstr.io",
+  "lobstr_day_shown_missing": {
+   "reviews": 1150,
+   "pages": 23,
+   "of_pages": 54,
+   "note": "created_at null where the page came in Expedia's layout without the day; submitted_at on all, which can differ from the day shown (Nov 10 vs Nov 30)"
+  },
+  "helpful_votes": "Expedia shows a count under each review; lobstr.io, Outscraper, StayAPI and memo23 do not return it, h_reviews and factden do"
+ },
+ "ledger": {
+  "lobstr.io": {
+   "calls": 57,
+   "credits": 57,
+   "dollars": 0,
+   "spent": "57 credits (56 calls of the bench and 1 before it), on an internal account; $0.114 at Starter"
+  },
+  "Apify": {
+   "dollars": 0,
+   "free_credit_used": 0.153,
+   "spent": "$0.153 of the free plan's $5 a month (7 runs), nothing paid"
+  },
+  "Outscraper": {
+   "dollars": 0,
+   "spent": "20 reviews, billed $0.00 (its free 500 a month, per its invoice)"
+  },
+  "StayAPI": {
+   "dollars": 0,
+   "spent": "2 requests of its 50 free (the 422 was not counted)"
+  },
+  "Wextractor": {
+   "dollars": 0,
+   "spent": "nothing (refused: trial pending review)"
+  },
+  "Bright Data, RapidAPI": {
+   "dollars": 0,
+   "spent": "nothing (lists read only)"
+  }
+ }
+}
