@@ -40,7 +40,7 @@ def apify_run(actor, body, cap):
 
 
 # lobstr.io: POST /v2/run, expedia/reviews/list 3.0.0 (place h15236 or a183589, sort newest), 50 reviews a page set by
-# the operation; every review by following `next` until it is null. 1 credit a call.
+# the operation; every review by following `next` until it is null. 5 credits a call since 3.1.0 (1 before).
 class lobstr:
     def _run(options):
         return call("POST", "https://api.lobstr.io/v2/run", headers={"Authorization": f"Bearer {env()['LOBSTR_API_KEY']}"},

@@ -50,7 +50,7 @@ as a score.
 - **APIs**: each called as its own documentation says (`bench/vendors.py`, one class per API), with default settings
   unless noted there. Asynchronous APIs (Outscraper, Apify) are polled; their time runs from the request to the data.
 - **Prices** (`bench/report.py`): the list price of each API's entry paid plan, read on 21 December 2026, applied to
-  what each call was billed: lobstr.io's credits ($20 a month for 10,000, 1 a call of 50 reviews), Outscraper's
+  what each call was billed: lobstr.io's credits ($20 a month for 10,000, 5 a call of 50 reviews), Outscraper's
   reviews ($3 per 1,000 after the first 500 of a month), Wextractor's requests ($30 a month for 5,000, 10 reviews a
   request), StayAPI's requests ($49 a month for 1,500, 5 reviews a request), the Apify actors' events at Starter prices
   (`results/apify_charges.json`). A failed call is counted as free. "Per 1,000" divides a call's cost by what it

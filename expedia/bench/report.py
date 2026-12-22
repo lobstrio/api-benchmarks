@@ -246,7 +246,7 @@ def main():
             print(f"| {NAME[api]} | {len(ids):,} of {total:,} | {c['seconds'] / 60:.1f} | ${k:.3f} | ${k / len(ids) * 1000:.3f} | "
                   f"run: {n - 1} calls |")
             secs = [json.loads(l)["seconds"] for l in (ROOT / "results" / "calls.jsonl").read_text().splitlines()
-                    if json.loads(l).get("api") == api and json.loads(l).get("job") == "every" and json.loads(l).get("n")]
+                    if json.loads(l).get("api") == api and json.loads(l).get("job") == "every" and json.loads(l).get("n")][-(n - 1):]  # the last full read only
             S["apis"][api]["every"] = {"reached": len(ids), "minutes": c["seconds"] / 60, "calls": n - 1, "cost": k,
                                        "per_1000": k / len(ids) * 1000, "measured": True,
                                        "call_seconds": {"min": min(secs), "median": sorted(secs)[len(secs) // 2],

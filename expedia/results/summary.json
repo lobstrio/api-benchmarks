@@ -71,8 +71,8 @@
     "per_1000": 0.20164301717699779,
     "measured": true,
     "call_seconds": {
-     "min": 1.575,
-     "median": 2.197,
+     "min": 2.087,
+     "median": 2.811,
      "max": 6.782
     }
    },
