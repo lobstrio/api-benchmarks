@@ -242,8 +242,6 @@ def apify_run(actor, body, **opts):
 # resolveReturnFlights and resolveBookingOptions on (both off by default): the same run lists the return flights of
 # its top outbound itineraries (maxReturnResolutions 10, maxReturnOptions 20, its defaults) and the booking options of
 # its top flights (maxBookingResolutions 10), for an outbound and its cheapest return. It bills each itinerary row.
-# C ran with maxResults 40, not 100: the account's free monthly usage ($5) had $0.066 left after A, and B was not run.
-# The return flights and booking options it resolves are its top itineraries', which a shorter list keeps.
 class apify:
     A = "5wus03lsx69fdRbig"  # lergassy/google-flights-scraper, by its id
 
@@ -252,8 +250,7 @@ class apify:
              "adults": I["adults"], "cabinClass": I["cabin"], "currency": I["currency"], "language": I["language"],
              "market": I["country"].upper()}
         if job.get("return_date"):
-            b.update({"returnDate": job["return_date"], "resolveReturnFlights": True, "resolveBookingOptions": True,
-                      "maxResults": 40})
+            b.update({"returnDate": job["return_date"], "resolveReturnFlights": True, "resolveBookingOptions": True})
         return apify_run(apify.A, b)
 
     returns = IN_SEARCH

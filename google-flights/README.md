@@ -1,4 +1,4 @@
-# Google Flights APIs compared: a quick test (21 December 2026)
+# Google Flights APIs compared: a quick test (22 and 23 December 2026)
 
 Run by lobstr.io, which sells Google Flights data itself. This is not an independent benchmark: it is a small, open
 test, so that anyone can check it or run it again with their own keys.
@@ -11,15 +11,14 @@ was called through its public API like the others. Google itself has had no publ
 Express closed in 2018.
 
 **What it is**: the same three jobs asked of each API, for 10 February 2027, 1 adult, economy, in US dollars, in
-English, from the United States, one attempt per call (a second when the first failed), on 21 December 2026, from one
-computer. One search does not rank anyone: read the tables as what each API returned that day, not as a score.
+English, from the United States, one attempt per call (a second when the first failed), with each API's default
+settings, from one computer. Seven APIs ran on 22 December 2026, 13:03 to 13:39 UTC. lobstr.io (flights/search 2.1.0,
+its default `results` complete) and SearchApi (a new key: the first two had no searches left on 22 December) ran on
+23 December 2026, 13:51 to 13:55 UTC. Google's lists move from one hour to the next: read the tables as what each API
+returned at that time, not as a score. A last test, below, puts four APIs' "more results" options side by side with
+lobstr.io at the same minute.
 
-**What it is not**: a measure of success rates, of fares checked against Google's own page, or of speed under load.
-
-**Three not tested past a first call**: the free searches or credits of our SerpApi, SearchApi and HasData accounts
-were used up for the month. Their first call answered 429, 429 and 403 ("Your account has run out of searches", "You
-have used all of the searches for the month", "not_enough_credits"); nothing was bought, and their other calls were
-not made. Their prices are in the last table, read from their pricing pages.
+**What it is not**: a measure of success rates or of speed under load.
 
 ## Method
 
@@ -27,7 +26,7 @@ not made. Their prices are in the last table, read from their pricing pages.
   February 2027, to its booking options: the search, then the return flights of its first departing itinerary, then
   the booking options of the first of those returns. A and B measure the search's first call: its itineraries, its
   cheapest price, its time and its cost. C counts the calls and the cost to reach the booking options, the return
-  flights listed, the booking options, and whether travel agencies sell the trip or only the airline.
+  flights listed, the booking options, and the distinct sellers among them (the airline, travel agencies).
 - **APIs**: each called as its own documentation says (`bench/vendors.py`, one class per API), with default settings
   unless noted there. Asynchronous APIs (Apify, Bright Data) are polled; their time runs from the request to the
   data. An API with no call for a step of C is marked "not offered". fast-flights ran from this computer's own IP,
@@ -40,49 +39,49 @@ not made. Their prices are in the last table, read from their pricing pages.
 - **Raw answers** stay private (`raw/`, not committed); `results/calls.jsonl` holds a line per call, its status,
   time and size, and `results/summary.json` the numbers of the tables.
 
-## Results
+## Results (each API's default settings)
 
-### A. One way, JFK to LAX: the search's first call
-
-| API | Itineraries | Cheapest | Seconds | Cost of the call | Per 1,000 searches |
-|---|---|---|---|---|---|
-| lobstr.io | 62 | $153.40 | 27.8 | $0.0040 | $4.00 |
-| SerpApi | not tested (429, no searches left) | | 0.5 | | |
-| SearchApi | not tested (429, no searches left) | | 0.3 | | |
-| Scrapingdog | 28 | $154 | 9.9 | $0.0010 | $1.00 |
-| HasData | not tested (403, no credits left) | | 0.6 | | |
-| Bright Data | failed twice (400, then an error record) | | 1.3, 443.0 | | |
-| RapidAPI (DataCrawler) | 104 | $154 | 6.2 | $0.0003 | $0.32 |
-| Apify (lergassy) | 100 | $154 | 8.6 | $0.0900 | $90.00 |
-| fast-flights | 24 | $154 | 1.0 | free | free |
-
-### B. One way, JFK to LHR: the search's first call
+### A. One way, JFK to LAX, 10 February 2027: the search's first call
 
 | API | Itineraries | Cheapest | Seconds | Cost of the call | Per 1,000 searches |
 |---|---|---|---|---|---|
-| lobstr.io | 101 | $314.50 | 15.8 | $0.0040 | $4.00 |
-| SerpApi | not tested | | | | |
-| SearchApi | not tested | | | | |
-| Scrapingdog | failed twice (400) | | 24.5, 36.1 | | |
-| HasData | not tested | | | | |
-| Bright Data | failed (an error record) | | 475.4 | | |
-| RapidAPI (DataCrawler) | 98 | $315 | 8.5 | $0.0003 | $0.32 |
-| Apify (lergassy) | not run (free usage left too small) | | | | |
-| fast-flights | 13 | $315 | 1.4 | free | free |
+| lobstr.io | 189 | $145.74 | 11.2 | $0.0040 | $4.00 |
+| SerpApi | 28 | $154.00 | 1.7 | $0.0250 | $25.00 |
+| SearchApi | 28 | $154.00 | 5.9 | $0.0040 | $4.00 |
+| Scrapingdog | failed (400, 400) | | 33.0, 20.6 | | |
+| HasData | 28 | $154.00 | 18.9 | $0.0044 | $4.42 |
+| Bright Data | failed (200, no data, 200, no data) | | 378.4, 295.2 | | |
+| RapidAPI (DataCrawler) | 99 | $154.00 | 10.0 | $0.0003 | $0.32 |
+| Apify (lergassy) | 99 | $154.00 | 10.8 | $0.0891 | $89.10 |
+| fast-flights | 25 | $154.00 | 1.4 | $0.0000 | $0.00 |
+
+### B. One way, JFK to LHR, 10 February 2027: the search's first call
+
+| API | Itineraries | Cheapest | Seconds | Cost of the call | Per 1,000 searches |
+|---|---|---|---|---|---|
+| lobstr.io | 185 | $299.44 | 14.5 | $0.0040 | $4.00 |
+| SerpApi | 18 | $315.00 | 2.9 | $0.0250 | $25.00 |
+| SearchApi | 18 | $315.00 | 1.4 | $0.0040 | $4.00 |
+| Scrapingdog | 18 | $315.00 | 2.6 | $0.0010 | $1.00 |
+| HasData | 18 | $315.00 | 4.2 | $0.0044 | $4.42 |
+| Bright Data | failed (200, no data, 200, no data) | | 383.5, 474.2 | | |
+| RapidAPI (DataCrawler) | 0 | none | 20.9 | $0.0003 | $0.32 |
+| Apify (lergassy) | 18 | $315.00 | 89.2 | $0.0162 | $16.20 |
+| fast-flights | 13 | $315.00 | 1.5 | $0.0000 | $0.00 |
 
 ### C. Round trip, JFK to LAX, 10 to 17 February 2027, to the booking options
 
-| API | Calls | Cost | Seconds | Departing itineraries | Return flights | Booking options | Sold by |
+| API | Calls | Cost | Seconds | Departing itineraries | Return flights | Booking options | Sellers |
 |---|---|---|---|---|---|---|---|
-| lobstr.io | 3 | $0.0120 | 53.1 | 46 | 81 | 4 | the airline only |
-| SerpApi | not tested | | | | | | |
-| SearchApi | not tested | | | | | | |
-| Scrapingdog | failed twice (400) | | | | | | |
-| HasData | not tested | | | | | | |
-| Bright Data | failed (an error record) | | | | | | |
-| RapidAPI (DataCrawler) | 3 | $0.0010 | 22.8 | 42 | 21 | 4 | the airline only |
-| Apify (lergassy) | 1 | $0.0360 | 259.5 | 40 (maxResults 40) | 20 (21 found) | 4 | the airline only |
-| fast-flights | 1 | free | 1.5 | 24 | not offered | not offered | |
+| lobstr.io | 3 | $0.0120 | 47.4 | 73 | 20 | 11 | 7 |
+| SerpApi | 3 | $0.0750 | 36.2 | 28 | 11 | 13 | 9 |
+| SearchApi | 3 | $0.0120 | 8.8 | 28 | 10 | 4 | 1 |
+| Scrapingdog | failed (400, 400) | | | | | | |
+| HasData | 3 | $0.0133 | 43.0 | 28 | 11 | 14 | 10 |
+| Bright Data | failed (200, no data, 200, no data) | | | | | | |
+| RapidAPI (DataCrawler) | 3 | $0.0010 | 15.0 | 42 | 10 | 5 | 1 |
+| Apify (lergassy) | 1 | $0.0252 | 347.5 | 28 | 10 | 0 |  |
+| fast-flights | 1 | $0.0000 | 1.7 | 25 | not offered | not offered |  |
 
 ### What each API bills, at its entry plan's list price (read on 21 December 2026)
 
@@ -95,44 +94,60 @@ not made. Their prices are in the last table, read from their pricing pages.
 | HasData | 15 credits a call | Startup, $59 a month billed monthly for 200,000 credits | $4.43 |
 | Bright Data | a record | pay as you go, $1.50 per 1,000 records | no record came back |
 | RapidAPI (DataCrawler) | 1 request a call, any endpoint | PRO, $12.99 a month for 40,000 requests | $0.32 |
-| Apify (lergassy) | a flight row, $0.0009 | Starter, $19 a month (BRONZE price) | $90.00 at A's 100 rows |
+| Apify (lergassy) | a flight row, $0.0009 | Starter, $19 a month (BRONZE price) | $89.10 at A's 99 rows |
 | fast-flights | free | none: one's own IP, proxies extra | free |
 
-A round trip to its booking options takes three calls on every API that chains tokens (lobstr.io, DataCrawler, and
-by their documentation SerpApi, SearchApi, Scrapingdog and HasData): three times its search's price.
+A round trip to its booking options takes three calls on every API that chains tokens: three times its search's
+price.
+
+## With every "more results" option on (22 December 2026, 18:52 UTC, job A, same minute)
+
+Each API's documentation was read for options that return more than its first list (22 December 2026), and each was
+called once with them, started together with lobstr.io. Itineraries are matched by their flight numbers.
+
+| Call | Options | Seconds | Itineraries | Cheapest | Self transfers |
+|---|---|---|---|---|---|
+| lobstr.io flights/search 2.0.2 | none (its default) | 13.8 | 201 | $145.52 | 26, labelled |
+| SearchApi | none | 1.7 | 28 | $154 | 0 |
+| SearchApi | show_cheapest_flights | 1.4 | 28 | $154 | 0 |
+| SearchApi | show_hidden_flights | 3.0 | 104 | $154 | 0 |
+| SearchApi | show_cheapest_flights, show_hidden_flights | 2.2 | 104 | $154 | 0 |
+| SearchApi | show_cheapest_flights, show_hidden_flights, expanded_search | 14.4 | 201 | $146 | 26, not labelled |
+
+The same day, about 18:45 UTC, one call each: SerpApi with `show_hidden` and `deep_search` (3.4 s), HasData with
+`deepSearch` and `showHidden` (11.0 s), DataCrawler with `show_hidden` (11.8 s) and Apify with `maxResults` 300 (14.3 s)
+each returned 104 itineraries, cheapest $154, no self transfer, all 104 among lobstr.io's. Scrapingdog and fast-flights
+document no such option.
+
+With its three options together, SearchApi returned the same 201 itineraries as lobstr.io at the same minute. What
+differs: lobstr.io marks the self transfers (`has_separate_tickets`, `is_self_transfer`), which SearchApi's answer does
+not say anywhere, and gives prices to the cent where SearchApi rounds them to the dollar.
 
 ## Notes from the run
 
-- **How many itineraries.** On A, the APIs that give flight numbers returned 104 itineraries in all, and DataCrawler
-  returned all 104. Apify returned 100, its default `maxResults` (it says Google returns up to about 150), all among
-  them. lobstr.io returned 62, all among them: the 42 it left out are all two-flight itineraries, from $206. Scrapingdog
-  returned 28 and fast-flights 24. On B, lobstr.io returned 101 and DataCrawler 98, 94 of them the same flights.
-- **fast-flights reads one of Google's two lists.** Its parser reads the "other flights" list of the page's data,
-  not the top flights: none of Google's top flights (4 on A, 5 on B, 4 on C, as lobstr.io's `is_best` marks them) is
-  in its answers. Its cheapest matched the others' all the same. It gives no flight numbers (an airline's name and
-  times), and runs from one's own IP: no refusal from Google that day, in 1.0 to 1.5 seconds a call.
-- **Prices to the cent.** lobstr.io gives each price to the cent ($153.40); the others round it to the dollar ($154),
-  as Google's page shows it.
-- **The same trip at the end of C.** lobstr.io, DataCrawler and Apify all reached American's AA1 out and AA238 back,
-  $306.80 (lobstr.io) or $307, and the same 4 fares, all sold by American itself (Basic Economy to Main Select): no
-  travel agency sold that trip that day. lobstr.io listed 81 return flights for AA1, DataCrawler 21 (20 of them among
-  lobstr.io's), Apify 21 found and 20 kept (`maxReturnOptions`). Apify resolves an outbound's booking options with its
-  cheapest return, AA238 here, in the search's own run: one call, 259 seconds.
-- **Links to book.** lobstr.io's and Apify's booking options carry Google's link to the seller; DataCrawler's carry a
-  token, and the link is one more call per option (`getBookingURL`, not made here).
-- **Apify's budget.** The Apify account's free monthly usage ($5) had $0.066 left after A: C ran with `maxResults` 40,
-  not 100 (its return flights and booking options are its top itineraries', which a shorter list keeps), and B was
-  not run.
+- **Two lists on Google's page.** Google Flights opens on its "Best" tab; its "Cheapest" tab, expanded, holds about
+  twice as many itineraries, self transfers included (separate tickets Google combines). Every API's default returned
+  the Best tab's first list (18 to 28 itineraries) or its "View more flights" list (99 with DataCrawler and Apify);
+  lobstr.io's default returns the Cheapest tab's whole list (189 on A, 185 on B, 29 and 14 of them self transfers). Its
+  `results` normal returns the Best tab's list instead, faster.
+- **The cheapest fare.** On A, the cheapest itinerary every API found was $154; lobstr.io's was $145.74, a self
+  transfer (Alaska AS631, then Frontier F9 3308), and $147.70 without separate tickets.
+- **Prices to the cent.** lobstr.io gives each price to the cent; the others round it to the dollar, as Google's page
+  shows it.
+- **The same trip at the end of C.** lobstr.io, SerpApi, HasData and DataCrawler reached JetBlue's B6 2223 out and B6
+  724 back: $299.02 for lobstr.io on 23 December, $307 for the others on 22 December. Its booking options: lobstr.io 11
+  from 7 sellers (JetBlue, wego, Super.com, Priceline, EaseMyTrip, ly.com, kiss&fly), SerpApi 13 from 9, HasData 14
+  from 10, DataCrawler 5 and SearchApi 4, JetBlue's own only. Apify returned none.
+- **Return flights of C.** For B6 2223, lobstr.io listed 20 return flights on 23 December, all JetBlue, as Google's
+  own page showed them that day (checked in a browser, sorted by top flights and by price); the others listed 10 or
+  11 on 22 December. On 22 December, lobstr.io's 2.0.1 listed 61 for the same departure: those 20 and 41 Alaska returns
+  on separate tickets, which Google no longer showed the next day.
+- **Refusals and retries.** lobstr.io's first calls of B and C were refused by Google (503 `site_unavailable`, not
+  charged), the second attempts are the ones measured. Scrapingdog answered 400 "Something went wrong, please try
+  again" on both attempts of A and C (free); B came on its second attempt. DataCrawler's B returned 0 itineraries
+  with a success status, and its first booking call of C answered "Invalid booking token"; the second is measured.
+  fast-flights' first call of A got a Google verification page from this computer's IP; its second is measured.
 - **Bright Data.** Its "discover by input filters" refused `trip_type` one_way and `cabin` economy (400, "This value
   is not allowed"), the values its documentation lists. Its "collect by URL", given each search's Google Flights
-  address, answered after 7 to 8 minutes with one error record ("Crawler error: Timeout waiting for field
-  'bookingResults' value") on A, B and C, and billed nothing. The sample on its product page has one record per
-  itinerary, each a booking page.
-- **Scrapingdog** answered 400 "Something went wrong, please try again" on 5 of its 6 calls (free); its one answer
-  (A, second attempt) gives, on 13 of its 28 itineraries, a `difference_percent` of emissions equal to the emissions
-  in grams (381000), and times on the hour without their minutes ("2027-02-10 6").
-- **DataCrawler** gives `stops` 0 on every itinerary, the two- and three-flight ones too (their `layovers` are
-  filled), and a price of "unavailable" on 3 itineraries of B. lobstr.io gives those 3 a price of 0.0 where its
-  contract says null, and lists one itinerary of B twice (TP210 and TP1356, at $335.30 and $342.00).
-- **lobstr.io's first call of A** was refused (422) for our own request body, which gave the operation's whole id;
-  its error said how to split it, and the second attempt is the one measured.
+  address, answered after 5 to 8 minutes with no data on A, B and C, twice each, and billed nothing.
+- **Apify** sets `maxResults` to 100 by default (up to 300; its README says Google returns up to about 150): 99 on A.

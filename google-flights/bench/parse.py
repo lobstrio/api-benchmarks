@@ -3,7 +3,8 @@
     price(api, itinerary): an itinerary's price in USD, or None when the answer gives none;
     options(api, json): a trip's booking options;
     is_airline(api, option): True when the airline sells it, False for a travel agency, None when the answer does not
-    say."""
+    say;
+    seller(api, option): the name of who sells a booking option, as the answer gives it."""
 
 
 def _list(x):
@@ -67,4 +68,18 @@ def is_airline(api, o):
         return o.get("isAirline")
     if api == "rapidapi":
         return o.get("is_airline")
+    return None
+
+
+def seller(api, o):
+    if api == "lobstr":
+        return " + ".join(s.get("name") or "" for s in o.get("sellers") or []) or None
+    if api in ("serpapi", "searchapi", "scrapingdog"):
+        return (o.get("together") or o).get("book_with")
+    if api == "hasdata":
+        return (o.get("together") or o).get("bookWith")
+    if api == "rapidapi":
+        return o.get("title")
+    if api == "apify":
+        return o.get("seller") or o.get("name")
     return None

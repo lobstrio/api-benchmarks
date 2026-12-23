@@ -1,33 +1,33 @@
 {
  "lobstr": {
   "A": {
-   "itineraries": 62,
-   "priced": 62,
-   "cheapest": 153.4,
-   "seconds": 27.81,
-   "billed": 2,
-   "cost": 0.004,
-   "per_1000_searches": 4.0,
-   "attempts": 2
-  },
-  "B": {
-   "itineraries": 101,
-   "priced": 98,
-   "cheapest": 314.5,
-   "seconds": 15.775,
+   "itineraries": 189,
+   "priced": 189,
+   "cheapest": 145.74,
+   "seconds": 11.249,
    "billed": 2,
    "cost": 0.004,
    "per_1000_searches": 4.0,
    "attempts": 1
   },
+  "B": {
+   "itineraries": 185,
+   "priced": 180,
+   "cheapest": 299.44,
+   "seconds": 14.506,
+   "billed": 2,
+   "cost": 0.004,
+   "per_1000_searches": 4.0,
+   "attempts": 2
+  },
   "C": {
    "calls": 3,
    "cost": 0.012,
-   "seconds": 53.069,
-   "departing": 46,
-   "returns": 81,
-   "booking_options": 4,
-   "sellers": "airline only"
+   "seconds": 47.379000000000005,
+   "departing": 73,
+   "returns": 20,
+   "booking_options": 11,
+   "sellers": 7
   },
   "price": {
    "billed": "2 credits a call",
@@ -37,24 +37,33 @@
  },
  "serpapi": {
   "A": {
-   "failed": [
-    429
-   ],
-   "errors": [
-    "{\"error\": \"Your account has run out of searches.\"}"
-   ]
+   "itineraries": 28,
+   "priced": 28,
+   "cheapest": 154.0,
+   "seconds": 1.652,
+   "billed": 1,
+   "cost": 0.025,
+   "per_1000_searches": 25.0,
+   "attempts": 1
   },
   "B": {
-   "failed": "not run",
-   "errors": [
-    "the account's free searches or credits were used up (job A's answer); nothing bought"
-   ]
+   "itineraries": 18,
+   "priced": 18,
+   "cheapest": 315.0,
+   "seconds": 2.911,
+   "billed": 1,
+   "cost": 0.025,
+   "per_1000_searches": 25.0,
+   "attempts": 1
   },
   "C": {
-   "failed": "not run",
-   "errors": [
-    "the account's free searches or credits were used up (job A's answer); nothing bought"
-   ]
+   "calls": 3,
+   "cost": 0.07500000000000001,
+   "seconds": 36.166,
+   "departing": 28,
+   "returns": 11,
+   "booking_options": 13,
+   "sellers": 9
   },
   "price": {
    "billed": "1 search a call",
@@ -64,24 +73,33 @@
  },
  "searchapi": {
   "A": {
-   "failed": [
-    429
-   ],
-   "errors": [
-    "{\"error\": \"You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.\"}"
-   ]
+   "itineraries": 28,
+   "priced": 28,
+   "cheapest": 154.0,
+   "seconds": 5.928,
+   "billed": 1,
+   "cost": 0.004,
+   "per_1000_searches": 4.0,
+   "attempts": 1
   },
   "B": {
-   "failed": "not run",
-   "errors": [
-    "the account's free searches or credits were used up (job A's answer); nothing bought"
-   ]
+   "itineraries": 18,
+   "priced": 18,
+   "cheapest": 315.0,
+   "seconds": 1.4,
+   "billed": 1,
+   "cost": 0.004,
+   "per_1000_searches": 4.0,
+   "attempts": 1
   },
   "C": {
-   "failed": "not run",
-   "errors": [
-    "the account's free searches or credits were used up (job A's answer); nothing bought"
-   ]
+   "calls": 3,
+   "cost": 0.012,
+   "seconds": 8.826,
+   "departing": 28,
+   "returns": 10,
+   "booking_options": 4,
+   "sellers": 1
   },
   "price": {
    "billed": "1 search a call",
@@ -91,16 +109,6 @@
  },
  "scrapingdog": {
   "A": {
-   "itineraries": 28,
-   "priced": 28,
-   "cheapest": 154.0,
-   "seconds": 9.864,
-   "billed": 5,
-   "cost": 0.001,
-   "per_1000_searches": 1.0,
-   "attempts": 2
-  },
-  "B": {
    "failed": [
     400,
     400
@@ -109,6 +117,16 @@
     "{\"message\": \"Something went wrong, please try again\", \"status\": 400}",
     "{\"message\": \"Something went wrong, please try again\", \"status\": 400}"
    ]
+  },
+  "B": {
+   "itineraries": 18,
+   "priced": 18,
+   "cheapest": 315.0,
+   "seconds": 2.581,
+   "billed": 5,
+   "cost": 0.001,
+   "per_1000_searches": 1.0,
+   "attempts": 2
   },
   "C": {
    "failed": [
@@ -128,24 +146,33 @@
  },
  "hasdata": {
   "A": {
-   "failed": [
-    403
-   ],
-   "errors": [
-    "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}"
-   ]
+   "itineraries": 28,
+   "priced": 28,
+   "cheapest": 154.0,
+   "seconds": 18.876,
+   "billed": 15,
+   "cost": 0.004425,
+   "per_1000_searches": 4.425,
+   "attempts": 1
   },
   "B": {
-   "failed": "not run",
-   "errors": [
-    "the account's free searches or credits were used up (job A's answer); nothing bought"
-   ]
+   "itineraries": 18,
+   "priced": 18,
+   "cheapest": 315.0,
+   "seconds": 4.223,
+   "billed": 15,
+   "cost": 0.004425,
+   "per_1000_searches": 4.425,
+   "attempts": 1
   },
   "C": {
-   "failed": "not run",
-   "errors": [
-    "the account's free searches or credits were used up (job A's answer); nothing bought"
-   ]
+   "calls": 3,
+   "cost": 0.013275,
+   "seconds": 43.038,
+   "departing": 28,
+   "returns": 11,
+   "booking_options": 14,
+   "sellers": 10
   },
   "price": {
    "billed": "15 credits a call",
@@ -156,28 +183,32 @@
  "brightdata": {
   "A": {
    "failed": [
-    400,
+    "200, no data",
     "200, no data"
    ],
    "errors": [
-    "{\"error\": \"Invalid input provided\", \"code\": \"validation_error\", \"type\": \"validation\", \"line\": \"{\\\"origin\\\":\\\"JFK\\\",\\\"destination\\\":\\\"LAX\\\",\\\"departure\\\":\\\"2027-02-10T00:00:00.000Z\\\",\\\"trip_type\\\":\\\"one_way\\\",\\\"adults\\\":1,\\\"children\\\":0,\\\"infants_in_seat\\\":0,\\\"infants_on_lap\\\":0,\\\"cabin\\\":\\\"economy\\\"",
-    "[{\"timestamp\": \"2026-12-21T20:54:03.226Z\", \"input\": {\"url\": \"https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEFYQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD\"}, \"error\": \"Crawler error: Timeout waiting for field 'bookingResults' value\", \"error_cod"
+    "[{\"timestamp\": \"2026-12-22T13:08:51.236Z\", \"input\": {\"url\": \"https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEFYQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD\"}, \"error\": \"Crawler error: Timeout waiting for field 'bookingResults' value\", \"error_cod",
+    "[{\"timestamp\": \"2026-12-22T13:25:11.860Z\", \"input\": {\"url\": \"https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEFYQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD\"}, \"error\": \"Crawler error: Timeout waiting for field 'bookingResults' value\", \"error_cod"
    ]
   },
   "B": {
    "failed": [
+    "200, no data",
     "200, no data"
    ],
    "errors": [
-    "[{\"timestamp\": \"2026-12-21T21:06:15.059Z\", \"input\": {\"url\": \"https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEhSQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD\"}, \"error\": \"Crawler error: Timeout waiting for field 'bookingResults' value\", \"error_cod"
+    "[{\"timestamp\": \"2026-12-22T13:15:16.131Z\", \"input\": {\"url\": \"https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEhSQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD\"}, \"error\": \"Crawler error: Timeout waiting for field 'bookingResults' value\", \"error_cod",
+    "[{\"timestamp\": \"2026-12-22T13:33:05.839Z\", \"input\": {\"url\": \"https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEhSQAFIAXABggELCP___________wGYAQI&hl=en&gl=us&curr=USD\"}, \"error\": \"Crawler error: Timeout waiting for field 'bookingResults' value\", \"error_cod"
    ]
   },
   "C": {
    "failed": [
+    "200, no data",
     "200, no data"
    ],
    "errors": [
-    "[{\"timestamp\": \"2026-12-21T21:14:00.678Z\", \"input\": {\"url\": \"https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEFYGh4SCjIwMjctMDItMTdqBwgBEgNMQVhyBwgBEgNKRktAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD\"}, \"error\": \"Crawler error: Timeout waiting fo"
+    "[{\"timestamp\": \"2026-12-22T13:20:22.865Z\", \"input\": {\"url\": \"https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEFYGh4SCjIwMjctMDItMTdqBwgBEgNMQVhyBwgBEgNKRktAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD\"}, \"error\": \"Crawler error: Timeout waiting fo",
+    "[{\"timestamp\": \"2026-12-22T13:39:25.964Z\", \"input\": {\"url\": \"https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEwagcIARIDSkZLcgcIARIDTEFYGh4SCjIwMjctMDItMTdqBwgBEgNMQVhyBwgBEgNKRktAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD\"}, \"error\": \"Crawler error: Timeout waiting fo"
    ]
   },
   "price": {
@@ -188,20 +219,20 @@
  },
  "rapidapi": {
   "A": {
-   "itineraries": 104,
-   "priced": 104,
+   "itineraries": 99,
+   "priced": 99,
    "cheapest": 154.0,
-   "seconds": 6.198,
+   "seconds": 10.006,
    "billed": 1,
    "cost": 0.00032475,
    "per_1000_searches": 0.32475,
    "attempts": 1
   },
   "B": {
-   "itineraries": 98,
-   "priced": 95,
-   "cheapest": 315.0,
-   "seconds": 8.513,
+   "itineraries": 0,
+   "priced": 0,
+   "cheapest": null,
+   "seconds": 20.892,
    "billed": 1,
    "cost": 0.00032475,
    "per_1000_searches": 0.32475,
@@ -210,11 +241,11 @@
   "C": {
    "calls": 3,
    "cost": 0.0009742500000000001,
-   "seconds": 22.793999999999997,
+   "seconds": 14.977,
    "departing": 42,
-   "returns": 21,
-   "booking_options": 4,
-   "sellers": "airline only"
+   "returns": 10,
+   "booking_options": 5,
+   "sellers": 1
   },
   "price": {
    "billed": "1 request a call",
@@ -224,52 +255,56 @@
  },
  "apify": {
   "A": {
-   "itineraries": 100,
-   "priced": 100,
+   "itineraries": 99,
+   "priced": 99,
    "cheapest": 154.0,
-   "seconds": 8.628,
-   "billed": 100,
-   "cost": 0.09,
-   "per_1000_searches": 90.0,
+   "seconds": 10.819,
+   "billed": 99,
+   "cost": 0.0891,
+   "per_1000_searches": 89.1,
    "attempts": 1
   },
   "B": {
-   "failed": "not run",
-   "errors": [
-    "the account's free monthly usage ($5) had too little left after A; C was run first, with maxResults 40"
-   ]
+   "itineraries": 18,
+   "priced": 18,
+   "cheapest": 315.0,
+   "seconds": 89.17,
+   "billed": 18,
+   "cost": 0.0162,
+   "per_1000_searches": 16.2,
+   "attempts": 1
   },
   "C": {
    "calls": 1,
-   "cost": 0.036,
-   "seconds": 259.472,
-   "departing": 40,
-   "returns": 20,
-   "booking_options": 4,
-   "sellers": "airline only"
+   "cost": 0.0252,
+   "seconds": 347.453,
+   "departing": 28,
+   "returns": 10,
+   "booking_options": 0,
+   "sellers": ""
   },
   "price": {
    "billed": "1 flight row ($0.0009)",
    "plan": "Apify Starter, $19 a month (BRONZE price)",
-   "per_1000_searches_list": 90.0
+   "per_1000_searches_list": 89.1
   }
  },
  "fast_flights": {
   "A": {
-   "itineraries": 24,
-   "priced": 24,
+   "itineraries": 25,
+   "priced": 25,
    "cheapest": 154.0,
-   "seconds": 0.997,
+   "seconds": 1.401,
    "billed": 1,
    "cost": 0.0,
    "per_1000_searches": 0.0,
-   "attempts": 1
+   "attempts": 2
   },
   "B": {
    "itineraries": 13,
    "priced": 13,
    "cheapest": 315.0,
-   "seconds": 1.364,
+   "seconds": 1.501,
    "billed": 1,
    "cost": 0.0,
    "per_1000_searches": 0.0,
@@ -278,8 +313,8 @@
   "C": {
    "calls": 1,
    "cost": 0.0,
-   "seconds": 1.468,
-   "departing": 24,
+   "seconds": 1.681,
+   "departing": 25,
    "returns": "not offered",
    "booking_options": "not offered",
    "sellers": ""

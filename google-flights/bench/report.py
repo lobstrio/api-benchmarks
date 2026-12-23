@@ -140,9 +140,8 @@ def main():
         elif marks["booking"] == "in the search's call" or good(a["booking"]):
             opts = parse.options(api, a["search" if marks["booking"] == "in the search's call" else "booking"]["json"])
             bk = len(opts)
-            air = [parse.is_airline(api, o) for o in opts]
-            sellers = ("airline and agencies" if False in air else "airline only" if air and all(air) else
-                       "not said" if opts else "")
+            names = {parse.seller(api, o) for o in opts} - {None}
+            sellers = len(names) if opts else ""
         else:
             bk, sellers = f"failed ({marks['booking']})", ""
         print(f"| {NAME[api]} | {n_calls} | ${cost:.4f} | {secs:.1f} | {len(dep)} | {ret} | {bk} | {sellers} |")

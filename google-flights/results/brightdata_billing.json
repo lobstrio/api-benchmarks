@@ -1,4 +1,13 @@
 {
+ "A/search-1": {
+  "status": "ready",
+  "records": 0,
+  "errors": 1,
+  "error_codes": {
+   "crawl_error": 1
+  },
+  "collection_duration": 367445
+ },
  "A/search-2": {
   "status": "ready",
   "records": 0,
@@ -6,7 +15,7 @@
   "error_codes": {
    "crawl_error": 1
   },
-  "collection_duration": 439142
+  "collection_duration": 286465
  },
  "B/search-1": {
   "status": "ready",
@@ -15,7 +24,16 @@
   "error_codes": {
    "crawl_error": 1
   },
-  "collection_duration": 464898
+  "collection_duration": 373473
+ },
+ "B/search-2": {
+  "status": "ready",
+  "records": 0,
+  "errors": 1,
+  "error_codes": {
+   "crawl_error": 1
+  },
+  "collection_duration": 464749
  },
  "C/search-1": {
   "status": "ready",
@@ -24,6 +42,15 @@
   "error_codes": {
    "crawl_error": 1
   },
-  "collection_duration": 429506
+  "collection_duration": 294761
+ },
+ "C/search-2": {
+  "status": "ready",
+  "records": 0,
+  "errors": 1,
+  "error_codes": {
+   "crawl_error": 1
+  },
+  "collection_duration": 370418
  }
 }
