@@ -174,9 +174,8 @@ list prices.
 - **ebay.de.** SerpApi, SearchApi, ScraperAPI, ReefAPI, Scrapingdog and memo23 shared 42 to 58 of their 60 listings
   with one another. On `ebay/listings/search` 1.2.0, lobstr.io's 43 shared 6 to 9 with each, its count was 192 (475 for
   SerpApi and SearchApi): it asked ebay.de for listings delivered to the United States. On 1.2.1 (19:45 UTC), its 44
-  share 41 to 44 with each of them. On ebay.com, lobstr.io's 48 were all among
-  ReefAPI's 60 and 43 or 44 among SerpApi's, SearchApi's and Scrapingdog's; ScraperAPI's 60 shared 13 to 21 with each
-  of the others.
+  share 41 to 44 with each of them. On ebay.com, lobstr.io's 48 (19:45 UTC) shared 41 to 45 with SerpApi, SearchApi,
+  ReefAPI, Scrapingdog and memo23; ScraperAPI's 60 shared 14 to 21 with each of the others.
 - **Bright Data** reads each listing's page: 420 and 463 seconds for 60 records, not in eBay's order. Given `country`
   DE, its keyword discovery returned 60 records from www.ebay.com, priced in USD, EUR and CAD, none from ebay.de. Its
   listing record is the only one with the seller's description text. It has no sold filter (its records carry
