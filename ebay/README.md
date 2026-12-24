@@ -86,17 +86,19 @@ is: read the tables as what each API returned at that time, not as a score.
 | API | Price | Condition | Seller | Item specifics | Description | Images | Shipping | Seconds | Cost |
 |---|---|---|---|---|---|---|---|---|---|
 | lobstr.io | $949.95 | New | a1.superstore | 17 | HTML, 67 characters | 6 | Free shipping | 6.6 | $0.0040 |
-| SerpApi | $949.95 | New | a1.superstore | 18 | link only | 6 | free | 1.5 | $0.0250 |
+| SerpApi | $949.95 | New | a1.superstore | 17 | link only | 6 | free | 1.5 | $0.0250 |
 | SearchApi | $949.95 | New | a1.superstore | none (16 catalog details) | link only | 6 | Free | 3.4 | $0.0040 |
 | ScraperAPI | $949.95 | eBay's definition of New | none | 16 | link only | 6 | Free | 6.4 | $0.00245 |
-| Bright Data | $949.95 | New | A1 Superstore (store name) | 18 | text, 67 characters | 6 | none | 50.4 | $0.0015 |
-| Apify (caffein.dev) | $949.95 | New | A1 Superstore (store name) | 18 | none | 5 | Free | 7.1 | $0.0036 |
-| Apify (memo23) | $949.95 | New | a1.superstore | 21 | none | 6 | Free postage | 10.6 | $0.0250 |
-| ReefAPI | $949.95 | New | a1.superstore | 18 | link only | 5 | free | 3.5 | $0.0030 |
-| Scrapingdog | $949.95 | New | A1 Superstore (store name) | 18 | link only | 6 | Free | 9.0 | $0.0010 |
+| Bright Data | $949.95 | New | A1 Superstore (store name) | 17 | text, 67 characters | 6 | none | 50.4 | $0.0015 |
+| Apify (caffein.dev) | $949.95 | New | A1 Superstore (store name) | 17 | none | 5 | Free | 7.1 | $0.0036 |
+| Apify (memo23) | $949.95 | New | a1.superstore | 17 | none | 6 | Free postage | 10.6 | $0.0250 |
+| ReefAPI | $949.95 | New | a1.superstore | 17 | link only | 5 | free | 3.5 | $0.0030 |
+| Scrapingdog | $949.95 | New | A1 Superstore (store name) | 17 | link only | 6 | Free | 9.0 | $0.0010 |
 
-Every API that parses the page returned its title. SerpApi, Bright Data, caffein.dev, ReefAPI and Scrapingdog agree on
-18 item specifics, memo23 gives 21, lobstr.io, ScraperAPI 16; seven APIs give 6 photos. lobstr.io and Bright Data
+Every API that parses the page returned its title. All but two returned the same 17 item specifics: ScraperAPI 16 (no
+Brand), SearchApi the catalog's product details instead. They are counted on the same basis: the condition, quantity,
+item number and category are left out, being fields of their own (five APIs also list the condition as a specific,
+memo23 all four, as eBay's page does). Seven APIs give 6 photos. lobstr.io and Bright Data
 are the two that return the seller's description text.
 
 ### C. Seller omaha-bricks: its profile
@@ -184,7 +186,7 @@ list prices.
   answered 400, "Json output is only supported with /json/prompt or /json/schema" (its AI parsing); at its default,
   HTML with no parsed field.
 - **memo23** reads each listing's page by default (`detailedItems`): 60 detailed rows, $0.32 a search. Its rows do not
-  keep eBay's order. Its listing row holds 21 item specifics (18 for five other APIs).
+  keep eBay's order. Its listing row lists the condition, quantity, item number and category among its item specifics (21 lines).
 - **Scrapingdog** read "EUR 649,95" on ebay.de as 64995.
 - **ScraperAPI**'s listing answer gives the seller's feedback count and percentage, not its name, and the condition as
   eBay's long definition text. SearchApi's gives the catalog's product details (16), not the listing's item specifics.

@@ -13,6 +13,27 @@ from datetime import datetime
 ITEM = re.compile(r"/itm/(?:[^/?\"']+/)?(\d{10,13})")
 
 
+
+# The lines of eBay's item specifics block that are a listing's own fields elsewhere: memo23 returns all four as
+# specifics, five APIs the condition, lobstr.io none (its condition, quantities, id and category are fields of their own).
+# Left out, every API is counted on the same item specifics (17 on 255527717679, 24/12/2026).
+OWN_LINES = {"condition", "quantity", "item number", "category"}
+
+
+def _spec_name(x):
+    if isinstance(x, dict):
+        for k in ("name", "label", "key", "title", "specification_name"):
+            if k in x:
+                return x[k]
+        return next(iter(x), "")
+    return x
+
+
+def _specs(items):
+    names = list(items) if isinstance(items, dict) else [_spec_name(x) for x in _list(items)]
+    return sum(1 for n in names if str(n).strip().rstrip(":").casefold() not in OWN_LINES)
+
+
 def _walk(x):
     yield x
     if isinstance(x, dict):
@@ -140,14 +161,14 @@ def listing(api, j):
         r = (_list(j.get("results")) or [{}])[0]
         f = {"title": r.get("title"), "price": _d(r.get("price")).get("amount"), "currency": _d(r.get("price")).get("currency"),
              "condition": r.get("condition"), "seller": _d(r.get("seller")).get("username"),
-             "specifics": len(_list(r.get("aspects"))) if "aspects" in r else None,
+             "specifics": _specs(r.get("aspects")) if "aspects" in r else None,
              "images": len(_list(r.get("images"))) or (1 if r.get("image_url") else 0), "shipping": r.get("shipping"),
              **_desc(r.get("description"), None)}
     elif api == "serpapi":
         p, s = _d(j.get("product_results")), _d(j.get("seller_results"))
         groups = _list(_d(p.get("specifications")).get("groups"))
-        spec = sum(len(_list(sec.get("fields"))) for g in groups if g.get("type") == "about_this_item"
-                   for sec in _list(g.get("sections")))
+        spec = _specs([f for g in groups if g.get("type") == "about_this_item" for sec in _list(g.get("sections"))
+                       for f in _list(sec.get("fields"))])
         bin_ = _d(_d(_d(p.get("buy")).get("buy_it_now")).get("price"))
         opts = _list(_d(p.get("shipping")).get("options"))
         ship = ("free" if opts and opts[0].get("free") else _d(opts[0].get("price")).get("amount")) if opts else None
@@ -164,21 +185,21 @@ def listing(api, j):
     elif api == "scraperapi":
         f = {"title": j.get("title"), "price": _d(j.get("price")).get("value"), "currency": _d(j.get("price")).get("currency"),
              "condition": j.get("condition"), "seller": _d(j.get("seller")).get("name") or _d(j.get("seller")).get("username"),
-             "specifics": len(_list(j.get("item_specifics"))), "images": len(_list(j.get("images"))),
+             "specifics": _specs(j.get("item_specifics")), "images": len(_list(j.get("images"))),
              "shipping": j.get("shipping_notes") or _d(j.get("shipping_costs")).get("value"),
              **_desc(None, j.get("item_description_from_seller_url"))}
     elif api == "reefapi":
         it = _d(_d(j.get("data")).get("item"))
         f = {"title": it.get("title"), "price": _d(it.get("price")).get("value"), "currency": _d(it.get("price")).get("currency"),
              "condition": it.get("condition"), "seller": _d(it.get("seller")).get("username") or _d(it.get("seller")).get("name"),
-             "specifics": len(_d(it.get("item_specifics"))), "images": len(_list(it.get("images"))),
+             "specifics": _specs(_d(it.get("item_specifics"))), "images": len(_list(it.get("images"))),
              "shipping": "free" if _d(it.get("shipping")).get("free") else _d(it.get("shipping")).get("rate"),
              **_desc(it.get("description"), it.get("description_url"))}
     elif api == "scrapingdog":
         p = _d(j.get("product_results"))
         f = {"title": p.get("title"), "price": p.get("extracted_price"), "currency": _cur(p.get("price")),
              "condition": p.get("condition"), "seller": _d(p.get("seller")).get("name"),
-             "specifics": len(_list(p.get("specifications"))),
+             "specifics": _specs(p.get("specifications")),
              "images": len(_list(p.get("images"))), "shipping": _d(p.get("shipping_details")).get("shipping_cost"),
              **_desc(p.get("item_description_from_seller"), None)}
     elif api == "oxylabs":
@@ -188,18 +209,18 @@ def listing(api, j):
     elif api == "brightdata":
         r = next((x for x in _list(j) if not x.get("error")), {})
         f = {"title": r.get("title"), "price": _num(r.get("price")), "currency": r.get("currency"), "condition": r.get("condition"),
-             "seller": r.get("seller_name"), "specifics": len(_list(r.get("product_specifications"))),
+             "seller": r.get("seller_name"), "specifics": _specs(r.get("product_specifications")),
              "images": len(_list(r.get("images"))), "shipping": r.get("shipping"),
              **_desc(r.get("description_from_the_seller") or r.get("description"), None)}
     elif api == "apify_caffein":
         r = (_list(j) or [{}])[0]
         f = {"title": r.get("title"), "price": _num(r.get("price")), "currency": r.get("currency"), "condition": r.get("condition"),
-             "seller": _d(r.get("seller")).get("username"), "specifics": len(_d(r.get("itemSpecifics"))),
+             "seller": _d(r.get("seller")).get("username"), "specifics": _specs(_d(r.get("itemSpecifics"))),
              "images": len(_list(r.get("images"))), "shipping": r.get("shipping"), **_desc(r.get("description"), None)}
     elif api == "apify_memo23":
         r = (_list(j) or [{}])[0]
         f = {"title": r.get("title"), "price": r.get("priceValue"), "currency": r.get("currency"), "condition": r.get("condition"),
-             "seller": r.get("sellerUsername"), "specifics": len(_d(r.get("itemSpecifics"))), "images": len(_list(r.get("images"))),
+             "seller": r.get("sellerUsername"), "specifics": _specs(_d(r.get("itemSpecifics"))), "images": len(_list(r.get("images"))),
              "shipping": r.get("shipping"), **_desc(r.get("description"), None)}
     return f
 
