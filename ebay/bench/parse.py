@@ -123,7 +123,11 @@ def search_rows(api, j):
 def _desc(text, link):
     """A description as the answer gives it: its text and length, a link to eBay's description page only, or none."""
     if isinstance(text, str) and text.strip() and not text.strip().startswith("http"):
-        return {"description": "text", "description_length": len(text.strip())}
+        # Counted as text the reader sees: an HTML description is measured without its tags, so 177 characters of
+        # markup holding the seller's two sentences count 67, as the same two sentences given as plain text do.
+        plain = re.sub(r"\s*\n\s*", "\n", re.sub(r"<[^>]+>", "\n", text)).strip()
+        kind = "HTML" if plain != text.strip() else "text"
+        return {"description": kind, "description_length": len(plain)}
     if (isinstance(text, str) and text.strip().startswith("http")) or link:
         return {"description": "link only", "description_length": None}
     return {"description": None, "description_length": None}

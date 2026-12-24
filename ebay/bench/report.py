@@ -157,8 +157,8 @@ def table_listing(C, S):
         if api == "searchapi":
             spec = f"0 ({f.get('catalog_specifics')} catalog details)"
         desc = f.get("description") or "no"
-        if desc == "text":
-            desc = f"text, {f['description_length']} characters"
+        if desc in ("text", "HTML"):
+            desc = f"{desc}, {f['description_length']} characters"
         if api == "oxylabs":
             print(f"| {NAME[api]} | raw HTML ({f['html_bytes'] // 1000} KB), no parsed field | | | | | | | | "
                   f"{a['seconds']:.1f} | {money(k)} |")

@@ -85,7 +85,7 @@ is: read the tables as what each API returned at that time, not as a score.
 
 | API | Price | Condition | Seller | Item specifics | Description | Images | Shipping | Seconds | Cost |
 |---|---|---|---|---|---|---|---|---|---|
-| lobstr.io | $949.95 | New | a1.superstore | 16 | text, 177 characters | 6 | Free shipping | 5.7 | $0.0040 |
+| lobstr.io | $949.95 | New | a1.superstore | 16 | HTML, 67 characters | 6 | Free shipping | 5.7 | $0.0040 |
 | SerpApi | $949.95 | New | a1.superstore | 18 | link only | 6 | free | 1.5 | $0.0250 |
 | SearchApi | $949.95 | New | a1.superstore | none (16 catalog details) | link only | 6 | Free | 3.4 | $0.0040 |
 | ScraperAPI | $949.95 | eBay's definition of New | none | 16 | link only | 6 | Free | 6.4 | $0.00245 |
@@ -188,8 +188,9 @@ list prices.
 - **Scrapingdog** read "EUR 649,95" on ebay.de as 64995.
 - **ScraperAPI**'s listing answer gives the seller's feedback count and percentage, not its name, and the condition as
   eBay's long definition text. SearchApi's gives the catalog's product details (16), not the listing's item specifics.
-- **Descriptions.** By default only lobstr.io (177 characters) and Bright Data (67) returned the seller's description
-  text; SerpApi, SearchApi, ScraperAPI, ReefAPI and Scrapingdog return a link to eBay's description page. ReefAPI
+- **Descriptions.** By default only lobstr.io and Bright Data returned the seller's description, the same two sentences
+  (67 characters): lobstr.io as the seller's HTML, Bright Data as plain text; SerpApi, SearchApi, ScraperAPI,
+  ReefAPI and Scrapingdog return a link to eBay's description page. ReefAPI
   (`include_description`), caffein.dev and memo23 (`includeDescription`) add it as an option, off by default. On 23
   December, lobstr.io's `ebay/listings/get` 1.0.0 returned the listing's search card (no item specifics, no
   description, one image, 1 credit); 1.1.4 reads it whole, for 2 credits.
