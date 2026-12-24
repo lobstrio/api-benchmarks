@@ -1,0 +1,16 @@
+{
+ "A_com/search-1": {
+  "status": "ready",
+  "records": 60,
+  "errors": 0,
+  "error_codes": null,
+  "collection_duration": 410333
+ },
+ "A_de/search-1": {
+  "status": "ready",
+  "records": 60,
+  "errors": 0,
+  "error_codes": null,
+  "collection_duration": 452885
+ }
+}

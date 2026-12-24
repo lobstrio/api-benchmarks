@@ -1,0 +1,41 @@
+{
+ "query": "lego 75192",
+ "seller": "omaha-bricks",
+ "listing": "255527717679",
+ "sold_within_days": 30,
+ "jobs": {
+  "A_com": {
+   "label": "Search \"lego 75192\", first page, ebay.com",
+   "site": "ebay.com",
+   "country": "US",
+   "currency": "USD"
+  },
+  "A_de": {
+   "label": "Search \"lego 75192\", first page, ebay.de",
+   "site": "ebay.de",
+   "country": "DE",
+   "currency": "EUR"
+  },
+  "B": {
+   "label": "One listing on ebay.com, taken from lobstr.io's answer to A_com at run time",
+   "site": "ebay.com",
+   "country": "US"
+  },
+  "C": {
+   "label": "Seller omaha-bricks on ebay.com: its profile, then the first page of its feedback",
+   "site": "ebay.com",
+   "country": "US"
+  },
+  "C_all": {
+   "label": "Every page of omaha-bricks' feedback, where the whole crawl costs under $1",
+   "site": "ebay.com",
+   "country": "US"
+  },
+  "D": {
+   "label": "Sold listings, \"lego 75192\", ebay.com, sold in the last 30 days: the first page",
+   "site": "ebay.com",
+   "country": "US"
+  }
+ },
+ "listing_from": "lobstr.io's A_com answer, 23 December 2026 18:37 UTC: its first non-sponsored listing (position 1)"
+}

@@ -1,0 +1,84 @@
+{
+ "apify_caffein/B/listing-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 2
+  },
+  "usageTotalUsd": 0.0041
+ },
+ "apify_caffein/D/sold-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 100,
+   "apify-actor-start": 2
+  },
+  "usageTotalUsd": 0.4001
+ },
+ "apify_memo23/A_com/search-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "detail-item": 60,
+   "fast-item": 0,
+   "sold-summary": 0,
+   "apify-actor-start": 1,
+   "review": 0
+  },
+  "usageTotalUsd": 0.32
+ },
+ "apify_memo23/A_de/search-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "detail-item": 60,
+   "fast-item": 0,
+   "sold-summary": 0,
+   "apify-actor-start": 1,
+   "review": 0
+  },
+  "usageTotalUsd": 0.32
+ },
+ "apify_memo23/B/listing-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "detail-item": 1,
+   "fast-item": 0,
+   "sold-summary": 0,
+   "apify-actor-start": 1,
+   "review": 0
+  },
+  "usageTotalUsd": 0.025
+ },
+ "apify_memo23/C/feedback-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "detail-item": 0,
+   "fast-item": 0,
+   "sold-summary": 0,
+   "apify-actor-start": 1,
+   "review": 25
+  },
+  "usageTotalUsd": 0.0325
+ },
+ "apify_memo23/C_all/feedback_all-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "detail-item": 0,
+   "fast-item": 0,
+   "sold-summary": 0,
+   "apify-actor-start": 1,
+   "review": 524
+  },
+  "usageTotalUsd": 0.28200000000000003
+ },
+ "apify_memo23/D/sold-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "detail-item": 0,
+   "fast-item": 60,
+   "sold-summary": 1,
+   "apify-actor-start": 1,
+   "review": 0
+  },
+  "usageTotalUsd": 0.21999999999999997
+ }
+}

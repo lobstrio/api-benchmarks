@@ -1,0 +1,100 @@
+{"api": "lobstr", "job": "A_com", "step": "search", "attempt": 1, "status": 200, "seconds": 2.312, "bytes": 55095, "error": null, "rows": 48, "at": "2026-12-23T18:37:33Z"}
+{"api": "lobstr", "job": "A_de", "step": "search", "attempt": 1, "status": 200, "seconds": 2.392, "bytes": 47675, "error": null, "rows": 43, "at": "2026-12-23T18:37:40Z"}
+{"api": "lobstr", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 1.643, "bytes": 1504, "error": null, "rows": 1, "at": "2026-12-23T18:37:42Z"}
+{"api": "lobstr", "job": "C", "step": "profile", "attempt": 1, "status": 200, "seconds": 3.871, "bytes": 1560, "error": null, "rows": 1, "at": "2026-12-23T18:37:46Z"}
+{"api": "lobstr", "job": "C", "step": "feedback", "attempt": 1, "status": 200, "seconds": 1.466, "bytes": 24738, "error": null, "rows": 25, "at": "2026-12-23T18:37:47Z"}
+{"api": "lobstr", "job": "D", "step": "sold", "attempt": 1, "status": 200, "seconds": 1.378, "bytes": 47351, "error": null, "rows": 40, "at": "2026-12-23T18:37:49Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-01", "attempt": 1, "status": 200, "seconds": 1.482, "bytes": 24738, "error": null, "rows": 25, "at": "2026-12-23T18:38:20Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-02", "attempt": 1, "status": 200, "seconds": 1.032, "bytes": 21305, "error": null, "rows": 25, "at": "2026-12-23T18:38:21Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-03", "attempt": 1, "status": 200, "seconds": 1.038, "bytes": 20572, "error": null, "rows": 25, "at": "2026-12-23T18:38:22Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-04", "attempt": 1, "status": 200, "seconds": 0.997, "bytes": 19903, "error": null, "rows": 25, "at": "2026-12-23T18:38:23Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-05", "attempt": 1, "status": 200, "seconds": 1.049, "bytes": 19005, "error": null, "rows": 25, "at": "2026-12-23T18:38:25Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-06", "attempt": 1, "status": 200, "seconds": 1.041, "bytes": 18974, "error": null, "rows": 25, "at": "2026-12-23T18:38:26Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-07", "attempt": 1, "status": 200, "seconds": 0.882, "bytes": 18983, "error": null, "rows": 25, "at": "2026-12-23T18:38:26Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-08", "attempt": 1, "status": 200, "seconds": 0.963, "bytes": 17708, "error": null, "rows": 25, "at": "2026-12-23T18:38:27Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-09", "attempt": 1, "status": 200, "seconds": 1.034, "bytes": 17871, "error": null, "rows": 25, "at": "2026-12-23T18:38:28Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-10", "attempt": 1, "status": 200, "seconds": 1.008, "bytes": 17902, "error": null, "rows": 25, "at": "2026-12-23T18:38:29Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-11", "attempt": 1, "status": 200, "seconds": 0.859, "bytes": 17681, "error": null, "rows": 25, "at": "2026-12-23T18:38:30Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-12", "attempt": 1, "status": 200, "seconds": 0.877, "bytes": 17786, "error": null, "rows": 25, "at": "2026-12-23T18:38:31Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-13", "attempt": 1, "status": 200, "seconds": 1.172, "bytes": 17889, "error": null, "rows": 25, "at": "2026-12-23T18:38:32Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-14", "attempt": 1, "status": 200, "seconds": 0.911, "bytes": 17903, "error": null, "rows": 25, "at": "2026-12-23T18:38:33Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-15", "attempt": 1, "status": 200, "seconds": 0.945, "bytes": 17934, "error": null, "rows": 25, "at": "2026-12-23T18:38:34Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-16", "attempt": 1, "status": 200, "seconds": 1.285, "bytes": 17755, "error": null, "rows": 25, "at": "2026-12-23T18:38:36Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-17", "attempt": 1, "status": 200, "seconds": 1.046, "bytes": 17896, "error": null, "rows": 25, "at": "2026-12-23T18:38:37Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-18", "attempt": 1, "status": 200, "seconds": 0.843, "bytes": 17934, "error": null, "rows": 25, "at": "2026-12-23T18:38:37Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-19", "attempt": 1, "status": 200, "seconds": 0.933, "bytes": 17916, "error": null, "rows": 25, "at": "2026-12-23T18:38:38Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-20", "attempt": 1, "status": 200, "seconds": 1.232, "bytes": 17714, "error": null, "rows": 25, "at": "2026-12-23T18:38:40Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-21", "attempt": 1, "status": 200, "seconds": 1.077, "bytes": 17902, "error": null, "rows": 25, "at": "2026-12-23T18:38:41Z"}
+{"api": "lobstr", "job": "C_all", "step": "page-22", "attempt": 1, "status": 200, "seconds": 0.954, "bytes": 4042, "error": null, "rows": 5, "at": "2026-12-23T18:38:42Z"}
+{"api": "serpapi", "job": "A_com", "step": "search", "attempt": 1, "status": 200, "seconds": 1.611, "bytes": 87186, "error": null, "rows": 60, "at": "2026-12-23T18:38:46Z"}
+{"api": "serpapi", "job": "A_de", "step": "search", "attempt": 1, "status": 200, "seconds": 1.48, "bytes": 89016, "error": null, "rows": 60, "at": "2026-12-23T18:38:48Z"}
+{"api": "serpapi", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 1.471, "bytes": 65996, "error": null, "rows": 161, "at": "2026-12-23T18:38:49Z"}
+{"api": "serpapi", "job": "C", "step": "profile", "attempt": 1, "status": 200, "seconds": 1.448, "bytes": 39107, "error": null, "rows": 48, "at": "2026-12-23T18:38:51Z"}
+{"api": "serpapi", "job": "C", "step": "feedback", "attempt": 1, "status": 200, "seconds": 2.127, "bytes": 38952, "error": null, "rows": 48, "at": "2026-12-23T18:38:53Z"}
+{"api": "serpapi", "job": "D", "step": "sold", "attempt": 1, "status": 400, "seconds": 0.217, "bytes": 105, "error": "{\"error\": \"The \\\"Sold\\\" option for the `show_only` parameter is deprecated and no longer supported.\"}", "at": "2026-12-23T18:38:53Z"}
+{"api": "searchapi", "job": "A_com", "step": "search", "attempt": 1, "status": 200, "seconds": 3.084, "bytes": 67955, "error": null, "rows": 60, "at": "2026-12-23T18:39:10Z"}
+{"api": "searchapi", "job": "A_de", "step": "search", "attempt": 1, "status": 200, "seconds": 2.572, "bytes": 63170, "error": null, "rows": 60, "at": "2026-12-23T18:39:13Z"}
+{"api": "searchapi", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 3.424, "bytes": 35127, "error": null, "rows": 15, "at": "2026-12-23T18:39:16Z"}
+{"api": "searchapi", "job": "C", "step": "profile", "attempt": 1, "status": 200, "seconds": 3.251, "bytes": 29996, "error": null, "rows": 48, "at": "2026-12-23T18:39:20Z"}
+{"api": "searchapi", "job": "C", "step": "feedback", "status": "not offered", "at": "2026-12-23T18:39:20Z"}
+{"api": "searchapi", "job": "D", "step": "sold", "attempt": 1, "status": 400, "seconds": 0.291, "bytes": 316, "error": "{\"error\": \"As of July 23, 2026, eBay requires signing in to view sold and completed listings. Our API only retrieves publicly available pages and does not access content behind a login wall, so the `sold_listings` filter is no longer supported. We will resume support if eBay makes these listings pub", "at": "2026-12-23T18:39:20Z"}
+{"api": "scraperapi", "job": "A_com", "step": "search", "attempt": 1, "status": 200, "seconds": 8.114, "bytes": 22893, "error": null, "rows": 60, "at": "2026-12-23T18:39:31Z"}
+{"api": "scraperapi", "job": "A_de", "step": "search", "attempt": 1, "status": 200, "seconds": 3.353, "bytes": 17539, "error": null, "rows": 60, "at": "2026-12-23T18:39:35Z"}
+{"api": "scraperapi", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 6.409, "bytes": 8092, "error": null, "rows": 16, "at": "2026-12-23T18:39:42Z"}
+{"api": "scraperapi", "job": "C", "step": "profile", "status": "not offered", "at": "2026-12-23T18:39:42Z"}
+{"api": "scraperapi", "job": "C", "step": "feedback", "status": "not offered", "at": "2026-12-23T18:39:42Z"}
+{"api": "scraperapi", "job": "D", "step": "sold", "attempt": 1, "status": 500, "seconds": 56.655, "bytes": 222, "error": "{\"message\": \"Request failed. You will not be charged for this request. Please make sure your url is correct and try again. Protected domains may require adding premium=true OR ultra_premium=true parameter to your request.\"}", "at": "2026-12-23T18:40:39Z"}
+{"api": "scraperapi", "job": "D", "step": "sold", "attempt": 2, "status": 500, "seconds": 56.704, "bytes": 222, "error": "{\"message\": \"Request failed. You will not be charged for this request. Please make sure your url is correct and try again. Protected domains may require adding premium=true OR ultra_premium=true parameter to your request.\"}", "at": "2026-12-23T18:41:38Z"}
+{"api": "reefapi", "job": "A_com", "step": "search", "attempt": 1, "status": 200, "seconds": 3.521, "bytes": 30586, "error": null, "rows": 60, "at": "2026-12-23T18:41:45Z"}
+{"api": "reefapi", "job": "A_de", "step": "search", "attempt": 1, "status": 200, "seconds": 5.23, "bytes": 30710, "error": null, "rows": 60, "at": "2026-12-23T18:41:51Z"}
+{"api": "reefapi", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 3.473, "bytes": 3537, "error": null, "rows": 5, "at": "2026-12-23T18:41:54Z"}
+{"api": "reefapi", "job": "C", "step": "profile", "attempt": 1, "status": 200, "seconds": 7.341, "bytes": 1107, "error": null, "rows": 0, "at": "2026-12-23T18:42:02Z"}
+{"api": "reefapi", "job": "C", "step": "feedback", "status": "not offered", "at": "2026-12-23T18:42:02Z"}
+{"api": "reefapi", "job": "D", "step": "sold", "status": "not offered", "at": "2026-12-23T18:42:02Z"}
+{"api": "oxylabs", "job": "A_com", "step": "search", "attempt": 1, "status": 400, "seconds": 1.053, "bytes": 253, "error": "{\"status\": 400, \"title\": \"INVALID_BODY_PROPERTY\", \"detail\": \"A body property has an invalid value.\", \"instance\": \"6b2c15fb-f6fefc9004f1ece614cb3a50\", \"errors\": [{\"detail\": \"Json output is only supported with /json/prompt or /json/schema.\", \"pointer\": \"#/output\"}]}", "at": "2026-12-23T18:42:03Z"}
+{"api": "oxylabs", "job": "A_de", "step": "search", "attempt": 1, "status": 400, "seconds": 0.958, "bytes": 253, "error": "{\"status\": 400, \"title\": \"INVALID_BODY_PROPERTY\", \"detail\": \"A body property has an invalid value.\", \"instance\": \"6b2c15fc-fa3b808acf7a367fbf07c605\", \"errors\": [{\"detail\": \"Json output is only supported with /json/prompt or /json/schema.\", \"pointer\": \"#/output\"}]}", "at": "2026-12-23T18:42:04Z"}
+{"api": "oxylabs", "job": "B", "step": "listing", "attempt": 1, "status": 400, "seconds": 0.928, "bytes": 253, "error": "{\"status\": 400, \"title\": \"INVALID_BODY_PROPERTY\", \"detail\": \"A body property has an invalid value.\", \"instance\": \"6b2c15fd-990dbaa6e574dccaa359d43c\", \"errors\": [{\"detail\": \"Json output is only supported with /json/prompt or /json/schema.\", \"pointer\": \"#/output\"}]}", "at": "2026-12-23T18:42:05Z"}
+{"api": "oxylabs", "job": "C", "step": "profile", "status": "not offered", "at": "2026-12-23T18:42:05Z"}
+{"api": "oxylabs", "job": "C", "step": "feedback", "status": "not offered", "at": "2026-12-23T18:42:05Z"}
+{"api": "oxylabs", "job": "D", "step": "sold", "status": "not offered", "at": "2026-12-23T18:42:05Z"}
+{"api": "scrapingdog", "job": "A_com", "step": "search", "attempt": 1, "status": 200, "seconds": 3.01, "bytes": 102931, "error": null, "rows": 60, "at": "2026-12-23T18:42:08Z"}
+{"api": "scrapingdog", "job": "A_de", "step": "search", "attempt": 1, "status": 200, "seconds": 1.992, "bytes": 97708, "error": null, "rows": 60, "at": "2026-12-23T18:42:10Z"}
+{"api": "scrapingdog", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 8.998, "bytes": 4888, "error": null, "rows": 18, "at": "2026-12-23T18:42:19Z"}
+{"api": "scrapingdog", "job": "C", "step": "profile", "status": "not offered", "at": "2026-12-23T18:42:19Z"}
+{"api": "scrapingdog", "job": "C", "step": "feedback", "status": "not offered", "at": "2026-12-23T18:42:19Z"}
+{"api": "scrapingdog", "job": "D", "step": "sold", "status": "not offered", "at": "2026-12-23T18:42:20Z"}
+{"api": "oxylabs", "job": "A_com", "step": "search", "attempt": 2, "status": 200, "seconds": 64.61, "bytes": 1354375, "error": null, "rows": 1, "at": "2026-12-23T18:43:52Z"}
+{"api": "oxylabs", "job": "A_de", "step": "search", "attempt": 2, "status": 200, "seconds": 34.298, "bytes": 2316027, "error": null, "rows": 1, "at": "2026-12-23T18:44:27Z"}
+{"api": "oxylabs", "job": "B", "step": "listing", "attempt": 2, "status": 200, "seconds": 8.985, "bytes": 985697, "error": null, "rows": 1, "at": "2026-12-23T18:44:36Z"}
+{"api": "brightdata", "job": "A_com", "step": "search", "attempt": 1, "status": 200, "seconds": 420.025, "bytes": 1136825, "error": null, "brightdata": {"snapshot_id": "sd_my0hfofi21eioy9k0q", "polls": 34}, "rows": 60, "at": "2026-12-23T18:51:53Z"}
+{"api": "brightdata", "job": "A_de", "step": "search", "attempt": 1, "status": 200, "seconds": 463.26, "bytes": 1239185, "error": null, "brightdata": {"snapshot_id": "sd_my0hoojo1pf0othsgm", "polls": 38}, "rows": 60, "at": "2026-12-23T18:59:37Z"}
+{"api": "brightdata", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 50.361, "bytes": 18754, "error": null, "rows": 1, "at": "2026-12-23T19:00:27Z"}
+{"api": "brightdata", "job": "C", "step": "profile", "status": "not offered", "at": "2026-12-23T19:00:27Z"}
+{"api": "brightdata", "job": "C", "step": "feedback", "status": "not offered", "at": "2026-12-23T19:00:27Z"}
+{"api": "brightdata", "job": "D", "step": "sold", "status": "not offered", "at": "2026-12-23T19:00:27Z"}
+{"api": "apify_caffein", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 7.085, "bytes": 2671, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.0001, "chargedEventCounts": {"apify-default-dataset-item": 0, "apify-actor-start": 2}}, "rows": 1, "at": "2026-12-23T19:00:53Z"}
+{"api": "apify_caffein", "job": "D", "step": "sold", "attempt": 1, "status": 200, "seconds": 5.928, "bytes": 110563, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"apify-default-dataset-item": 0, "apify-actor-start": 2}}, "rows": 100, "at": "2026-12-23T19:00:59Z"}
+{"api": "apify_caffein", "job": "A_com", "step": "search", "status": "not offered", "at": "2026-12-23T19:00:59Z"}
+{"api": "apify_caffein", "job": "A_de", "step": "search", "status": "not offered", "at": "2026-12-23T19:00:59Z"}
+{"api": "apify_caffein", "job": "C", "step": "profile", "status": "not offered", "at": "2026-12-23T19:00:59Z"}
+{"api": "apify_caffein", "job": "C", "step": "feedback", "status": "not offered", "at": "2026-12-23T19:00:59Z"}
+{"api": "apify_memo23", "job": "A_com", "step": "search", "attempt": 1, "status": 200, "seconds": 63.266, "bytes": 7567236, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.28500000000000003, "chargedEventCounts": {"detail-item": 59, "fast-item": 0, "sold-summary": 0, "apify-actor-start": 1, "review": 0}}, "rows": 60, "at": "2026-12-23T19:02:24Z"}
+{"api": "apify_memo23", "job": "A_de", "step": "search", "attempt": 1, "status": 200, "seconds": 82.07, "bytes": 6031410, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.32, "chargedEventCounts": {"detail-item": 60, "fast-item": 0, "sold-summary": 0, "apify-actor-start": 1, "review": 0}}, "rows": 60, "at": "2026-12-23T19:03:47Z"}
+{"api": "apify_memo23", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 10.557, "bytes": 160646, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.02, "chargedEventCounts": {"detail-item": 1, "fast-item": 0, "sold-summary": 0, "apify-actor-start": 1, "review": 0}}, "rows": 1, "at": "2026-12-23T19:03:57Z"}
+{"api": "apify_memo23", "job": "C", "step": "profile", "status": "not offered", "at": "2026-12-23T19:03:58Z"}
+{"api": "apify_memo23", "job": "C", "step": "feedback", "attempt": 1, "status": 200, "seconds": 10.993, "bytes": 12553, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.02, "chargedEventCounts": {"detail-item": 0, "fast-item": 0, "sold-summary": 0, "apify-actor-start": 1, "review": 25}}, "rows": 25, "at": "2026-12-23T19:04:09Z"}
+{"api": "apify_memo23", "job": "D", "step": "sold", "attempt": 1, "status": 200, "seconds": 25.0, "bytes": 121004, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.02, "chargedEventCounts": {"detail-item": 0, "fast-item": 60, "sold-summary": 1, "apify-actor-start": 1, "review": 0}}, "rows": 60, "at": "2026-12-23T19:04:34Z"}
+{"api": "apify_memo23", "job": "C_all", "step": "feedback_all", "attempt": 1, "status": 200, "seconds": 67.912, "bytes": 247240, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.27, "chargedEventCounts": {"detail-item": 0, "fast-item": 0, "sold-summary": 0, "apify-actor-start": 1, "review": 524}}, "rows": 524, "at": "2026-12-23T19:05:54Z"}
+{"api": "serpapi", "job": "C_all", "step": "feedback_all", "status": "not offered", "at": "2026-12-23T19:05:55Z"}
+{"api": "searchapi", "job": "C_all", "step": "feedback_all", "status": "not offered", "at": "2026-12-23T19:05:55Z"}
+{"api": "scraperapi", "job": "C_all", "step": "feedback_all", "status": "not offered", "at": "2026-12-23T19:05:55Z"}
+{"api": "brightdata", "job": "C_all", "step": "feedback_all", "status": "not offered", "at": "2026-12-23T19:05:55Z"}
+{"api": "apify_caffein", "job": "C_all", "step": "feedback_all", "status": "not offered", "at": "2026-12-23T19:05:55Z"}
+{"api": "reefapi", "job": "C_all", "step": "feedback_all", "status": "not offered", "at": "2026-12-23T19:05:55Z"}
+{"api": "oxylabs", "job": "C_all", "step": "feedback_all", "status": "not offered", "at": "2026-12-23T19:05:55Z"}
+{"api": "scrapingdog", "job": "C_all", "step": "feedback_all", "status": "not offered", "at": "2026-12-23T19:05:55Z"}
+{"api": "lobstr", "job": "A_com", "step": "search", "attempt": 1, "status": 200, "seconds": 2.682, "bytes": 55201, "error": null, "rows": 48, "at": "2026-12-23T19:45:41Z"}
+{"api": "lobstr", "job": "A_de", "step": "search", "attempt": 1, "status": 200, "seconds": 2.066, "bytes": 48376, "error": null, "rows": 44, "at": "2026-12-23T19:45:43Z"}
+{"api": "lobstr", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 4.539, "bytes": 2755, "error": null, "rows": 16, "at": "2026-12-23T19:45:48Z"}
+{"api": "lobstr", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 5.662, "bytes": 2755, "error": null, "rows": 16, "at": "2026-12-24T12:10:42Z"}
+{"api": "lobstr", "job": "D", "step": "sold", "attempt": 1, "status": 200, "seconds": 1.846, "bytes": 47372, "error": null, "rows": 40, "at": "2026-12-24T12:10:44Z"}
