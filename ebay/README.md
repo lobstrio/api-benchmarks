@@ -19,10 +19,11 @@ any user's feedback with an application token, buyer names masked.
 
 **What it is**: the same jobs asked of each API, on ebay.com in US dollars (and on ebay.de for one search), one attempt
 per call (a second when the first failed, never a third), with each API's default settings, from one computer, on 23
-December 2026 between 18:37 and 19:06 UTC. lobstr.io's two searches ran again at 19:45 UTC on `ebay/listings/search`
-1.2.1, which reads each site as a visitor of its own country (1.2.0 asked every site for delivery to the United States,
-below), and its listing on 24 December 2026 at 13:09 UTC on `ebay/listings/get` 1.1.5, which reads a listing whole
-for 2 credits (1.0.0 returned the search card for 1; 1.1.4 missed the item specifics eBay adds itself). eBay's lists move from one hour to the next and depend on where the visitor
+December 2026 between 18:37 and 19:06 UTC. lobstr.io's listing ran again on 24 December 2026 at 13:09 UTC on
+`ebay/listings/get` 1.1.5, which reads a listing whole for 2 credits (1.0.0 returned the search card for 1; 1.1.4 missed
+the item specifics eBay adds itself), and its two searches and its sold listings at 14:35 UTC on `ebay/listings/search`
+1.3.0, which gives up to 200 listings a call instead of 40, at 1 credit, and 20 credits for sold listings (1.2.0 asked
+every site for delivery to the United States, below). A day later, eBay's first listing was another one. eBay's lists move from one hour to the next and depend on where the visitor
 is: read the tables as what each API returned at that time, not as a score.
 
 **What it is not**: a measure of success rates, of relevance or of speed under load.
@@ -57,7 +58,7 @@ is: read the tables as what each API returned at that time, not as a score.
 
 | API | Listings | Flagged sponsored | First listing's price | Seconds | Cost of the call | Per 1,000 searches |
 |---|---|---|---|---|---|---|
-| lobstr.io | 48 | 8 | $949.95 | 2.7 | $0.0020 | $2.00 |
+| lobstr.io | 207 | 7 | $860.00 | 2.0 | $0.0020 | $2.00 |
 | SerpApi | 60 | 7 | $949.95 | 1.6 | $0.0250 | $25.00 |
 | SearchApi | 60 | 15 | $949.95 | 3.1 | $0.0040 | $4.00 |
 | ScraperAPI | 60 | no flag | $949.95 | 8.1 | $0.00245 | $2.45 |
@@ -71,7 +72,7 @@ is: read the tables as what each API returned at that time, not as a score.
 
 | API | Listings | Flagged sponsored | First listing's price | Seconds | Cost of the call |
 |---|---|---|---|---|---|
-| lobstr.io | 44 | 4 | 649.95 EUR | 2.1 | $0.0020 |
+| lobstr.io | 202 | 2 | 540 EUR | 1.7 | $0.0020 |
 | SerpApi | 60 | 7 | 649.95 EUR | 1.5 | $0.0250 |
 | SearchApi | 60 | 15 | 649.95 EUR | 2.6 | $0.0040 |
 | ScraperAPI | 60 | no flag | 765 EUR | 3.4 | $0.00245 |
@@ -125,7 +126,7 @@ are the two that return the seller's description text.
 
 | API | Sold listings | With a sale date | With a price | Newest sale | Oldest sale | Dates inside 30 days | Seconds | Cost |
 |---|---|---|---|---|---|---|---|---|
-| lobstr.io | 40 | 40 | 40 | 2026-12-23 | 2026-06-21 | 39 of 40 | 1.4 | $0.0020 |
+| lobstr.io | 200 | 200 | 200 | 2026-12-23 | 2026-05-30 | 195 of 200 | 2.0 | $0.0400 |
 | SerpApi | failed (400, "deprecated and no longer supported") | | | | | | 0.2 | |
 | SearchApi | failed (400, "eBay requires signing in") | | | | | | 0.3 | |
 | ScraperAPI | failed (500, 500: "Request failed") | | | | | | 56.7, 56.7 | |
@@ -137,15 +138,15 @@ The same sales, seen by two APIs (matched by item number):
 
 | Two APIs | Sold items both returned | Same sale date | Same price |
 |---|---|---|---|
-| lobstr.io and Apify (caffein.dev) | 39 | 39 | 39 |
-| lobstr.io and Apify (memo23) | 38 | 38 | 38 |
+| lobstr.io and Apify (caffein.dev) | 99 | 98 | 97 |
+| lobstr.io and Apify (memo23) | 60 | 59 | 59 |
 | Apify (caffein.dev) and Apify (memo23) | 58 | 58 | 58 |
 
 ### What each API bills, at its entry plan's list price (read on 23 December 2026)
 
 | API | Billed | Entry paid plan | Per 1,000 searches |
 |---|---|---|---|
-| lobstr.io | 1 credit a search, a seller or a feedback page, 2 a listing | Starter, $20 a month for 10,000 credits | $2.00 |
+| lobstr.io | 1 credit a search (20 for sold listings), a seller or a feedback page, 2 a listing | Starter, $20 a month for 10,000 credits | $2.00 |
 | SerpApi | 1 search a call | Starter, $25 a month for 1,000 searches | $25.00 |
 | SearchApi | 1 search a call | Developer, $40 a month for 10,000 searches | $4.00 |
 | ScraperAPI | 5 credits an eBay call | Hobby, $49 a month for 100,000 credits | $2.45 |
@@ -155,9 +156,10 @@ The same sales, seen by two APIs (matched by item number):
 | ReefAPI | 1 credit a search, 2 a listing, 3 a seller | Pro, $15 a month for 10,000 credits | $1.50 |
 | Scrapingdog | 5 credits an eBay call | Lite, $40 a month for 200,000 credits | $1.00 |
 
-Per listing returned, ReefAPI ($0.025 per 1,000) and Scrapingdog ($0.017) cost less than lobstr.io ($0.042: 48
-listings a call, 40 of them not sponsored), ScraperAPI about the same ($0.041). A whole listing (B) costs $4.00 per
-1,000 on lobstr.io, against $1.00 (Scrapingdog) to $25.00 (SerpApi). The calls in these tables cost $1.95 at these
+Per listing returned, lobstr.io costs $0.010 per 1,000 (207 listings a call, 200 of them not sponsored), against
+$0.017 (Scrapingdog), $0.025 (ReefAPI) and $0.041 (ScraperAPI) at their default 60. Per sold listing, $0.20 per 1,000
+on lobstr.io (20 credits for 200), $3.50 on caffein.dev, $3.67 on memo23. A whole listing (B) costs $4.00 per
+1,000 on lobstr.io, against $1.00 (Scrapingdog) to $25.00 (SerpApi). The calls in these tables cost $1.99 at these
 list prices.
 
 ## Notes from the run
@@ -167,17 +169,22 @@ list prices.
   July 23, 2026, eBay requires signing in to view sold and completed listings"; ScraperAPI's `show_only=sold_items`,
   still in its documentation, failed twice after 57 seconds (500, "Request failed. You will not be charged",
   suggesting `premium` or `ultra_premium`, not tried: not its default). lobstr.io and the two Apify actors returned
-  sold listings, each with a sale date and a price, and agree on both for every item two of them returned.
-- **One old sale on lobstr.io's page.** Its 40 sold rows ran from 17 to 23 December, but for one: a $0.78 LEGO plate
-  sold on 21 June 2026, at position 8 of eBay's "ended recently" order. It is a listing of several units that ended on
-  22 December, its last sale in June: eBay orders the page by the listing's end, and its card says "Sold Jun 21, 2026".
+  sold listings, each with a sale date and a price. caffein.dev and memo23 (23 December) agree on both for every item
+  they share; lobstr.io (24 December) on all but three: a listing of several units sold again on 23 December, and two
+  sold from Germany and Australia, their USD price converted at another day's rate.
+- **Old sales on lobstr.io's page.** Its 200 sold rows ran from 27 November to 23 December, but for five, from 30 May
+  to 16 November: two $0.78 LEGO plates (positions 20 and 122 of eBay's "ended recently" order), two Millennium Falcons
+  and a Saturn V. On 23 December (40 rows), one: a $0.78 LEGO plate sold on 21 June 2026, at position 8. It is a listing of
+  several units that ended on 22 December, its last sale in June: eBay orders the page by the listing's end, and its
+  card says "Sold Jun 21, 2026".
   caffein.dev (`daysToScrape` 30, `exactMatch` on by default) and memo23 (`soldWithinDays` 30) filter by date.
-  lobstr.io counted 496 sold for the search, memo23's summary row 497.
+  lobstr.io counted 498 sold for the search (496 on 23 December), memo23's summary row 497.
 - **ebay.de.** SerpApi, SearchApi, ScraperAPI, ReefAPI, Scrapingdog and memo23 shared 42 to 58 of their 60 listings
   with one another. On `ebay/listings/search` 1.2.0, lobstr.io's 43 shared 6 to 9 with each, its count was 192 (475 for
   SerpApi and SearchApi): it asked ebay.de for listings delivered to the United States. On 1.2.1 (19:45 UTC), its 44
-  share 41 to 44 with each of them. On ebay.com, lobstr.io's 48 (19:45 UTC) shared 41 to 45 with SerpApi, SearchApi,
-  ReefAPI, Scrapingdog and memo23; ScraperAPI's 60 shared 14 to 21 with each of the others.
+  shared 41 to 44 with each of them; on 1.3.0 (24 December), its 202 hold 45 to 55 of each one's 60. On ebay.com,
+  lobstr.io's 207 (1.3.0) hold 54 to 56 of the 60 of SerpApi, SearchApi, ReefAPI, Scrapingdog, memo23 and Bright Data,
+  40 of ScraperAPI's; ScraperAPI's 60 shared 14 to 21 with each of the others.
 - **Bright Data** reads each listing's page: 420 and 463 seconds for 60 records, not in eBay's order. Given `country`
   DE, its keyword discovery returned 60 records from www.ebay.com, priced in USD, EUR and CAD, none from ebay.de. Its
   listing record is the only one with the seller's description text. It has no sold filter (its records carry

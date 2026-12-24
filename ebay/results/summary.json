@@ -1,22 +1,22 @@
 {
  "lobstr": {
   "A_com": {
-   "listings": 48,
-   "sponsored": 8,
-   "first_price": 949.95,
+   "listings": 207,
+   "sponsored": 7,
+   "first_price": 860.0,
    "first_currency": "USD",
-   "seconds": 2.682,
+   "seconds": 1.988,
    "billed": 1,
    "cost": 0.002,
    "per_1000_searches": 2.0,
    "attempts": 1
   },
   "A_de": {
-   "listings": 44,
-   "sponsored": 4,
-   "first_price": 649.95,
+   "listings": 202,
+   "sponsored": 2,
+   "first_price": 540.0,
    "first_currency": "EUR",
-   "seconds": 2.066,
+   "seconds": 1.691,
    "billed": 1,
    "cost": 0.002,
    "per_1000_searches": 2.0,
@@ -62,18 +62,18 @@
    }
   },
   "D": {
-   "sold": 40,
-   "dated": 40,
-   "priced": 40,
+   "sold": 200,
+   "dated": 200,
+   "priced": 200,
    "newest": "2026-12-23",
-   "oldest": "2026-06-21",
-   "inside_30_days": 39,
-   "seconds": 1.378,
-   "billed": 1,
-   "cost": 0.002
+   "oldest": "2026-05-30",
+   "inside_30_days": 195,
+   "seconds": 2.028,
+   "billed": 20,
+   "cost": 0.04
   },
   "price": {
-   "billed": "1 credit a search, a seller or a feedback page, 2 a listing",
+   "billed": "1 credit a search (20 for sold listings), a seller or a feedback page, 2 a listing",
    "plan": "Starter, $20 a month for 10,000 credits",
    "per_1000_searches": 2.0
   }
@@ -577,16 +577,83 @@
  "sold_check": {
   "pairs": {
    "lobstr and apify_caffein": {
-    "items": 39,
-    "same_date": 39,
-    "same_price": 39,
-    "differ": []
+    "items": 99,
+    "same_date": 98,
+    "same_price": 97,
+    "differ": [
+     {
+      "id": "255527717679",
+      "lobstr": [
+       "2026-12-23",
+       949.95
+      ],
+      "apify_caffein": [
+       "2026-12-22",
+       949.95
+      ],
+      "same_date": false,
+      "same_price": true
+     },
+     {
+      "id": "138010614846",
+      "lobstr": [
+       "2026-12-18",
+       725.96
+      ],
+      "apify_caffein": [
+       "2026-12-18",
+       727.59
+      ],
+      "same_date": true,
+      "same_price": false
+     },
+     {
+      "id": "860148038688",
+      "lobstr": [
+       "2026-12-11",
+       743.99
+      ],
+      "apify_caffein": [
+       "2026-12-11",
+       743.65
+      ],
+      "same_date": true,
+      "same_price": false
+     }
+    ]
    },
    "lobstr and apify_memo23": {
-    "items": 38,
-    "same_date": 38,
-    "same_price": 38,
-    "differ": []
+    "items": 60,
+    "same_date": 59,
+    "same_price": 59,
+    "differ": [
+     {
+      "id": "255527717679",
+      "lobstr": [
+       "2026-12-23",
+       949.95
+      ],
+      "apify_memo23": [
+       "2026-12-22",
+       949.95
+      ],
+      "same_date": false,
+      "same_price": true
+     },
+     {
+      "id": "138010614846",
+      "lobstr": [
+       "2026-12-18",
+       725.96
+      ],
+      "apify_memo23": [
+       "2026-12-18",
+       727.59
+      ],
+      "same_date": true,
+      "same_price": false
+     }
+    ]
    },
    "apify_caffein and apify_memo23": {
     "items": 58,
@@ -596,6 +663,32 @@
    }
   },
   "items": [
+   {
+    "id": "255527717679",
+    "lobstr": [
+     "2026-12-23",
+     949.95
+    ],
+    "apify_caffein": [
+     "2026-12-22",
+     949.95
+    ],
+    "same_date": false,
+    "same_price": true
+   },
+   {
+    "id": "860254744137",
+    "lobstr": [
+     "2026-12-23",
+     599.96
+    ],
+    "apify_caffein": [
+     "2026-12-23",
+     599.96
+    ],
+    "same_date": true,
+    "same_price": true
+   },
    {
     "id": "407448374621",
     "lobstr": [
@@ -644,19 +737,6 @@
     "apify_caffein": [
      "2026-12-22",
      650.0
-    ],
-    "same_date": true,
-    "same_price": true
-   },
-   {
-    "id": "255527717679",
-    "lobstr": [
-     "2026-12-22",
-     949.95
-    ],
-    "apify_caffein": [
-     "2026-12-22",
-     949.95
     ],
     "same_date": true,
     "same_price": true
@@ -813,19 +893,6 @@
     "apify_caffein": [
      "2026-12-20",
      639.96
-    ],
-    "same_date": true,
-    "same_price": true
-   },
-   {
-    "id": "286259307851",
-    "lobstr": [
-     "2026-12-20",
-     0.78
-    ],
-    "apify_caffein": [
-     "2026-12-20",
-     0.78
     ],
     "same_date": true,
     "same_price": true
@@ -1081,14 +1148,14 @@
     "id": "138010614846",
     "lobstr": [
      "2026-12-18",
-     727.59
+     725.96
     ],
     "apify_caffein": [
      "2026-12-18",
      727.59
     ],
     "same_date": true,
-    "same_price": true
+    "same_price": false
    },
    {
     "id": "257879928074",
@@ -1099,6 +1166,825 @@
     "apify_caffein": [
      "2026-12-17",
      999.97
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "385020263341",
+    "lobstr": [
+     "2026-12-17",
+     1199.99
+    ],
+    "apify_caffein": [
+     "2026-12-17",
+     1199.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "235457035287",
+    "lobstr": [
+     "2026-12-17",
+     900.0
+    ],
+    "apify_caffein": [
+     "2026-12-17",
+     900.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "236845595138",
+    "lobstr": [
+     "2026-12-17",
+     950.0
+    ],
+    "apify_caffein": [
+     "2026-12-17",
+     950.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "287802019683",
+    "lobstr": [
+     "2026-12-17",
+     650.0
+    ],
+    "apify_caffein": [
+     "2026-12-17",
+     650.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "840228698685",
+    "lobstr": [
+     "2026-12-17",
+     925.0
+    ],
+    "apify_caffein": [
+     "2026-12-17",
+     925.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "880214126530",
+    "lobstr": [
+     "2026-12-17",
+     989.0
+    ],
+    "apify_caffein": [
+     "2026-12-17",
+     989.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "256051793868",
+    "lobstr": [
+     "2026-12-16",
+     980.0
+    ],
+    "apify_caffein": [
+     "2026-12-16",
+     980.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "227664361397",
+    "lobstr": [
+     "2026-12-16",
+     643.99
+    ],
+    "apify_caffein": [
+     "2026-12-16",
+     643.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "227665128846",
+    "lobstr": [
+     "2026-12-16",
+     974.98
+    ],
+    "apify_caffein": [
+     "2026-12-16",
+     974.98
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "257897417867",
+    "lobstr": [
+     "2026-12-16",
+     940.0
+    ],
+    "apify_caffein": [
+     "2026-12-16",
+     940.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "267452251690",
+    "lobstr": [
+     "2026-12-16",
+     999.99
+    ],
+    "apify_caffein": [
+     "2026-12-16",
+     999.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "128197347130",
+    "lobstr": [
+     "2026-12-16",
+     84.95
+    ],
+    "apify_caffein": [
+     "2026-12-16",
+     84.95
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "287801235111",
+    "lobstr": [
+     "2026-12-16",
+     400.0
+    ],
+    "apify_caffein": [
+     "2026-12-16",
+     400.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "860083509198",
+    "lobstr": [
+     "2026-12-15",
+     987.24
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     987.24
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "168928093813",
+    "lobstr": [
+     "2026-12-15",
+     650.0
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     650.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "128253535022",
+    "lobstr": [
+     "2026-12-15",
+     900.0
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     900.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "840203078311",
+    "lobstr": [
+     "2026-12-15",
+     969.99
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     969.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "256737921503",
+    "lobstr": [
+     "2026-12-15",
+     999.99
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     999.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "336934727470",
+    "lobstr": [
+     "2026-12-15",
+     840.0
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     840.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "128253312067",
+    "lobstr": [
+     "2026-12-15",
+     900.0
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     900.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "920259249962",
+    "lobstr": [
+     "2026-12-15",
+     900.0
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     900.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "224751066081",
+    "lobstr": [
+     "2026-12-15",
+     999.45
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     999.45
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "920252448945",
+    "lobstr": [
+     "2026-12-15",
+     900.0
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     900.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "860235349067",
+    "lobstr": [
+     "2026-12-15",
+     630.99
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     630.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "840105588348",
+    "lobstr": [
+     "2026-12-15",
+     899.99
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     899.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "920257122408",
+    "lobstr": [
+     "2026-12-15",
+     635.99
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     635.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "327498662226",
+    "lobstr": [
+     "2026-12-15",
+     999.0
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     999.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "307324322535",
+    "lobstr": [
+     "2026-12-15",
+     960.0
+    ],
+    "apify_caffein": [
+     "2026-12-15",
+     960.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "287734190969",
+    "lobstr": [
+     "2026-12-14",
+     854.05
+    ],
+    "apify_caffein": [
+     "2026-12-14",
+     854.05
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "206769613289",
+    "lobstr": [
+     "2026-12-14",
+     849.0
+    ],
+    "apify_caffein": [
+     "2026-12-14",
+     849.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "147718462880",
+    "lobstr": [
+     "2026-12-14",
+     934.0
+    ],
+    "apify_caffein": [
+     "2026-12-14",
+     934.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "287797439409",
+    "lobstr": [
+     "2026-12-14",
+     949.95
+    ],
+    "apify_caffein": [
+     "2026-12-14",
+     949.95
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "336940344936",
+    "lobstr": [
+     "2026-12-14",
+     999.0
+    ],
+    "apify_caffein": [
+     "2026-12-14",
+     999.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "860122922871",
+    "lobstr": [
+     "2026-12-13",
+     110.0
+    ],
+    "apify_caffein": [
+     "2026-12-13",
+     110.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "185300090807",
+    "lobstr": [
+     "2026-12-13",
+     900.0
+    ],
+    "apify_caffein": [
+     "2026-12-13",
+     900.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "356545598085",
+    "lobstr": [
+     "2026-12-13",
+     800.0
+    ],
+    "apify_caffein": [
+     "2026-12-13",
+     800.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "277569117491",
+    "lobstr": [
+     "2026-12-13",
+     179.67
+    ],
+    "apify_caffein": [
+     "2026-12-13",
+     179.67
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "840183316565",
+    "lobstr": [
+     "2026-12-09",
+     849.99
+    ],
+    "apify_caffein": [
+     "2026-12-09",
+     849.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "336922706284",
+    "lobstr": [
+     "2026-12-13",
+     895.0
+    ],
+    "apify_caffein": [
+     "2026-12-13",
+     895.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "267373269081",
+    "lobstr": [
+     "2026-12-11",
+     999.0
+    ],
+    "apify_caffein": [
+     "2026-12-11",
+     999.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "198862852914",
+    "lobstr": [
+     "2026-12-12",
+     550.0
+    ],
+    "apify_caffein": [
+     "2026-12-12",
+     550.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "147619445911",
+    "lobstr": [
+     "2026-12-12",
+     5000.0
+    ],
+    "apify_caffein": [
+     "2026-12-12",
+     5000.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "860207351635",
+    "lobstr": [
+     "2026-12-12",
+     725.0
+    ],
+    "apify_caffein": [
+     "2026-12-12",
+     725.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "168923257037",
+    "lobstr": [
+     "2026-12-12",
+     800.0
+    ],
+    "apify_caffein": [
+     "2026-12-12",
+     800.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "307332070358",
+    "lobstr": [
+     "2026-12-12",
+     850.0
+    ],
+    "apify_caffein": [
+     "2026-12-12",
+     850.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "860151574951",
+    "lobstr": [
+     "2026-12-12",
+     229.99
+    ],
+    "apify_caffein": [
+     "2026-12-12",
+     229.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "801029166700",
+    "lobstr": [
+     "2026-12-12",
+     659.0
+    ],
+    "apify_caffein": [
+     "2026-12-12",
+     659.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "394455077849",
+    "lobstr": [
+     "2026-12-12",
+     1.89
+    ],
+    "apify_caffein": [
+     "2026-12-12",
+     1.89
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "820456174860",
+    "lobstr": [
+     "2026-12-11",
+     120.0
+    ],
+    "apify_caffein": [
+     "2026-12-11",
+     120.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "407384698792",
+    "lobstr": [
+     "2026-12-11",
+     400.0
+    ],
+    "apify_caffein": [
+     "2026-12-11",
+     400.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "257892896046",
+    "lobstr": [
+     "2026-12-11",
+     999.0
+    ],
+    "apify_caffein": [
+     "2026-12-11",
+     999.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "860148038688",
+    "lobstr": [
+     "2026-12-11",
+     743.99
+    ],
+    "apify_caffein": [
+     "2026-12-11",
+     743.65
+    ],
+    "same_date": true,
+    "same_price": false
+   },
+   {
+    "id": "860202513620",
+    "lobstr": [
+     "2026-12-11",
+     229.0
+    ],
+    "apify_caffein": [
+     "2026-12-11",
+     229.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "287789097323",
+    "lobstr": [
+     "2026-12-11",
+     950.0
+    ],
+    "apify_caffein": [
+     "2026-12-11",
+     950.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "188943452835",
+    "lobstr": [
+     "2026-12-10",
+     999.0
+    ],
+    "apify_caffein": [
+     "2026-12-10",
+     999.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "307299386856",
+    "lobstr": [
+     "2026-12-10",
+     934.97
+    ],
+    "apify_caffein": [
+     "2026-12-10",
+     934.97
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "900143930946",
+    "lobstr": [
+     "2026-12-10",
+     780.0
+    ],
+    "apify_caffein": [
+     "2026-12-10",
+     780.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "860156984308",
+    "lobstr": [
+     "2026-12-10",
+     969.99
+    ],
+    "apify_caffein": [
+     "2026-12-10",
+     969.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "198859481730",
+    "lobstr": [
+     "2026-12-10",
+     900.0
+    ],
+    "apify_caffein": [
+     "2026-12-10",
+     900.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "366810158763",
+    "lobstr": [
+     "2026-12-10",
+     980.0
+    ],
+    "apify_caffein": [
+     "2026-12-10",
+     980.0
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "255527717679",
+    "lobstr": [
+     "2026-12-23",
+     949.95
+    ],
+    "apify_memo23": [
+     "2026-12-22",
+     949.95
+    ],
+    "same_date": false,
+    "same_price": true
+   },
+   {
+    "id": "358764277722",
+    "lobstr": [
+     "2026-12-07",
+     899.0
+    ],
+    "apify_memo23": [
+     "2026-12-07",
+     899
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "860254744137",
+    "lobstr": [
+     "2026-12-23",
+     599.96
+    ],
+    "apify_memo23": [
+     "2026-12-23",
+     599.96
     ],
     "same_date": true,
     "same_price": true
@@ -1151,19 +2037,6 @@
     "apify_memo23": [
      "2026-12-22",
      650
-    ],
-    "same_date": true,
-    "same_price": true
-   },
-   {
-    "id": "255527717679",
-    "lobstr": [
-     "2026-12-22",
-     949.95
-    ],
-    "apify_memo23": [
-     "2026-12-22",
-     949.95
     ],
     "same_date": true,
     "same_price": true
@@ -1229,6 +2102,19 @@
     "apify_memo23": [
      "2026-12-21",
      127.46
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "284957216494",
+    "lobstr": [
+     "2026-12-21",
+     0.78
+    ],
+    "apify_memo23": [
+     "2026-12-21",
+     0.78
     ],
     "same_date": true,
     "same_price": true
@@ -1575,14 +2461,14 @@
     "id": "138010614846",
     "lobstr": [
      "2026-12-18",
-     727.59
+     725.96
     ],
     "apify_memo23": [
      "2026-12-18",
      727.59
     ],
     "same_date": true,
-    "same_price": true
+    "same_price": false
    },
    {
     "id": "257879928074",
@@ -1593,6 +2479,253 @@
     "apify_memo23": [
      "2026-12-17",
      999.97
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "385020263341",
+    "lobstr": [
+     "2026-12-17",
+     1199.99
+    ],
+    "apify_memo23": [
+     "2026-12-17",
+     1199.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "235457035287",
+    "lobstr": [
+     "2026-12-17",
+     900.0
+    ],
+    "apify_memo23": [
+     "2026-12-17",
+     900
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "236845595138",
+    "lobstr": [
+     "2026-12-17",
+     950.0
+    ],
+    "apify_memo23": [
+     "2026-12-17",
+     950
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "287802019683",
+    "lobstr": [
+     "2026-12-17",
+     650.0
+    ],
+    "apify_memo23": [
+     "2026-12-17",
+     650
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "840228698685",
+    "lobstr": [
+     "2026-12-17",
+     925.0
+    ],
+    "apify_memo23": [
+     "2026-12-17",
+     925
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "880214126530",
+    "lobstr": [
+     "2026-12-17",
+     989.0
+    ],
+    "apify_memo23": [
+     "2026-12-17",
+     989
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "256051793868",
+    "lobstr": [
+     "2026-12-16",
+     980.0
+    ],
+    "apify_memo23": [
+     "2026-12-16",
+     980
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "227664361397",
+    "lobstr": [
+     "2026-12-16",
+     643.99
+    ],
+    "apify_memo23": [
+     "2026-12-16",
+     643.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "227665128846",
+    "lobstr": [
+     "2026-12-16",
+     974.98
+    ],
+    "apify_memo23": [
+     "2026-12-16",
+     974.98
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "257897417867",
+    "lobstr": [
+     "2026-12-16",
+     940.0
+    ],
+    "apify_memo23": [
+     "2026-12-16",
+     940
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "267452251690",
+    "lobstr": [
+     "2026-12-16",
+     999.99
+    ],
+    "apify_memo23": [
+     "2026-12-16",
+     999.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "128197347130",
+    "lobstr": [
+     "2026-12-16",
+     84.95
+    ],
+    "apify_memo23": [
+     "2026-12-16",
+     84.95
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "287801235111",
+    "lobstr": [
+     "2026-12-16",
+     400.0
+    ],
+    "apify_memo23": [
+     "2026-12-16",
+     400
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "860083509198",
+    "lobstr": [
+     "2026-12-15",
+     987.24
+    ],
+    "apify_memo23": [
+     "2026-12-15",
+     987.24
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "168928093813",
+    "lobstr": [
+     "2026-12-15",
+     650.0
+    ],
+    "apify_memo23": [
+     "2026-12-15",
+     650
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "128253535022",
+    "lobstr": [
+     "2026-12-15",
+     900.0
+    ],
+    "apify_memo23": [
+     "2026-12-15",
+     900
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "840203078311",
+    "lobstr": [
+     "2026-12-15",
+     969.99
+    ],
+    "apify_memo23": [
+     "2026-12-15",
+     969.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "256737921503",
+    "lobstr": [
+     "2026-12-15",
+     999.99
+    ],
+    "apify_memo23": [
+     "2026-12-15",
+     999.99
+    ],
+    "same_date": true,
+    "same_price": true
+   },
+   {
+    "id": "336934727470",
+    "lobstr": [
+     "2026-12-15",
+     840.0
+    ],
+    "apify_memo23": [
+     "2026-12-15",
+     840
     ],
     "same_date": true,
     "same_price": true
@@ -2353,10 +3486,10 @@
    }
   ]
  },
- "total_list_price_usd": 1.9545,
+ "total_list_price_usd": 1.9925,
  "run": {
   "first_call": "2026-12-23T18:37:33Z",
-  "last_call": "2026-12-24T13:09:20Z",
+  "last_call": "2026-12-24T14:35:08Z",
   "query": "lego 75192",
   "seller": "omaha-bricks",
   "listing": "255527717679",

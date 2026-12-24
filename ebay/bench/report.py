@@ -12,7 +12,7 @@ RUN_DAY = date(2026, 12, 23)
 SINCE = RUN_DAY - timedelta(days=INPUTS["sold_within_days"])
 # Dollars a credit, search, request, record or result on the entry paid plan.
 PRICE = {
-    "lobstr": 20 / 10_000,         # Starter, $20 a month for 10,000 credits; 1 credit a call (each answer's cost.credits)
+    "lobstr": 20 / 10_000,         # Starter, $20 a month for 10,000 credits; each answer's cost.credits
     "serpapi": 25 / 1_000,         # Starter, $25 a month for 1,000 searches; 1 search a call
     "searchapi": 40 / 10_000,      # Developer, $40 a month for 10,000 searches; 1 search a call
     "scraperapi": 49 / 100_000,    # Hobby, $49 a month for 100,000 credits; 5 credits an eBay call
@@ -35,7 +35,8 @@ NAME = {"lobstr": "lobstr.io", "serpapi": "SerpApi", "searchapi": "SearchApi", "
         "apify_memo23": "Apify (memo23 search scraper)", "reefapi": "ReefAPI",
         "scrapingdog": "Scrapingdog"}
 PLANS = {
-    "lobstr": ("1 credit a search, a seller or a feedback page, 2 a listing", "Starter, $20 a month for 10,000 credits"),
+    "lobstr": ("1 credit a search (20 for sold listings), a seller or a feedback page, 2 a listing",
+               "Starter, $20 a month for 10,000 credits"),
     "serpapi": ("1 search a call", "Starter, $25 a month for 1,000 searches"),
     "searchapi": ("1 search a call", "Developer, $40 a month for 10,000 searches"),
     "scraperapi": ("5 credits an eBay call", "Hobby, $49 a month for 100,000 credits"),
