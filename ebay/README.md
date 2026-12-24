@@ -21,8 +21,8 @@ any user's feedback with an application token, buyer names masked.
 per call (a second when the first failed, never a third), with each API's default settings, from one computer, on 23
 December 2026 between 18:37 and 19:06 UTC. lobstr.io's two searches ran again at 19:45 UTC on `ebay/listings/search`
 1.2.1, which reads each site as a visitor of its own country (1.2.0 asked every site for delivery to the United States,
-below), and its listing on 24 December 2026 at 12:10 UTC on `ebay/listings/get` 1.1.4, which reads a listing whole
-for 2 credits (1.0.0 returned the search card for 1). eBay's lists move from one hour to the next and depend on where the visitor
+below), and its listing on 24 December 2026 at 13:09 UTC on `ebay/listings/get` 1.1.5, which reads a listing whole
+for 2 credits (1.0.0 returned the search card for 1; 1.1.4 missed the item specifics eBay adds itself). eBay's lists move from one hour to the next and depend on where the visitor
 is: read the tables as what each API returned at that time, not as a score.
 
 **What it is not**: a measure of success rates, of relevance or of speed under load.
@@ -85,7 +85,7 @@ is: read the tables as what each API returned at that time, not as a score.
 
 | API | Price | Condition | Seller | Item specifics | Description | Images | Shipping | Seconds | Cost |
 |---|---|---|---|---|---|---|---|---|---|
-| lobstr.io | $949.95 | New | a1.superstore | 16 | HTML, 67 characters | 6 | Free shipping | 5.7 | $0.0040 |
+| lobstr.io | $949.95 | New | a1.superstore | 17 | HTML, 67 characters | 6 | Free shipping | 6.6 | $0.0040 |
 | SerpApi | $949.95 | New | a1.superstore | 18 | link only | 6 | free | 1.5 | $0.0250 |
 | SearchApi | $949.95 | New | a1.superstore | none (16 catalog details) | link only | 6 | Free | 3.4 | $0.0040 |
 | ScraperAPI | $949.95 | eBay's definition of New | none | 16 | link only | 6 | Free | 6.4 | $0.00245 |
@@ -193,9 +193,10 @@ list prices.
   ReefAPI and Scrapingdog return a link to eBay's description page. ReefAPI
   (`include_description`), caffein.dev and memo23 (`includeDescription`) add it as an option, off by default. On 23
   December, lobstr.io's `ebay/listings/get` 1.0.0 returned the listing's search card (no item specifics, no
-  description, one image, 1 credit); 1.1.4 reads it whole, for 2 credits.
+  description, one image, 1 credit); 1.1.4 read it whole for 2 credits but for "Country of Origin", which eBay adds
+  itself (16 specifics of the page's 17); 1.1.5 has all 17.
 - **The seller.** lobstr.io's `ebay/sellers/get` gave no feedback score where SearchApi and ReefAPI gave 892, and 529
-  positive ratings over 12 months where both gave 1,371; its member-since date is a day after theirs. SerpApi's seller
+  positive ratings over 12 months where both gave 1,371; its member-since date is a day after theirs, as eBay's app writes it (Nov 08, 2024; the website writes Nov-07-24). SerpApi's seller
   call needs a type: with `store` (omaha-bricks has a store) it gave no feedback score; with `user`, the type its
   documentation gives feedback for, it answered the same store page, with no feedback entries.
 - **The whole feedback.** lobstr.io's 22 pages held 530 entries, 529 distinct (528 stated); memo23's run 524; 523 are

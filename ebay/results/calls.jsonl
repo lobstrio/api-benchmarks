@@ -98,3 +98,4 @@
 {"api": "lobstr", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 4.539, "bytes": 2755, "error": null, "rows": 16, "at": "2026-12-23T19:45:48Z"}
 {"api": "lobstr", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 5.662, "bytes": 2755, "error": null, "rows": 16, "at": "2026-12-24T12:10:42Z"}
 {"api": "lobstr", "job": "D", "step": "sold", "attempt": 1, "status": 200, "seconds": 1.846, "bytes": 47372, "error": null, "rows": 40, "at": "2026-12-24T12:10:44Z"}
+{"api": "lobstr", "job": "B", "step": "listing", "attempt": 1, "status": 200, "seconds": 6.553, "bytes": 2805, "error": null, "rows": 17, "at": "2026-12-24T13:09:20Z"}
