@@ -13,6 +13,8 @@ its method, its code, its inputs and its measures (raw answers stay private: the
 | [facebook-marketplace](facebook-marketplace/) | 10 December 2026 | 9 (Meta has no public API to read Marketplace) | a search, 3 pages, 20 listings, their sellers |
 | [pinterest](pinterest/) | 13 December 2026 | 9 (Pinterest's own API reads your own pins) | a search, 3 pages, 20 pins, their images, the Less AI filter |
 | [amazon](amazon/) | 17 December 2026 | 11 (Amazon's Creators API opens to Associates with sales) | a search, 3 pages, a product on amazon.com and amazon.de, every offer of a product |
+| [ebay](ebay/) | 23 and 24 December 2026 | 9 (eBay's Browse API reads live listings, for partners) | a search on ebay.com and ebay.de, a listing, a seller and its feedback, sold listings |
+| [linkedin](linkedin/) | 27 December 2026 | 8 (LinkedIn's own API reads the signed-in member's own profile) | 10 profiles, 3 people searches, the posts of 3 profiles, 10 company pages, 5 job searches |
 
 The Google Maps test lived at `lobstrio/google-maps-apis-comparison-benchmark` until 6 December 2026; GitHub sends
 that address here.

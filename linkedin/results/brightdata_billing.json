@@ -1,0 +1,44 @@
+{
+ "C/nvidia-1": {
+  "status": "ready",
+  "records": 1,
+  "errors": 0,
+  "error_codes": null,
+  "collection_duration": 79825
+ },
+ "J/01-1": {
+  "status": "ready",
+  "records": 25,
+  "errors": 0,
+  "error_codes": null,
+  "collection_duration": 69941
+ },
+ "J/02-1": {
+  "status": "ready",
+  "records": 25,
+  "errors": 0,
+  "error_codes": null,
+  "collection_duration": 75082
+ },
+ "J/03-1": {
+  "status": "ready",
+  "records": 25,
+  "errors": 0,
+  "error_codes": null,
+  "collection_duration": 67522
+ },
+ "J/04-1": {
+  "status": "ready",
+  "records": 25,
+  "errors": 0,
+  "error_codes": null,
+  "collection_duration": 144358
+ },
+ "J/05-1": {
+  "status": "ready",
+  "records": 25,
+  "errors": 0,
+  "error_codes": null,
+  "collection_duration": 74238
+ }
+}

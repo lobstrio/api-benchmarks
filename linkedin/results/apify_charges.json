@@ -1,0 +1,122 @@
+{
+ "apify/C/amazon-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00405
+ },
+ "apify/C/apple-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00405
+ },
+ "apify/C/google-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00405
+ },
+ "apify/C/meta-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00405
+ },
+ "apify/C/microsoft-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00405
+ },
+ "apify/C/netflix-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00405
+ },
+ "apify/C/nvidia-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00405
+ },
+ "apify/C/openai-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00405
+ },
+ "apify/C/salesforce-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00405
+ },
+ "apify/C/stripe-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00405
+ },
+ "apify/J/01-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 25,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.011
+ },
+ "apify/J/02-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 25,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.011
+ },
+ "apify/J/03-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 25,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.011
+ },
+ "apify/J/04-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 25,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.011
+ },
+ "apify/J/05-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 25,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.011
+ }
+}

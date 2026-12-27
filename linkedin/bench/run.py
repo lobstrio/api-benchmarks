@@ -58,7 +58,7 @@ def _first_list(x, depth=0):
         return x
     if not isinstance(x, dict) or depth > 4:
         return None
-    for k in ("items", "results", "data", "completion", "result", "jobs", "posts", "people", "elements"):
+    for k in ("items", "results", "data", "completion", "result", "jobs", "posts", "people", "profiles", "elements"):
         if k in x:
             got = _first_list(x[k], depth + 1)
             if got is not None:
@@ -82,8 +82,9 @@ def provider_id(slug):
     """Unipile's posts route takes LinkedIn's internal id of the person, read from Unipile's own profile answer."""
     for p in sorted((RAW / "unipile" / "P").glob(f"{slug}-*.json"), reverse=True):
         j = json.loads(p.read_text()).get("json") or {}
-        if j.get("provider_id"):
-            return j["provider_id"]
+        pid = j.get("provider_id") or j.get("id")
+        if pid:
+            return pid
     return None
 
 

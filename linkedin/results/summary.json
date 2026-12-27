@@ -1,0 +1,610 @@
+{
+ "lobstr/P": {
+  "items": 10,
+  "attempted": 10,
+  "answered": 10,
+  "median_s": 22.0655,
+  "records": 10,
+  "per_call": 1,
+  "usd_per_1000": 2.0,
+  "fields": {
+   "name": 1.0,
+   "headline": 1.0,
+   "place": 1.0,
+   "about": 1.0,
+   "followers": 1.0,
+   "picture": 1.0,
+   "featured": 0.8,
+   "recommendations": 0.4,
+   "interests": 1.0
+  },
+  "counts": {
+   "positions": 117,
+   "schools": 21,
+   "skills": 155,
+   "languages": 2,
+   "certifications": 1
+  }
+ },
+ "unipile/P": {
+  "items": 10,
+  "attempted": 10,
+  "answered": 10,
+  "median_s": 4.944,
+  "records": 10,
+  "per_call": 1,
+  "usd_per_1000": "49 EUR (about $55) a month for up to 10 connected accounts",
+  "fields": {
+   "name": 1.0,
+   "headline": 1.0,
+   "place": 1.0,
+   "about": 1.0,
+   "followers": 1.0,
+   "picture": 1.0,
+   "featured": null,
+   "recommendations": 0.4,
+   "interests": 1.0
+  },
+  "counts": {
+   "positions": 111,
+   "schools": 21,
+   "skills": 133,
+   "languages": 2,
+   "certifications": 1
+  }
+ },
+ "linkedapi/P": {
+  "items": 10,
+  "attempted": 10,
+  "answered": 10,
+  "median_s": 82.696,
+  "records": 10,
+  "per_call": 1,
+  "usd_per_1000": "$99 a month per account ($70 billed yearly)",
+  "fields": {
+   "name": 1.0,
+   "headline": 1.0,
+   "place": 1.0,
+   "about": 1.0,
+   "followers": 1.0,
+   "picture": 1.0,
+   "featured": null,
+   "recommendations": null,
+   "interests": null
+  },
+  "counts": {
+   "positions": 67,
+   "schools": 24,
+   "skills": 155,
+   "languages": 2,
+   "certifications": null
+  }
+ },
+ "linkup/P": {
+  "items": 10,
+  "attempted": 10,
+  "answered": 10,
+  "median_s": 1.9645000000000001,
+  "records": 10,
+  "per_call": 1,
+  "usd_per_1000": "$55 a month for up to 15 connected accounts",
+  "fields": {
+   "name": 1.0,
+   "headline": 1.0,
+   "place": 1.0,
+   "about": 1.0,
+   "followers": null,
+   "picture": 1.0,
+   "featured": null,
+   "recommendations": null,
+   "interests": null
+  },
+  "counts": {
+   "positions": 67,
+   "schools": 21,
+   "skills": 92,
+   "languages": null,
+   "certifications": null
+  }
+ },
+ "lobstr/S": {
+  "items": 3,
+  "attempted": 3,
+  "answered": 3,
+  "median_s": 12.149,
+  "records": 30,
+  "per_call": 10,
+  "usd_per_1000": 0.2,
+  "fields": {
+   "name": 1.0,
+   "headline": 1.0,
+   "place": 1.0,
+   "profile link": 1.0,
+   "degree": 1.0,
+   "picture": 0.93
+  }
+ },
+ "unipile/S": {
+  "items": 3,
+  "attempted": 3,
+  "answered": 3,
+  "median_s": 1.532,
+  "records": 30,
+  "per_call": 10,
+  "usd_per_1000": "49 EUR (about $55) a month for up to 10 connected accounts",
+  "fields": {
+   "name": 1.0,
+   "headline": 1.0,
+   "place": 1.0,
+   "profile link": 1.0,
+   "degree": 1.0,
+   "picture": 0.93
+  }
+ },
+ "linkedapi/S": {
+  "items": 3,
+  "attempted": 3,
+  "answered": 3,
+  "median_s": 51.908,
+  "records": 30,
+  "per_call": 10,
+  "usd_per_1000": "$99 a month per account ($70 billed yearly)",
+  "fields": {
+   "name": 1.0,
+   "headline": 1.0,
+   "place": 1.0,
+   "profile link": 1.0,
+   "degree": 1.0,
+   "picture": 0.93
+  }
+ },
+ "linkup/S": {
+  "items": 3,
+  "attempted": 3,
+  "answered": 3,
+  "median_s": 2.488,
+  "records": 30,
+  "per_call": 10,
+  "usd_per_1000": "$55 a month for up to 15 connected accounts",
+  "fields": {
+   "name": 1.0,
+   "headline": 1.0,
+   "place": 1.0,
+   "profile link": 1.0,
+   "degree": 1.0,
+   "picture": 1.0
+  }
+ },
+ "lobstr/T": {
+  "items": 3,
+  "attempted": 3,
+  "answered": 3,
+  "median_s": 12.473,
+  "records": 60,
+  "per_call": 20,
+  "usd_per_1000": 0.1,
+  "fields": {
+   "text": 1.0,
+   "date": 1.0,
+   "reactions": 1.0,
+   "reactions by type": 1.0,
+   "comments": 1.0,
+   "reposts": 1.0,
+   "link": 1.0
+  }
+ },
+ "unipile/T": {
+  "items": 3,
+  "attempted": 3,
+  "answered": 3,
+  "median_s": 1.47,
+  "records": 60,
+  "per_call": 20,
+  "usd_per_1000": "49 EUR (about $55) a month for up to 10 connected accounts",
+  "fields": {
+   "text": 1.0,
+   "date": 1.0,
+   "reactions": 1.0,
+   "reactions by type": 1.0,
+   "comments": 1.0,
+   "reposts": 0.98,
+   "link": 1.0
+  }
+ },
+ "linkedapi/T": {
+  "items": 3,
+  "attempted": 3,
+  "answered": 3,
+  "median_s": 31.445,
+  "records": 60,
+  "per_call": 20,
+  "usd_per_1000": "$99 a month per account ($70 billed yearly)",
+  "fields": {
+   "text": 1.0,
+   "date": 1.0,
+   "reactions": 1.0,
+   "reactions by type": null,
+   "comments": 1.0,
+   "reposts": 1.0,
+   "link": 1.0
+  }
+ },
+ "linkup/T": {
+  "items": 3,
+  "attempted": 3,
+  "answered": 3,
+  "median_s": 2.954,
+  "records": 30,
+  "per_call": 10,
+  "usd_per_1000": "$55 a month for up to 15 connected accounts",
+  "fields": {
+   "text": 1.0,
+   "date": 1.0,
+   "reactions": 1.0,
+   "reactions by type": 1.0,
+   "comments": 1.0,
+   "reposts": 1.0,
+   "link": 1.0
+  }
+ },
+ "lobstr/C": {
+  "items": 10,
+  "attempted": 10,
+  "answered": 10,
+  "median_s": 11.3355,
+  "records": 10,
+  "per_call": 1,
+  "usd_per_1000": 2.0,
+  "fields": {
+   "name": 1.0,
+   "description": 0.9,
+   "website": 0.9,
+   "industry": 1.0,
+   "employees on LinkedIn": 1.0,
+   "size range": 1.0,
+   "followers": 1.0,
+   "headquarters": 0.9,
+   "specialties": 0.8,
+   "founded": 0.4,
+   "logo": 1.0
+  }
+ },
+ "unipile/C": {
+  "items": 10,
+  "attempted": 10,
+  "answered": 10,
+  "median_s": 1.5630000000000002,
+  "records": 10,
+  "per_call": 1,
+  "usd_per_1000": "49 EUR (about $55) a month for up to 10 connected accounts",
+  "fields": {
+   "name": 1.0,
+   "description": 0.9,
+   "website": 0.9,
+   "industry": 1.0,
+   "employees on LinkedIn": 1.0,
+   "size range": 1.0,
+   "followers": 1.0,
+   "headquarters": 0.9,
+   "specialties": 0.8,
+   "founded": null,
+   "logo": 1.0
+  }
+ },
+ "linkedapi/C": {
+  "items": 10,
+  "attempted": 10,
+  "answered": 10,
+  "median_s": 20.8565,
+  "records": 10,
+  "per_call": 1,
+  "usd_per_1000": "$99 a month per account ($70 billed yearly)",
+  "fields": {
+   "name": 1.0,
+   "description": 0.9,
+   "website": 0.9,
+   "industry": 1.0,
+   "employees on LinkedIn": 1.0,
+   "size range": null,
+   "followers": null,
+   "headquarters": 0.9,
+   "specialties": 0.8,
+   "founded": 0.4,
+   "logo": 1.0
+  }
+ },
+ "linkup/C": {
+  "items": 10,
+  "attempted": 10,
+  "answered": 10,
+  "median_s": 1.995,
+  "records": 10,
+  "per_call": 1,
+  "usd_per_1000": "$55 a month for up to 15 connected accounts",
+  "fields": {
+   "name": 1.0,
+   "description": 0.9,
+   "website": 0.9,
+   "industry": 1.0,
+   "employees on LinkedIn": 1.0,
+   "size range": 1.0,
+   "followers": 1.0,
+   "headquarters": 0.9,
+   "specialties": null,
+   "founded": null,
+   "logo": 1.0
+  }
+ },
+ "brightdata/C": {
+  "items": 10,
+  "attempted": 10,
+  "answered": 10,
+  "median_s": 8.1455,
+  "records": 10,
+  "per_call": 1,
+  "usd_per_1000": 1.5,
+  "fields": {
+   "name": 1.0,
+   "description": 0.9,
+   "website": 0.9,
+   "industry": 1.0,
+   "employees on LinkedIn": 1.0,
+   "size range": 1.0,
+   "followers": 1.0,
+   "headquarters": 0.9,
+   "specialties": 0.8,
+   "founded": 0.4,
+   "logo": 1.0
+  }
+ },
+ "apify/C": {
+  "items": 10,
+  "attempted": 10,
+  "answered": 10,
+  "median_s": 9.4115,
+  "records": 10,
+  "per_call": 1,
+  "usd_per_1000": 4.05,
+  "fields": {
+   "name": 1.0,
+   "description": 0.9,
+   "website": 0.9,
+   "industry": 1.0,
+   "employees on LinkedIn": 1.0,
+   "size range": 1.0,
+   "followers": 1.0,
+   "headquarters": 0.9,
+   "specialties": 0.8,
+   "founded": 0.4,
+   "logo": 1.0
+  }
+ },
+ "scrapingdog/C": {
+  "items": 10,
+  "attempted": 7,
+  "answered": 7,
+  "median_s": 1.447,
+  "records": 7,
+  "per_call": 1,
+  "usd_per_1000": 2.0,
+  "fields": {
+   "name": 1.0,
+   "description": 0.86,
+   "website": 0.86,
+   "industry": 1.0,
+   "employees on LinkedIn": 0.86,
+   "size range": 1.0,
+   "followers": 1.0,
+   "headquarters": 0.86,
+   "specialties": 0.71,
+   "founded": 0.43,
+   "logo": 1.0
+  }
+ },
+ "renidly/C": {
+  "items": 10,
+  "attempted": 10,
+  "answered": 0,
+  "median_s": null,
+  "records": 0,
+  "per_call": 0,
+  "usd_per_1000": null,
+  "fields": {
+   "name": 0,
+   "description": null,
+   "website": null,
+   "industry": null,
+   "employees on LinkedIn": null,
+   "size range": null,
+   "followers": null,
+   "headquarters": null,
+   "specialties": null,
+   "founded": null,
+   "logo": null
+  }
+ },
+ "lobstr/J": {
+  "items": 5,
+  "attempted": 5,
+  "answered": 5,
+  "median_s": 1.751,
+  "records": 50,
+  "per_call": 10,
+  "usd_per_1000": 0.2,
+  "fields": {
+   "title": 1.0,
+   "company": 1.0,
+   "place": 1.0,
+   "date posted": 1.0,
+   "link": 1.0,
+   "description": null,
+   "salary": null,
+   "applicants": null,
+   "seniority": null
+  },
+  "counts": {
+   "in the place asked": 1.0
+  }
+ },
+ "unipile/J": {
+  "items": 5,
+  "attempted": 5,
+  "answered": 5,
+  "median_s": 2.192,
+  "records": 125,
+  "per_call": 25,
+  "usd_per_1000": "49 EUR (about $55) a month for up to 10 connected accounts",
+  "fields": {
+   "title": 1.0,
+   "company": 1.0,
+   "place": 1.0,
+   "date posted": null,
+   "link": 1.0,
+   "description": null,
+   "salary": null,
+   "applicants": null,
+   "seniority": null
+  },
+  "counts": {
+   "in the place asked": 1.0
+  }
+ },
+ "linkedapi/J": {
+  "items": 5,
+  "attempted": 5,
+  "answered": 5,
+  "median_s": 41.586,
+  "records": 125,
+  "per_call": 25,
+  "usd_per_1000": "$99 a month per account ($70 billed yearly)",
+  "fields": {
+   "title": 1.0,
+   "company": 1.0,
+   "place": 1.0,
+   "date posted": 1.0,
+   "link": 1.0,
+   "description": null,
+   "salary": 0.26,
+   "applicants": null,
+   "seniority": null
+  },
+  "counts": {
+   "in the place asked": 1.0
+  }
+ },
+ "linkup/J": {
+  "items": 5,
+  "attempted": 5,
+  "answered": 5,
+  "median_s": 3.111,
+  "records": 125,
+  "per_call": 25,
+  "usd_per_1000": "$55 a month for up to 15 connected accounts",
+  "fields": {
+   "title": 1.0,
+   "company": 1.0,
+   "place": 1.0,
+   "date posted": 1.0,
+   "link": 1.0,
+   "description": null,
+   "salary": 0.3,
+   "applicants": null,
+   "seniority": null
+  },
+  "counts": {
+   "in the place asked": 1.0
+  }
+ },
+ "brightdata/J": {
+  "items": 5,
+  "attempted": 5,
+  "answered": 5,
+  "median_s": 82.717,
+  "records": 125,
+  "per_call": 25,
+  "usd_per_1000": 1.5,
+  "fields": {
+   "title": 1.0,
+   "company": 1.0,
+   "place": 1.0,
+   "date posted": 1.0,
+   "link": 1.0,
+   "description": 1.0,
+   "salary": 0.14,
+   "applicants": 0.4,
+   "seniority": 1.0
+  },
+  "counts": {
+   "in the place asked": 1.0
+  }
+ },
+ "apify/J": {
+  "items": 5,
+  "attempted": 5,
+  "answered": 5,
+  "median_s": 11.88,
+  "records": 125,
+  "per_call": 25,
+  "usd_per_1000": 0.4,
+  "fields": {
+   "title": 1.0,
+   "company": 1.0,
+   "place": 1.0,
+   "date posted": 1.0,
+   "link": 1.0,
+   "description": 1.0,
+   "salary": 0.14,
+   "applicants": 1.0,
+   "seniority": 1.0
+  },
+  "counts": {
+   "in the place asked": 1.0
+  }
+ },
+ "scrapingdog/J": {
+  "items": 5,
+  "attempted": 5,
+  "answered": 5,
+  "median_s": 0.834,
+  "records": 50,
+  "per_call": 10,
+  "usd_per_1000": 0.1,
+  "fields": {
+   "title": 1.0,
+   "company": 1.0,
+   "place": 1.0,
+   "date posted": 1.0,
+   "link": 1.0,
+   "description": null,
+   "salary": null,
+   "applicants": null,
+   "seniority": null
+  },
+  "counts": {
+   "in the place asked": 1.0
+  }
+ },
+ "renidly/J": {
+  "items": 5,
+  "attempted": 5,
+  "answered": 5,
+  "median_s": 1.429,
+  "records": 82,
+  "per_call": 16.4,
+  "usd_per_1000": 1.02,
+  "fields": {
+   "title": 1.0,
+   "company": 1.0,
+   "place": 1.0,
+   "date posted": 1.0,
+   "link": 1.0,
+   "description": null,
+   "salary": null,
+   "applicants": null,
+   "seniority": null
+  },
+  "counts": {
+   "in the place asked": 0.02
+  }
+ }
+}
