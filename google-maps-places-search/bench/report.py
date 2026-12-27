@@ -14,7 +14,7 @@ import common, parse
 
 # lobstr.io, the two names that lead the market for this operation (Google US monthly searches, 27/12/2026: apify 40,500,
 # serpapi 14,800), and Google's own API as the reference. The other adapters stay in vendors.py.
-V = ["lobstr", "apify", "serpapi", "google"]
+V = ["lobstr", "apify", "serpapi", "serper", "searchapi", "hasdata", "google"]
 
 # Dollars for one search call (about 20 places) on the cheapest paid plan, read 2026-12-27 on each pricing page.
 PRICES = {

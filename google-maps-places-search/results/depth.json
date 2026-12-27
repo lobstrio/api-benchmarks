@@ -39,6 +39,26 @@
   },
   "mean_places": 60.0
  },
+ "hasdata": {
+  "searches": {
+   "dentist-boise-id": {
+    "places": 158,
+    "rows": 184,
+    "calls": 11
+   },
+   "dentist-houston-tx": {
+    "places": 205,
+    "rows": 236,
+    "calls": 13
+   },
+   "dentist-new-york-ny": {
+    "places": 221,
+    "rows": 279,
+    "calls": 15
+   }
+  },
+  "mean_places": 194.7
+ },
  "lobstr": {
   "searches": {
    "dentist-boise-id": {
@@ -59,6 +79,26 @@
   },
   "mean_places": 200.3
  },
+ "searchapi": {
+  "searches": {
+   "dentist-boise-id": {
+    "places": 123,
+    "rows": 140,
+    "calls": 8
+   },
+   "dentist-houston-tx": {
+    "places": 189,
+    "rows": 220,
+    "calls": 12
+   },
+   "dentist-new-york-ny": {
+    "places": 240,
+    "rows": 278,
+    "calls": 15
+   }
+  },
+  "mean_places": 184.0
+ },
  "serpapi": {
   "searches": {
    "dentist-boise-id": {
@@ -78,5 +118,25 @@
    }
   },
   "mean_places": 183.3
+ },
+ "serper": {
+  "searches": {
+   "dentist-boise-id": {
+    "places": 76,
+    "rows": 80,
+    "calls": 5
+   },
+   "dentist-houston-tx": {
+    "places": 102,
+    "rows": 118,
+    "calls": 7
+   },
+   "dentist-new-york-ny": {
+    "places": 122,
+    "rows": 149,
+    "calls": 9
+   }
+  },
+  "mean_places": 100.0
  }
 }

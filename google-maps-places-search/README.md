@@ -8,15 +8,17 @@ run it again with their own keys.
 of results, about 20 places.
 
 **Who**: lobstr.io, the two names that lead the market for this operation (Google, US, monthly searches on 27
-December 2026: Apify 40,500, SerpApi 14,800), and Google Places API (New), the official API, as the reference.
-`bench/vendors.py` keeps adapters for other APIs, left out of the tables.
+December 2026: Apify 40,500, SerpApi 14,800), three APIs that sell this search by the call (Serper 2,900, SearchApi
+1,000, HasData 210), and Google Places API (New), the official API, as the reference. `bench/vendors.py` keeps
+adapters for other APIs, left out of the tables.
 
 **What**: 100 searches (`inputs.json`: 10 kinds of place in 10 US cities, from New York to Boise, each at the city
 centre, zoom 14), the same 100 for every API, one attempt per call, on 27 December 2026, from one computer. The
 APIs run side by side, each through the searches one at a time in the same drawn order, so that every API meets a
 search at about the same moment.
 
-**How the run went**: lobstr.io, SerpApi and Google answered the 100 searches. Apify answered 97: its last 3 were
+**How the run went**: lobstr.io, SerpApi, Serper, HasData and Google answered the 100 searches. SearchApi answered
+80: its last 20 were refused for our own account (searches used up), and left out. Apify answered 97: its last 3 were
 refused for our own accounts (free credit used up), and left out. Apify's last 70 searches ran 20 to 40 minutes after
 the other APIs', on a second account.
 
@@ -36,8 +38,11 @@ the other APIs', on a second account.
   of which has a review on the other APIs either).
 - **Against Google**: for the places Google's own API also returned, whether the phone, the website's domain, the
   rating and the review count agree with Google's values.
+- **Depth**: one search ("dentist" in New York, Houston and Boise) paged until the API stops, the same day: the
+  distinct places it reached and the calls it took (`bench/depth.py`, `results/depth.json`). Apify takes one search
+  URL and reads its list (its docs cap a URL at 300 places); Google's API stops at 60.
 
-**Not measured here**: success under load, rate limits, the depth of a search past its first page, freshness over time.
+**Not measured here**: success under load, rate limits, freshness over time.
 Each API is called as its documentation says, with default settings (`bench/vendors.py`, one class per API, with the
 docs it follows).
 
@@ -53,4 +58,5 @@ cp .env.example .env      # one key per API
 cd bench
 python3 run.py            # the 100 searches; a number runs the first ones of the drawn order
 python3 report.py
+python3 depth.py dentist-new-york-ny lobstr,serpapi   # depth of one search, then: python3 depth.py summary
 ```

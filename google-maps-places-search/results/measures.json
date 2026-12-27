@@ -11,7 +11,7 @@
    "p95_s": 1.266,
    "median_km": 2.1,
    "within_15km": 99.0,
-   "found_by_2_others": 50.4,
+   "found_by_2_others": 90.9,
    "fields": {
     "name": 100.0,
     "categories": 100.0,
@@ -43,7 +43,7 @@
    "p95_s": 87.982,
    "median_km": 1.8,
    "within_15km": 100.0,
-   "found_by_2_others": 32.3,
+   "found_by_2_others": 41.9,
    "fields": {
     "name": 100.0,
     "categories": 100.0,
@@ -75,7 +75,7 @@
    "p95_s": 2.458,
    "median_km": 3.1,
    "within_15km": 99.4,
-   "found_by_2_others": 46.5,
+   "found_by_2_others": 66.2,
    "fields": {
     "name": 100.0,
     "categories": 100.0,
@@ -97,6 +97,102 @@
    "price_basis": "Starter $25 for 1,000 searches, 1 search a call",
    "price_source": "https://serpapi.com/pricing"
   },
+  "serper": {
+   "calls": 100,
+   "answered": 100,
+   "availability": 100.0,
+   "places": 1995,
+   "places_per_call": 20.0,
+   "p50_s": 1.078,
+   "p95_s": 1.495,
+   "median_km": 2.2,
+   "within_15km": 99.2,
+   "found_by_2_others": 69.1,
+   "fields": {
+    "name": 100.0,
+    "categories": 100.0,
+    "address": 98.2,
+    "coordinates": 99.9,
+    "phone": 93.2,
+    "website": 89.2,
+    "rating": 98.0,
+    "hours": 96.1
+   },
+   "checked_against_google": 815,
+   "agrees_with_google": {
+    "phone": 100.0,
+    "website": 100.0,
+    "rating": 100.0,
+    "review_count": 100.0
+   },
+   "usd_per_1000_places": 0.15,
+   "price_basis": "Starter $50 for 50,000 credits, 3 credits a maps call",
+   "price_source": "https://serper.dev"
+  },
+  "searchapi": {
+   "calls": 80,
+   "answered": 80,
+   "availability": 100.0,
+   "places": 1600,
+   "places_per_call": 20.0,
+   "p50_s": 1.252,
+   "p95_s": 2.538,
+   "median_km": 2.0,
+   "within_15km": 98.9,
+   "found_by_2_others": 91.0,
+   "fields": {
+    "name": 100.0,
+    "categories": 100.0,
+    "address": 97.7,
+    "coordinates": 99.9,
+    "phone": 94.1,
+    "website": 90.2,
+    "rating": 99.3,
+    "hours": 97.5
+   },
+   "checked_against_google": 807,
+   "agrees_with_google": {
+    "phone": 100.0,
+    "website": 100.0,
+    "rating": 100.0,
+    "review_count": 100.0
+   },
+   "usd_per_1000_places": 0.2,
+   "price_basis": "Developer $40 for 10,000 searches, 1 search a call",
+   "price_source": "https://www.searchapi.io/pricing"
+  },
+  "hasdata": {
+   "calls": 100,
+   "answered": 100,
+   "availability": 100.0,
+   "places": 2000,
+   "places_per_call": 20.0,
+   "p50_s": 1.827,
+   "p95_s": 2.392,
+   "median_km": 2.1,
+   "within_15km": 98.9,
+   "found_by_2_others": 91.2,
+   "fields": {
+    "name": 100.0,
+    "categories": 100.0,
+    "address": 97.7,
+    "coordinates": 100.0,
+    "phone": 94.5,
+    "website": 91.1,
+    "rating": 99.7,
+    "hours": 98.0
+   },
+   "checked_against_google": 1013,
+   "agrees_with_google": {
+    "phone": 100.0,
+    "website": 100.0,
+    "rating": 100.0,
+    "review_count": 100.0
+   },
+   "usd_per_1000_places": 0.122,
+   "price_basis": "Startup $49 for 200,000 credits, 10 credits a call",
+   "price_source": "https://hasdata.com/prices"
+  },
   "google": {
    "calls": 100,
    "answered": 100,
@@ -107,7 +203,7 @@
    "p95_s": 0.753,
    "median_km": 1.9,
    "within_15km": 99.0,
-   "found_by_2_others": 44.8,
+   "found_by_2_others": 56.3,
    "fields": {
     "name": 100.0,
     "categories": 100.0,

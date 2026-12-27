@@ -1,4 +1,4 @@
-"""How many places one search can reach: page until the API stops (Google, SerpApi, lobstr.io; Apify through one
+"""How many places one search can reach: page until the API stops (Google, SerpApi, Serper, SearchApi, HasData, lobstr.io; Apify through one
 search URL, which it caps at 300). Writes raw/depth/<vendor>-<search>.json (never committed)."""
 import json, sys, time
 import httpx
@@ -57,6 +57,50 @@ def serpapi(s):
     return ids, pages
 
 
+def serper(s):
+    # serper.dev maps: page 1, 2... (3 credits a page) until a page comes back empty.
+    ids, pages = [], 0
+    for page in range(1, 26):
+        r = httpx.post("https://google.serper.dev/maps", headers={"X-API-KEY": k["SERPER_API_KEY"]}, timeout=120,
+                       json={"q": s["query"], "ll": ll(s), "hl": "en", "gl": "us", "page": page}).json()
+        pages += 1
+        got = [x.get("placeId") for x in r.get("places") or []]
+        if not got:
+            break
+        ids += got
+    return ids, pages
+
+
+def searchapi(s):
+    # searchapi.io/docs/google-maps: page 1, 2... (1 search a page) until no local result.
+    ids, pages = [], 0
+    for page in range(1, 26):
+        r = httpx.get("https://www.searchapi.io/api/v1/search", timeout=120, params={
+            "engine": "google_maps", "q": s["query"], "ll": ll(s), "hl": "en", "gl": "us", "page": page,
+            "api_key": k["SEARCHAPI_API_KEY_DEPTH"]}).json()
+        pages += 1
+        got = [x.get("place_id") for x in r.get("local_results") or []]
+        if not got:
+            break
+        ids += got
+    return ids, pages
+
+
+def hasdata(s):
+    # docs.hasdata.com/apis/google-maps/search: start 0, 20, 40... (10 credits a call) until no local result.
+    ids, pages = [], 0
+    for start in range(0, 500, 20):
+        r = httpx.get("https://api.hasdata.com/scrape/google-maps/search", timeout=120,
+                      headers={"x-api-key": k["HASDATA_API_KEY"], "Content-Type": "application/json"},
+                      params={"q": s["query"], "ll": ll(s), "start": start}).json()
+        pages += 1
+        got = [x.get("placeId") for x in r.get("localResults") or []]
+        if not got:
+            break
+        ids += got
+    return ids, pages
+
+
 def apify(s):
     # One Google Maps search URL, no place cap: the Actor reads the search's list and stops at 300 (its docs).
     url = f"https://www.google.com/maps/search/{s['query'].replace(' ', '+')}/@{s['lat']},{s['lng']},{s['zoom']}z?hl=en"
@@ -91,6 +135,7 @@ if sys.argv[1] == "summary":
 s = next(x for x in json.load(open("../inputs.json"))["searches"] if x["id"] == sys.argv[1])
 for name in sys.argv[2].split(","):
     t = time.time()
-    ids, pages = {"lobstr": lobstr, "google": google_api, "serpapi": serpapi, "apify": apify}[name](s)
+    ids, pages = {"lobstr": lobstr, "google": google_api, "serpapi": serpapi, "serper": serper, "searchapi": searchapi, "hasdata": hasdata,
+           "apify": apify}[name](s)
     (OUT / f"{name}-{s['id']}.json").write_text(json.dumps({"ids": ids, "pages": pages}))
     print(f"{name:8} {s['id']}: {len(set(ids))} places ({len(ids)} rows) in {pages} calls, {time.time() - t:.0f} s")

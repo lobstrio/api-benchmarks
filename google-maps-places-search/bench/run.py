@@ -7,7 +7,7 @@ sys.path.insert(0, ".")
 import common, vendors
 
 # lobstr.io, the two names that lead the market for this operation, and Google's own API as the reference (report.py).
-V = ["lobstr", "apify", "serpapi", "google"]
+V = ["lobstr", "apify", "serpapi", "serper", "searchapi", "hasdata", "google"]
 n = int(sys.argv[1]) if len(sys.argv) > 1 else None
 only = sys.argv[2].split(",") if len(sys.argv) > 2 else V
 searches = common.inputs()["searches"]
