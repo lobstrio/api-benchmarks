@@ -1,0 +1,806 @@
+{
+ "date": "2026-12-27",
+ "operation": "google_maps/places/search",
+ "searches": [
+  {
+   "id": "dentist-new-york-ny",
+   "query": "dentist",
+   "city": "New York, NY",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "zoom": 14
+  },
+  {
+   "id": "plumber-new-york-ny",
+   "query": "plumber",
+   "city": "New York, NY",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "zoom": 14
+  },
+  {
+   "id": "coffee-shop-new-york-ny",
+   "query": "coffee shop",
+   "city": "New York, NY",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "zoom": 14
+  },
+  {
+   "id": "bakery-new-york-ny",
+   "query": "bakery",
+   "city": "New York, NY",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "zoom": 14
+  },
+  {
+   "id": "auto-repair-new-york-ny",
+   "query": "auto repair",
+   "city": "New York, NY",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "zoom": 14
+  },
+  {
+   "id": "hair-salon-new-york-ny",
+   "query": "hair salon",
+   "city": "New York, NY",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "zoom": 14
+  },
+  {
+   "id": "gym-new-york-ny",
+   "query": "gym",
+   "city": "New York, NY",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "zoom": 14
+  },
+  {
+   "id": "veterinarian-new-york-ny",
+   "query": "veterinarian",
+   "city": "New York, NY",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "zoom": 14
+  },
+  {
+   "id": "real-estate-agency-new-york-ny",
+   "query": "real estate agency",
+   "city": "New York, NY",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "zoom": 14
+  },
+  {
+   "id": "pizza-new-york-ny",
+   "query": "pizza",
+   "city": "New York, NY",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "zoom": 14
+  },
+  {
+   "id": "dentist-los-angeles-ca",
+   "query": "dentist",
+   "city": "Los Angeles, CA",
+   "lat": 34.0522,
+   "lng": -118.2437,
+   "zoom": 14
+  },
+  {
+   "id": "plumber-los-angeles-ca",
+   "query": "plumber",
+   "city": "Los Angeles, CA",
+   "lat": 34.0522,
+   "lng": -118.2437,
+   "zoom": 14
+  },
+  {
+   "id": "coffee-shop-los-angeles-ca",
+   "query": "coffee shop",
+   "city": "Los Angeles, CA",
+   "lat": 34.0522,
+   "lng": -118.2437,
+   "zoom": 14
+  },
+  {
+   "id": "bakery-los-angeles-ca",
+   "query": "bakery",
+   "city": "Los Angeles, CA",
+   "lat": 34.0522,
+   "lng": -118.2437,
+   "zoom": 14
+  },
+  {
+   "id": "auto-repair-los-angeles-ca",
+   "query": "auto repair",
+   "city": "Los Angeles, CA",
+   "lat": 34.0522,
+   "lng": -118.2437,
+   "zoom": 14
+  },
+  {
+   "id": "hair-salon-los-angeles-ca",
+   "query": "hair salon",
+   "city": "Los Angeles, CA",
+   "lat": 34.0522,
+   "lng": -118.2437,
+   "zoom": 14
+  },
+  {
+   "id": "gym-los-angeles-ca",
+   "query": "gym",
+   "city": "Los Angeles, CA",
+   "lat": 34.0522,
+   "lng": -118.2437,
+   "zoom": 14
+  },
+  {
+   "id": "veterinarian-los-angeles-ca",
+   "query": "veterinarian",
+   "city": "Los Angeles, CA",
+   "lat": 34.0522,
+   "lng": -118.2437,
+   "zoom": 14
+  },
+  {
+   "id": "real-estate-agency-los-angeles-ca",
+   "query": "real estate agency",
+   "city": "Los Angeles, CA",
+   "lat": 34.0522,
+   "lng": -118.2437,
+   "zoom": 14
+  },
+  {
+   "id": "pizza-los-angeles-ca",
+   "query": "pizza",
+   "city": "Los Angeles, CA",
+   "lat": 34.0522,
+   "lng": -118.2437,
+   "zoom": 14
+  },
+  {
+   "id": "dentist-chicago-il",
+   "query": "dentist",
+   "city": "Chicago, IL",
+   "lat": 41.8781,
+   "lng": -87.6298,
+   "zoom": 14
+  },
+  {
+   "id": "plumber-chicago-il",
+   "query": "plumber",
+   "city": "Chicago, IL",
+   "lat": 41.8781,
+   "lng": -87.6298,
+   "zoom": 14
+  },
+  {
+   "id": "coffee-shop-chicago-il",
+   "query": "coffee shop",
+   "city": "Chicago, IL",
+   "lat": 41.8781,
+   "lng": -87.6298,
+   "zoom": 14
+  },
+  {
+   "id": "bakery-chicago-il",
+   "query": "bakery",
+   "city": "Chicago, IL",
+   "lat": 41.8781,
+   "lng": -87.6298,
+   "zoom": 14
+  },
+  {
+   "id": "auto-repair-chicago-il",
+   "query": "auto repair",
+   "city": "Chicago, IL",
+   "lat": 41.8781,
+   "lng": -87.6298,
+   "zoom": 14
+  },
+  {
+   "id": "hair-salon-chicago-il",
+   "query": "hair salon",
+   "city": "Chicago, IL",
+   "lat": 41.8781,
+   "lng": -87.6298,
+   "zoom": 14
+  },
+  {
+   "id": "gym-chicago-il",
+   "query": "gym",
+   "city": "Chicago, IL",
+   "lat": 41.8781,
+   "lng": -87.6298,
+   "zoom": 14
+  },
+  {
+   "id": "veterinarian-chicago-il",
+   "query": "veterinarian",
+   "city": "Chicago, IL",
+   "lat": 41.8781,
+   "lng": -87.6298,
+   "zoom": 14
+  },
+  {
+   "id": "real-estate-agency-chicago-il",
+   "query": "real estate agency",
+   "city": "Chicago, IL",
+   "lat": 41.8781,
+   "lng": -87.6298,
+   "zoom": 14
+  },
+  {
+   "id": "pizza-chicago-il",
+   "query": "pizza",
+   "city": "Chicago, IL",
+   "lat": 41.8781,
+   "lng": -87.6298,
+   "zoom": 14
+  },
+  {
+   "id": "dentist-houston-tx",
+   "query": "dentist",
+   "city": "Houston, TX",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "zoom": 14
+  },
+  {
+   "id": "plumber-houston-tx",
+   "query": "plumber",
+   "city": "Houston, TX",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "zoom": 14
+  },
+  {
+   "id": "coffee-shop-houston-tx",
+   "query": "coffee shop",
+   "city": "Houston, TX",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "zoom": 14
+  },
+  {
+   "id": "bakery-houston-tx",
+   "query": "bakery",
+   "city": "Houston, TX",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "zoom": 14
+  },
+  {
+   "id": "auto-repair-houston-tx",
+   "query": "auto repair",
+   "city": "Houston, TX",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "zoom": 14
+  },
+  {
+   "id": "hair-salon-houston-tx",
+   "query": "hair salon",
+   "city": "Houston, TX",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "zoom": 14
+  },
+  {
+   "id": "gym-houston-tx",
+   "query": "gym",
+   "city": "Houston, TX",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "zoom": 14
+  },
+  {
+   "id": "veterinarian-houston-tx",
+   "query": "veterinarian",
+   "city": "Houston, TX",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "zoom": 14
+  },
+  {
+   "id": "real-estate-agency-houston-tx",
+   "query": "real estate agency",
+   "city": "Houston, TX",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "zoom": 14
+  },
+  {
+   "id": "pizza-houston-tx",
+   "query": "pizza",
+   "city": "Houston, TX",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "zoom": 14
+  },
+  {
+   "id": "dentist-miami-fl",
+   "query": "dentist",
+   "city": "Miami, FL",
+   "lat": 25.7617,
+   "lng": -80.1918,
+   "zoom": 14
+  },
+  {
+   "id": "plumber-miami-fl",
+   "query": "plumber",
+   "city": "Miami, FL",
+   "lat": 25.7617,
+   "lng": -80.1918,
+   "zoom": 14
+  },
+  {
+   "id": "coffee-shop-miami-fl",
+   "query": "coffee shop",
+   "city": "Miami, FL",
+   "lat": 25.7617,
+   "lng": -80.1918,
+   "zoom": 14
+  },
+  {
+   "id": "bakery-miami-fl",
+   "query": "bakery",
+   "city": "Miami, FL",
+   "lat": 25.7617,
+   "lng": -80.1918,
+   "zoom": 14
+  },
+  {
+   "id": "auto-repair-miami-fl",
+   "query": "auto repair",
+   "city": "Miami, FL",
+   "lat": 25.7617,
+   "lng": -80.1918,
+   "zoom": 14
+  },
+  {
+   "id": "hair-salon-miami-fl",
+   "query": "hair salon",
+   "city": "Miami, FL",
+   "lat": 25.7617,
+   "lng": -80.1918,
+   "zoom": 14
+  },
+  {
+   "id": "gym-miami-fl",
+   "query": "gym",
+   "city": "Miami, FL",
+   "lat": 25.7617,
+   "lng": -80.1918,
+   "zoom": 14
+  },
+  {
+   "id": "veterinarian-miami-fl",
+   "query": "veterinarian",
+   "city": "Miami, FL",
+   "lat": 25.7617,
+   "lng": -80.1918,
+   "zoom": 14
+  },
+  {
+   "id": "real-estate-agency-miami-fl",
+   "query": "real estate agency",
+   "city": "Miami, FL",
+   "lat": 25.7617,
+   "lng": -80.1918,
+   "zoom": 14
+  },
+  {
+   "id": "pizza-miami-fl",
+   "query": "pizza",
+   "city": "Miami, FL",
+   "lat": 25.7617,
+   "lng": -80.1918,
+   "zoom": 14
+  },
+  {
+   "id": "dentist-denver-co",
+   "query": "dentist",
+   "city": "Denver, CO",
+   "lat": 39.7392,
+   "lng": -104.9903,
+   "zoom": 14
+  },
+  {
+   "id": "plumber-denver-co",
+   "query": "plumber",
+   "city": "Denver, CO",
+   "lat": 39.7392,
+   "lng": -104.9903,
+   "zoom": 14
+  },
+  {
+   "id": "coffee-shop-denver-co",
+   "query": "coffee shop",
+   "city": "Denver, CO",
+   "lat": 39.7392,
+   "lng": -104.9903,
+   "zoom": 14
+  },
+  {
+   "id": "bakery-denver-co",
+   "query": "bakery",
+   "city": "Denver, CO",
+   "lat": 39.7392,
+   "lng": -104.9903,
+   "zoom": 14
+  },
+  {
+   "id": "auto-repair-denver-co",
+   "query": "auto repair",
+   "city": "Denver, CO",
+   "lat": 39.7392,
+   "lng": -104.9903,
+   "zoom": 14
+  },
+  {
+   "id": "hair-salon-denver-co",
+   "query": "hair salon",
+   "city": "Denver, CO",
+   "lat": 39.7392,
+   "lng": -104.9903,
+   "zoom": 14
+  },
+  {
+   "id": "gym-denver-co",
+   "query": "gym",
+   "city": "Denver, CO",
+   "lat": 39.7392,
+   "lng": -104.9903,
+   "zoom": 14
+  },
+  {
+   "id": "veterinarian-denver-co",
+   "query": "veterinarian",
+   "city": "Denver, CO",
+   "lat": 39.7392,
+   "lng": -104.9903,
+   "zoom": 14
+  },
+  {
+   "id": "real-estate-agency-denver-co",
+   "query": "real estate agency",
+   "city": "Denver, CO",
+   "lat": 39.7392,
+   "lng": -104.9903,
+   "zoom": 14
+  },
+  {
+   "id": "pizza-denver-co",
+   "query": "pizza",
+   "city": "Denver, CO",
+   "lat": 39.7392,
+   "lng": -104.9903,
+   "zoom": 14
+  },
+  {
+   "id": "dentist-seattle-wa",
+   "query": "dentist",
+   "city": "Seattle, WA",
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "zoom": 14
+  },
+  {
+   "id": "plumber-seattle-wa",
+   "query": "plumber",
+   "city": "Seattle, WA",
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "zoom": 14
+  },
+  {
+   "id": "coffee-shop-seattle-wa",
+   "query": "coffee shop",
+   "city": "Seattle, WA",
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "zoom": 14
+  },
+  {
+   "id": "bakery-seattle-wa",
+   "query": "bakery",
+   "city": "Seattle, WA",
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "zoom": 14
+  },
+  {
+   "id": "auto-repair-seattle-wa",
+   "query": "auto repair",
+   "city": "Seattle, WA",
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "zoom": 14
+  },
+  {
+   "id": "hair-salon-seattle-wa",
+   "query": "hair salon",
+   "city": "Seattle, WA",
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "zoom": 14
+  },
+  {
+   "id": "gym-seattle-wa",
+   "query": "gym",
+   "city": "Seattle, WA",
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "zoom": 14
+  },
+  {
+   "id": "veterinarian-seattle-wa",
+   "query": "veterinarian",
+   "city": "Seattle, WA",
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "zoom": 14
+  },
+  {
+   "id": "real-estate-agency-seattle-wa",
+   "query": "real estate agency",
+   "city": "Seattle, WA",
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "zoom": 14
+  },
+  {
+   "id": "pizza-seattle-wa",
+   "query": "pizza",
+   "city": "Seattle, WA",
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "zoom": 14
+  },
+  {
+   "id": "dentist-atlanta-ga",
+   "query": "dentist",
+   "city": "Atlanta, GA",
+   "lat": 33.749,
+   "lng": -84.388,
+   "zoom": 14
+  },
+  {
+   "id": "plumber-atlanta-ga",
+   "query": "plumber",
+   "city": "Atlanta, GA",
+   "lat": 33.749,
+   "lng": -84.388,
+   "zoom": 14
+  },
+  {
+   "id": "coffee-shop-atlanta-ga",
+   "query": "coffee shop",
+   "city": "Atlanta, GA",
+   "lat": 33.749,
+   "lng": -84.388,
+   "zoom": 14
+  },
+  {
+   "id": "bakery-atlanta-ga",
+   "query": "bakery",
+   "city": "Atlanta, GA",
+   "lat": 33.749,
+   "lng": -84.388,
+   "zoom": 14
+  },
+  {
+   "id": "auto-repair-atlanta-ga",
+   "query": "auto repair",
+   "city": "Atlanta, GA",
+   "lat": 33.749,
+   "lng": -84.388,
+   "zoom": 14
+  },
+  {
+   "id": "hair-salon-atlanta-ga",
+   "query": "hair salon",
+   "city": "Atlanta, GA",
+   "lat": 33.749,
+   "lng": -84.388,
+   "zoom": 14
+  },
+  {
+   "id": "gym-atlanta-ga",
+   "query": "gym",
+   "city": "Atlanta, GA",
+   "lat": 33.749,
+   "lng": -84.388,
+   "zoom": 14
+  },
+  {
+   "id": "veterinarian-atlanta-ga",
+   "query": "veterinarian",
+   "city": "Atlanta, GA",
+   "lat": 33.749,
+   "lng": -84.388,
+   "zoom": 14
+  },
+  {
+   "id": "real-estate-agency-atlanta-ga",
+   "query": "real estate agency",
+   "city": "Atlanta, GA",
+   "lat": 33.749,
+   "lng": -84.388,
+   "zoom": 14
+  },
+  {
+   "id": "pizza-atlanta-ga",
+   "query": "pizza",
+   "city": "Atlanta, GA",
+   "lat": 33.749,
+   "lng": -84.388,
+   "zoom": 14
+  },
+  {
+   "id": "dentist-boise-id",
+   "query": "dentist",
+   "city": "Boise, ID",
+   "lat": 43.615,
+   "lng": -116.2023,
+   "zoom": 14
+  },
+  {
+   "id": "plumber-boise-id",
+   "query": "plumber",
+   "city": "Boise, ID",
+   "lat": 43.615,
+   "lng": -116.2023,
+   "zoom": 14
+  },
+  {
+   "id": "coffee-shop-boise-id",
+   "query": "coffee shop",
+   "city": "Boise, ID",
+   "lat": 43.615,
+   "lng": -116.2023,
+   "zoom": 14
+  },
+  {
+   "id": "bakery-boise-id",
+   "query": "bakery",
+   "city": "Boise, ID",
+   "lat": 43.615,
+   "lng": -116.2023,
+   "zoom": 14
+  },
+  {
+   "id": "auto-repair-boise-id",
+   "query": "auto repair",
+   "city": "Boise, ID",
+   "lat": 43.615,
+   "lng": -116.2023,
+   "zoom": 14
+  },
+  {
+   "id": "hair-salon-boise-id",
+   "query": "hair salon",
+   "city": "Boise, ID",
+   "lat": 43.615,
+   "lng": -116.2023,
+   "zoom": 14
+  },
+  {
+   "id": "gym-boise-id",
+   "query": "gym",
+   "city": "Boise, ID",
+   "lat": 43.615,
+   "lng": -116.2023,
+   "zoom": 14
+  },
+  {
+   "id": "veterinarian-boise-id",
+   "query": "veterinarian",
+   "city": "Boise, ID",
+   "lat": 43.615,
+   "lng": -116.2023,
+   "zoom": 14
+  },
+  {
+   "id": "real-estate-agency-boise-id",
+   "query": "real estate agency",
+   "city": "Boise, ID",
+   "lat": 43.615,
+   "lng": -116.2023,
+   "zoom": 14
+  },
+  {
+   "id": "pizza-boise-id",
+   "query": "pizza",
+   "city": "Boise, ID",
+   "lat": 43.615,
+   "lng": -116.2023,
+   "zoom": 14
+  },
+  {
+   "id": "dentist-portland-me",
+   "query": "dentist",
+   "city": "Portland, ME",
+   "lat": 43.6591,
+   "lng": -70.2568,
+   "zoom": 14
+  },
+  {
+   "id": "plumber-portland-me",
+   "query": "plumber",
+   "city": "Portland, ME",
+   "lat": 43.6591,
+   "lng": -70.2568,
+   "zoom": 14
+  },
+  {
+   "id": "coffee-shop-portland-me",
+   "query": "coffee shop",
+   "city": "Portland, ME",
+   "lat": 43.6591,
+   "lng": -70.2568,
+   "zoom": 14
+  },
+  {
+   "id": "bakery-portland-me",
+   "query": "bakery",
+   "city": "Portland, ME",
+   "lat": 43.6591,
+   "lng": -70.2568,
+   "zoom": 14
+  },
+  {
+   "id": "auto-repair-portland-me",
+   "query": "auto repair",
+   "city": "Portland, ME",
+   "lat": 43.6591,
+   "lng": -70.2568,
+   "zoom": 14
+  },
+  {
+   "id": "hair-salon-portland-me",
+   "query": "hair salon",
+   "city": "Portland, ME",
+   "lat": 43.6591,
+   "lng": -70.2568,
+   "zoom": 14
+  },
+  {
+   "id": "gym-portland-me",
+   "query": "gym",
+   "city": "Portland, ME",
+   "lat": 43.6591,
+   "lng": -70.2568,
+   "zoom": 14
+  },
+  {
+   "id": "veterinarian-portland-me",
+   "query": "veterinarian",
+   "city": "Portland, ME",
+   "lat": 43.6591,
+   "lng": -70.2568,
+   "zoom": 14
+  },
+  {
+   "id": "real-estate-agency-portland-me",
+   "query": "real estate agency",
+   "city": "Portland, ME",
+   "lat": 43.6591,
+   "lng": -70.2568,
+   "zoom": 14
+  },
+  {
+   "id": "pizza-portland-me",
+   "query": "pizza",
+   "city": "Portland, ME",
+   "lat": 43.6591,
+   "lng": -70.2568,
+   "zoom": 14
+  }
+ ]
+}

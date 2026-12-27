@@ -1,0 +1,133 @@
+{
+ "searches": 100,
+ "vendors": {
+  "lobstr": {
+   "calls": 100,
+   "answered": 100,
+   "availability": 100.0,
+   "places": 1999,
+   "places_per_call": 20.0,
+   "p50_s": 0.976,
+   "p95_s": 1.266,
+   "median_km": 2.1,
+   "within_15km": 99.0,
+   "found_by_2_others": 50.4,
+   "fields": {
+    "name": 100.0,
+    "categories": 100.0,
+    "address": 97.7,
+    "coordinates": 100.0,
+    "phone": 94.5,
+    "website": 91.0,
+    "rating": 99.4,
+    "hours": 97.8
+   },
+   "checked_against_google": 1011,
+   "agrees_with_google": {
+    "phone": 100.0,
+    "website": 100.0,
+    "rating": 100.0,
+    "review_count": 100.0
+   },
+   "usd_per_1000_places": 0.1,
+   "price_basis": "Starter $20 for 10,000 credits, 1 credit a call",
+   "price_source": "https://www.lobstr.io/pricing"
+  },
+  "apify": {
+   "calls": 97,
+   "answered": 97,
+   "availability": 100.0,
+   "places": 1917,
+   "places_per_call": 20,
+   "p50_s": 12.468,
+   "p95_s": 87.982,
+   "median_km": 1.8,
+   "within_15km": 100.0,
+   "found_by_2_others": 32.3,
+   "fields": {
+    "name": 100.0,
+    "categories": 100.0,
+    "address": 99.6,
+    "coordinates": 100.0,
+    "phone": 91.1,
+    "website": 85.3,
+    "rating": 93.2,
+    "hours": 91.1
+   },
+   "checked_against_google": 589,
+   "agrees_with_google": {
+    "phone": 99.8,
+    "website": 100.0,
+    "rating": 100.0,
+    "review_count": 100.0
+   },
+   "usd_per_1000_places": 3.003,
+   "price_basis": "Starter: $0.003 a place scraped, plus $0.00005 a run",
+   "price_source": "https://apify.com/compass/crawler-google-places"
+  },
+  "serpapi": {
+   "calls": 100,
+   "answered": 100,
+   "availability": 100.0,
+   "places": 2000,
+   "places_per_call": 20.0,
+   "p50_s": 1.04,
+   "p95_s": 2.458,
+   "median_km": 3.1,
+   "within_15km": 99.4,
+   "found_by_2_others": 46.5,
+   "fields": {
+    "name": 100.0,
+    "categories": 100.0,
+    "address": 98.8,
+    "coordinates": 100.0,
+    "phone": 95.2,
+    "website": 92.9,
+    "rating": 99.8,
+    "hours": 98.6
+   },
+   "checked_against_google": 952,
+   "agrees_with_google": {
+    "phone": 100.0,
+    "website": 100.0,
+    "rating": 100.0,
+    "review_count": 100.0
+   },
+   "usd_per_1000_places": 1.25,
+   "price_basis": "Starter $25 for 1,000 searches, 1 search a call",
+   "price_source": "https://serpapi.com/pricing"
+  },
+  "google": {
+   "calls": 100,
+   "answered": 100,
+   "availability": 100.0,
+   "places": 1948,
+   "places_per_call": 20.0,
+   "p50_s": 0.612,
+   "p95_s": 0.753,
+   "median_km": 1.9,
+   "within_15km": 99.0,
+   "found_by_2_others": 44.8,
+   "fields": {
+    "name": 100.0,
+    "categories": 100.0,
+    "address": 100.0,
+    "coordinates": 100.0,
+    "phone": 94.5,
+    "website": 93.1,
+    "rating": 99.4,
+    "hours": 99.1
+   },
+   "checked_against_google": 0,
+   "agrees_with_google": {
+    "phone": null,
+    "website": null,
+    "rating": null,
+    "review_count": null
+   },
+   "usd_per_1000_places": 1.797,
+   "price_basis": "Text Search Enterprise, $35 per 1,000 calls",
+   "price_source": "https://developers.google.com/maps/billing-and-pricing/pricing"
+  }
+ }
+}
