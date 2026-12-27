@@ -1,0 +1,76 @@
+{
+ "account_note": "Group A and lobstr.io read with one small LinkedIn account, connected to each; group B gets job searches and company pages only, data LinkedIn shows signed out.",
+ "profiles": [
+  "williamhgates",
+  "satyanadella",
+  "jeffweiner08",
+  "reidhoffman",
+  "sundarpichai",
+  "andrewyng",
+  "garyvaynerchuk",
+  "simonsinek",
+  "ariannahuffington",
+  "adammgrant"
+ ],
+ "searches": [
+  {
+   "keywords": "data engineer",
+   "location": "New York City Metropolitan Area"
+  },
+  {
+   "keywords": "account executive",
+   "location": "United States"
+  },
+  {
+   "keywords": "product manager",
+   "location": "San Francisco Bay Area"
+  }
+ ],
+ "posts_of": [
+  "williamhgates",
+  "satyanadella",
+  "reidhoffman"
+ ],
+ "companies": [
+  "microsoft",
+  "google",
+  "apple",
+  "amazon",
+  "meta",
+  "netflix",
+  "stripe",
+  "openai",
+  "nvidia",
+  "salesforce"
+ ],
+ "jobs": [
+  {
+   "keywords": "data engineer",
+   "location": "New York City Metropolitan Area"
+  },
+  {
+   "keywords": "software engineer",
+   "location": "United States"
+  },
+  {
+   "keywords": "registered nurse",
+   "location": "Texas, United States"
+  },
+  {
+   "keywords": "product manager",
+   "location": "San Francisco Bay Area"
+  },
+  {
+   "keywords": "accountant",
+   "location": "Chicago, Illinois, United States"
+  }
+ ],
+ "page_cap": 25,
+ "geo_ids": {
+  "Chicago, Illinois, United States": "103112676",
+  "New York City Metropolitan Area": "90000070",
+  "San Francisco Bay Area": "90000084",
+  "Texas, United States": "102748797",
+  "United States": "103644278"
+ }
+}
