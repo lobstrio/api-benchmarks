@@ -4,13 +4,13 @@
 
 | API | Calls | Returned places | Places a call | p50 | p95 | $ per 1,000 places |
 |---|---|---|---|---|---|---|
-| google | 100 | 100.0% | 20.0 | 0.612 s | 0.753 s | 1.797 |
-| lobstr | 100 | 100.0% | 20.0 | 0.976 s | 1.266 s | 0.1 |
-| serpapi | 100 | 100.0% | 20.0 | 1.04 s | 2.458 s | 1.25 |
-| serper | 100 | 100.0% | 20.0 | 1.078 s | 1.495 s | 0.15 |
-| searchapi | 80 | 100.0% | 20.0 | 1.252 s | 2.538 s | 0.2 |
-| hasdata | 100 | 100.0% | 20.0 | 1.827 s | 2.392 s | 0.122 |
-| apify | 97 | 100.0% | 20 | 12.468 s | 87.982 s | 3.003 |
+| google | 100 | 100.0% | 20.0 | 0.612 s | 0.753 s | 0.135 |
+| lobstr | 100 | 100.0% | 20.0 | 0.976 s | 1.266 s | 0.025 |
+| serpapi | 100 | 100.0% | 20.0 | 1.04 s | 2.458 s | 0.0982 |
+| serper | 100 | 100.0% | 20.0 | 1.078 s | 1.495 s | 0.0451 |
+| searchapi | 80 | 100.0% | 20.0 | 1.252 s | 2.538 s | 0.05 |
+| hasdata | 100 | 100.0% | 20.0 | 1.827 s | 2.392 s | 0.0415 |
+| apify | 97 | 100.0% | 20 | 12.468 s | 87.982 s | 1.5025 |
 
 ## Where the places are
 
@@ -49,10 +49,10 @@
 
 ## Prices used
 
-- google: Text Search Enterprise, $35 per 1,000 calls (https://developers.google.com/maps/billing-and-pricing/pricing)
-- lobstr: Starter $20 for 10,000 credits, 1 credit a call (https://www.lobstr.io/pricing)
-- serpapi: Starter $25 for 1,000 searches, 1 search a call (https://serpapi.com/pricing)
-- serper: Starter $50 for 50,000 credits, 3 credits a maps call (https://serper.dev)
-- searchapi: Developer $40 for 10,000 searches, 1 search a call (https://www.searchapi.io/pricing)
-- hasdata: Startup $49 for 200,000 credits, 10 credits a call (https://hasdata.com/prices)
-- apify: Starter: $0.003 a place scraped, plus $0.00005 a run (https://apify.com/compass/crawler-google-places)
+- google: Text Search Enterprise, $2.63 per 1,000 calls past 5,000,000 a month (https://developers.google.com/maps/billing-and-pricing/pricing)
+- lobstr: Team $500 a month for 1,000,000 credits, 1 credit a call (https://www.lobstr.io/pricing)
+- serpapi: Cloud 54M $106,050 a month for 54,000,000 searches, 1 search a call (https://serpapi.com/pricing)
+- serper: Ultimate $3,750 for 12,500,000 credits, 3 credits a maps call (https://serper.dev)
+- searchapi: Octo 5M $5,000 a month for 5,000,000 searches, 1 search a call (https://www.searchapi.io/pricing)
+- hasdata: Growth $249 a month billed monthly for 3,000,000 credits, 10 credits a call (https://hasdata.com/prices)
+- apify: Business: $0.0015 a place scraped, plus $0.00005 a run (https://apify.com/compass/crawler-google-places)

@@ -28,8 +28,9 @@ the other APIs', on a second account.
   left out, not counted against the API.
 - **Speed**: the time of each call, its median (p50) and its 95th percentile (p95). Apify, asynchronous, is
   called in its synchronous mode.
-- **Price**: the list price of one call on the API's cheapest paid plan, read on the day (sources in
-  `results/summary.md`), over the places it returned: dollars per 1,000 places.
+- **Price**: the list price of one call on each API's best public plan, the lowest unit price one can buy without
+  a quote (billed monthly where a plan offers both; for Google, its lowest volume tier), read on 28 December 2026
+  (plans and sources in `results/summary.md`), over the places it returned: dollars per 1,000 places.
 - **Where the places are**: distance of each place to the point asked, and the share of places also found by at least
   2 other APIs for the same search (a place no one else lists is either a find or a miss).
 - **Fields**: the share of places with a name, categories, an address, coordinates, a phone, a website, a rating with

@@ -6,7 +6,7 @@ Where: distance of each place to the point asked; places also found by at least 
 Fields: share of places with each field of the basket (parse.BASKET).
 Against Google: for the places Google's own Text Search also returned (same place id, any search of the run), whether
 the phone, the website's domain, the rating and the review count agree with Google's.
-Price: list price of one call on the vendor's cheapest paid plan (PRICES, read on the run's day), over the places the
+Price: list price of one call on the vendor's best public plan (PRICES, read the day after the run), over the places the
 vendor returned."""
 import collections, json, math, statistics, sys
 sys.path.insert(0, ".")
@@ -16,21 +16,18 @@ import common, parse
 # serpapi 14,800), and Google's own API as the reference. The other adapters stay in vendors.py.
 V = ["lobstr", "apify", "serpapi", "serper", "searchapi", "hasdata", "google"]
 
-# Dollars for one search call (about 20 places) on the cheapest paid plan, read 2026-12-27 on each pricing page.
+# Dollars for one search call (about 20 places) on each API's best public plan: the lowest unit price one can buy
+# without a quote, billed monthly where a plan offers both, read 2026-12-28 on each pricing page.
 PRICES = {
-    "lobstr": (0.002, "Starter $20 for 10,000 credits, 1 credit a call", "https://www.lobstr.io/pricing"),
-    "serpapi": (0.025, "Starter $25 for 1,000 searches, 1 search a call", "https://serpapi.com/pricing"),
-    "searchapi": (0.004, "Developer $40 for 10,000 searches, 1 search a call", "https://www.searchapi.io/pricing"),
-    "serper": (0.003, "Starter $50 for 50,000 credits, 3 credits a maps call", "https://serper.dev"),
-    "hasdata": (0.00245, "Startup $49 for 200,000 credits, 10 credits a call", "https://hasdata.com/prices"),
-    "dataforseo": (0.002, "Live mode, $0.002 a SERP of up to 100 places", "https://dataforseo.com/pricing/google-serp/google-maps-serp-api"),
-    "apify": (None, "Starter: $0.003 a place scraped, plus $0.00005 a run", "https://apify.com/compass/crawler-google-places"),
-    "outscraper": (None, "$3 per 1,000 places (501 to 100,000 a month)", "https://outscraper.com/pricing/"),
-    "scrapingdog": (0.001, "Lite $40 for 200,000 credits, 5 credits a call", "https://www.scrapingdog.com/pricing"),
-    "scrapebadger": (0.00163, "Starter $49 for 600,000 credits, 20 credits a call", "https://scrapebadger.com/pricing"),
-    "google": (0.035, "Text Search Enterprise, $35 per 1,000 calls", "https://developers.google.com/maps/billing-and-pricing/pricing"),
+    "lobstr": (0.0005, "Team $500 a month for 1,000,000 credits, 1 credit a call", "https://www.lobstr.io/pricing"),
+    "serpapi": (106050 / 54_000_000, "Cloud 54M $106,050 a month for 54,000,000 searches, 1 search a call", "https://serpapi.com/pricing"),
+    "searchapi": (0.001, "Octo 5M $5,000 a month for 5,000,000 searches, 1 search a call", "https://www.searchapi.io/pricing"),
+    "serper": (0.0009, "Ultimate $3,750 for 12,500,000 credits, 3 credits a maps call", "https://serper.dev"),
+    "hasdata": (249 / 300_000, "Growth $249 a month billed monthly for 3,000,000 credits, 10 credits a call", "https://hasdata.com/prices"),
+    "apify": (None, "Business: $0.0015 a place scraped, plus $0.00005 a run", "https://apify.com/compass/crawler-google-places"),
+    "google": (0.00263, "Text Search Enterprise, $2.63 per 1,000 calls past 5,000,000 a month", "https://developers.google.com/maps/billing-and-pricing/pricing"),
 }
-PER_PLACE = {"apify": 0.003, "outscraper": 0.003}
+PER_PLACE = {"apify": 0.0015}
 
 
 def km(a, b, c, d):
@@ -119,7 +116,7 @@ def run():
             "checked_against_google": len(st["checked"]),
             "agrees_with_google": {"phone": pct(st["phone"]), "website": pct(st["website"]),
                                    "rating": pct(st["rating"]), "review_count": pct(st["count_ok"])},
-            "usd_per_1000_places": round(1000 * cost / places, 3) if places else None,
+            "usd_per_1000_places": round(1000 * cost / places, 4) if places else None,
             "price_basis": plan, "price_source": url,
         }
     return {"searches": len(searches), "vendors": out}, calls
