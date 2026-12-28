@@ -54,7 +54,8 @@ also opens each listing's page: 63 seconds and $0.32 a search in the article tes
   (eBay repeats listings from page to page). lobstr.io reached 2,081 to 2,116 in 10 calls ("canon ae-1 film
   camera" ran again the same evening: its second page had failed on a network error on our side, no answer, in 0.4 s).
   SearchApi was paged on one search, "pokemon charizard card": our free searches ran out. ScraperAPI's first page
-  failed on all three (500): no depth. Apify's Actor takes no page: one run reading 10 of eBay's pages (600 rows)
+  failed on all three (500) in the run; asked again the same evening, its first page answered on two of them and its
+  second page failed (500) on all three: 72 listings, the mean of the two. Apify's Actor takes no page: one run reading 10 of eBay's pages (600 rows)
   costs $1.82, over this test's $1 cap for a depth search, not measured.
 
 **Not measured here**: success under load, rate limits, freshness over time, the fields of a listing, relevance.

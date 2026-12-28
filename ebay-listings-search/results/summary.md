@@ -7,7 +7,7 @@
 | lobstr.io | 10 | 100.0% | 212.5 | 2.697 s | 3.277 s | 0.0024 | 2104.3 (10.0) |
 | SearchApi | 10 | 100.0% | 60.0 | 2.832 s | 3.605 s | 0.0167 | 528.0 (10.0) |
 | Apify (memo23) | 10 | 100.0% | 60.0 | 14.79 s | 16.336 s | 3.3333 | not measured |
-| ScraperAPI | 10 | 50.0% | 81.6 | 21.359 s | 56.705 s | 0.0056 | not measured |
+| ScraperAPI | 10 | 50.0% | 81.6 | 21.359 s | 56.705 s | 0.0056 | 72.0 (2.0) |
 
 Depth: "pokemon charizard card" on ebay.com, "honda civic brake pads" on ebay.com, "canon ae-1 film camera" on ebay.com, each paged until the API stops or 10 pages; the mean of the distinct listings reached and of the calls it took (results/depth.json).
 

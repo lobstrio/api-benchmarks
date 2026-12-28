@@ -54,8 +54,8 @@
    "usd_per_1000_records": 0.0056,
    "price_basis": "Advanced $1,975 a month for 21,500,000 credits, 5 credits an eBay call",
    "price_source": "https://www.scraperapi.com/pricing/",
-   "depth_records": null,
-   "depth_calls": null
+   "depth_records": 72.0,
+   "depth_calls": 2.0
   },
   "reefapi": {
    "calls": 10,
