@@ -204,3 +204,13 @@
 {"api": "lobstr", "job": "F", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 4.893, "bytes": 58441, "error": null, "records": 49, "credits": 1, "at": "2026-12-28T16:33:41Z"}
 {"api": "lobstr", "job": "F", "item": "nasa", "attempt": 1, "status": 200, "seconds": 4.445, "bytes": 55275, "error": null, "records": 47, "credits": 1, "at": "2026-12-28T16:34:06Z"}
 {"api": "lobstr", "job": "F", "item": "nike", "attempt": 1, "status": 200, "seconds": 11.202, "bytes": 57608, "error": null, "records": 49, "credits": 1, "at": "2026-12-28T16:34:37Z"}
+{"api": "lobstr", "job": "P", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 3.658, "bytes": 41747, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T17:31:26Z"}
+{"api": "lobstr", "job": "P", "item": "nasa", "attempt": 1, "status": 200, "seconds": 3.14, "bytes": 44067, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T17:31:29Z"}
+{"api": "lobstr", "job": "P", "item": "nike", "attempt": 1, "status": 200, "seconds": 3.478, "bytes": 2245, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T17:31:32Z"}
+{"api": "lobstr", "job": "P", "item": "therock", "attempt": 1, "status": 200, "seconds": 3.392, "bytes": 41715, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T17:31:36Z"}
+{"api": "lobstr", "job": "P", "item": "taylorswift", "attempt": 1, "status": 200, "seconds": 2.417, "bytes": 45278, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T17:31:38Z"}
+{"api": "lobstr", "job": "P", "item": "cristiano", "attempt": 1, "status": 200, "seconds": 2.654, "bytes": 39165, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T17:31:41Z"}
+{"api": "lobstr", "job": "P", "item": "leomessi", "attempt": 1, "status": 200, "seconds": 3.371, "bytes": 42406, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T17:31:44Z"}
+{"api": "lobstr", "job": "P", "item": "nba", "attempt": 1, "status": 200, "seconds": 3.542, "bytes": 44435, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T17:31:48Z"}
+{"api": "lobstr", "job": "P", "item": "starbucks", "attempt": 1, "status": 200, "seconds": 2.418, "bytes": 40533, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T17:31:50Z"}
+{"api": "lobstr", "job": "P", "item": "instagram", "attempt": 1, "status": 200, "seconds": 3.083, "bytes": 43253, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T17:31:53Z"}

@@ -62,7 +62,7 @@ load.
 
 | API | Answered | Median seconds | Profiles a call | Fields given (of 10) | Missing | Per 1,000 profiles |
 | --- | --- | --- | --- | --- | --- | --- |
-| lobstr.io | 10 of 10 | 2.1 | 1 | 8 | posts, category | $0.50 |
+| lobstr.io | 10 of 10 | 3.3 | 1 | 9 | category | $0.50 |
 | Unipile | 10 of 10 | 4.2 | 1 | 9 | highlights | flat price |
 | Apify | 10 of 10 | 7.6 | 1 | 9 | highlights | $1.60 |
 | Bright Data | 10 of 10 | 3.2 | 1 | 9 | category | $1.30 |
@@ -130,8 +130,11 @@ load.
 - **Everything answered**: 10 of 10 profiles and 3 of 3 for every other job, on every API.
 - **Post counts.** Every API gives a profile's post count to the unit except Bright Data, which rounds it above
   10,000 (natgeo 32,000 for 32,327, nba 111,000 for 111,016): the figure of the signed-out page's description
-  ("32K Posts"). Signed out, Instagram's profile page gives no exact count (`all_media_count` is null) and no category:
-  lobstr.io's `instagram/profiles/get` gives neither.
+  ("32K Posts"). Signed out, Instagram's profile page gives no exact count (`all_media_count` is null), but the
+  profile's embed page (`instagram.com/<user>/embed/`, the one Instagram serves other websites) does. lobstr.io's
+  `instagram/profiles/get` reads it there since 1.1.0 (28/12, platform #1007): its profiles were run again after that
+  deploy, three hours after the other APIs (natgeo 32,328, nba 111,018); the first run is in
+  `raw-left-out/lobstr-before-profiles-1.1.0/`. lobstr.io gives no category: Instagram shows it to members only.
 - **Likes, comments and date of a profile's posts.** Signed out, the profile's grid gives none of them; a post's own
   page does. Apify opens each post (26 requests for nasa's 12 posts), lobstr.io calls `instagram/posts/get` for each.
   Each grid post's alt text gives its day ("Photo by NASA on December 07, 2026").

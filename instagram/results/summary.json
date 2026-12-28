@@ -3,7 +3,7 @@
   "lobstr": {
    "asked": 10,
    "answered": 10,
-   "median_s": 2.1,
+   "median_s": 3.3,
    "records": 10,
    "per_call": 1.0,
    "fields": [
@@ -12,12 +12,12 @@
     "links",
     "followers",
     "following",
+    "posts",
     "verified",
     "picture",
     "highlights"
    ],
    "missing": [
-    "posts",
     "category"
    ],
    "per_1000": 0.5
