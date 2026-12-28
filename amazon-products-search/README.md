@@ -29,10 +29,9 @@ attempt per call, on 28 December 2026 between 16:15 and 16:18 UTC, from one comp
 through the searches one at a time in the same drawn order, so that every API meets a search at about the same
 moment.
 
-**How the run went**: lobstr.io, Rainforest API, SerpApi, ScraperAPI, HasData and Real-Time Amazon Data answered the
-10 searches. Apify answered 8: its last 2 were refused for our own account (the free monthly usage of the account,
-shared with another run that day, ran out; the run for "office chair" stopped on it), and left out. For the same
-reason, Apify's depth was not measured.
+**How the run went**: the 7 APIs answered the 10 searches. Apify's first account ran out of free credit after 8: its
+last 2 searches (office chair, dog food) ran at 16:51 UTC, about 35 minutes after the other APIs' calls, on a second
+account. Apify's depth was not measured: our free Apify credit ran out.
 
 ## What is measured
 
@@ -41,10 +40,9 @@ reason, Apify's depth was not measured.
 - **Products**: every distinct product (ASIN) a first page lists, a result or an ad (a result marked Sponsored, a
   brand's carousel, a video's products), read where each API puts them (`bench/parse.py`). Real-Time Amazon Data and
   Apify return Amazon's results without the ads; lobstr.io, Rainforest API and HasData return the ads too, SerpApi
-  some of them. On the 7 searches
-  where Amazon shows 48 results, the other APIs return them; lobstr.io's first page holds 14 results there, as on the
-  others (its contract: "a page of 14 results and the sponsored products between them"). `results/summary.md` gives
-  the results alone too.
+  some of them. On the 7 searches where Amazon shows 48 results, the other APIs return them; lobstr.io's first page
+  holds 14 results there, as on the others (its contract: "a page of 14 results and the sponsored products between
+  them"). `results/summary.md` gives the results alone too.
 - **Speed**: the time of each call, its median (p50) and its 95th percentile (p95; with 10 calls, the slowest).
   Apify, asynchronous, is called in its synchronous mode (`run-sync-get-dataset-items`).
 - **Price**: the list price of one call on each API's best public plan, the lowest unit price one can buy without a
@@ -54,7 +52,8 @@ reason, Apify's depth was not measured.
 - **Depth**: 3 searches ("wireless earbuds", "air fryer", "dog food") paged until the API stops (no product, no next
   page, a page with nothing new) or 10 pages, the same day: the distinct products reached and the calls it took, the
   mean over the 3 (`bench/depth.py`, `results/depth.json`). Amazon gave "dog food" 7 pages: the other APIs stopped
-  there (two of them after an 8th call that brought nothing). lobstr.io, 14 results a page, reached the 10 pages on all 3 searches.
+  there (two of them after an 8th call that brought nothing). lobstr.io, 14 results a page, reached the 10 pages on
+  all 3 searches. Apify: not measured, our free Apify credit ran out.
 
 **Not measured here**: success under load, rate limits, freshness over time, the fields of each product, relevance.
 Each API is called as its documentation says, with default settings (`bench/vendors.py`, one class per API, with the

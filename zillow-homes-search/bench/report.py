@@ -9,7 +9,7 @@ import json, statistics, sys
 sys.path.insert(0, ".")
 import common, parse
 
-V = ["lobstr", "hasdata", "realtyapi", "openwebninja"]
+V = ["lobstr", "apify", "hasdata", "realtyapi", "openwebninja"]
 NAMES = {"lobstr": "lobstr.io", "hasdata": "HasData", "realtyapi": "RealtyAPI", "openwebninja": "OpenWeb Ninja",
          "apify": "Apify", "zillapi": "ZillAPI"}
 
@@ -22,16 +22,14 @@ PRICES = {
     "realtyapi": (399 / 500_000, "MEGA $399 a month for 500,000 requests, 1 request a call", "https://www.realtyapi.io/pricing"),
     "openwebninja": (150 / 200_000, "Mega $150 a month for 200,000 requests, 1 request a call",
                      "https://www.openwebninja.com/api/real-time-zillow-data"),
-    # Not run on 28/12/2026 (our accounts had no credits left); kept for the next run.
     "apify": (None, "Business: $0.0013 a home (one charged result each), no start fee",
               "https://apify.com/maxcopell/zillow-scraper/pricing"),
+    # Not run on 28/12/2026 (our account had no credits left); kept for the next run.
     "zillapi": (None, "Monthly $5 a month, top-ups $4 per 1,000 credits, 1 credit a home",
                 "https://zillapi.com/pricing"),
 }
 PER_HOME = {"apify": 0.0013, "zillapi": 0.004}
 LEFT_OUT = {
-    "apify": "not run: the monthly free credit of our four Apify accounts was used up on 28/12/2026 (a search of 41 "
-             "homes costs $0.094 on the free plan)",
     "zillapi": "not run: our free account had 12 credits left, and a search costs 1 credit a home (41 to 50)",
 }
 DEPTH_SEARCHES = {"houston-tx": "homes for sale in Houston, TX", "boise-id": "homes for sale in Boise, ID",
@@ -98,8 +96,8 @@ def md(res, depth):
         d = depth.get(v)
         if not d:
             continue
-        cells = [f"{d['searches'][x]['homes']} homes, {d['searches'][x]['calls']} calls ({d['searches'][x]['stop']})"
-                 for x in DEPTH_SEARCHES]
+        cells = [f"{d['searches'][x]['homes']} homes, {d['searches'][x]['calls']} call{'s' if d['searches'][x]['calls'] > 1 else ''} "
+                 f"({d['searches'][x]['stop']})" for x in DEPTH_SEARCHES]
         lines.append(f"| {NAMES[v]} | " + " | ".join(cells) + f" | {d['mean_homes']} homes, {d['mean_calls']} calls |")
     lines += ["", "## Prices used (best public plan, read 28 December 2026)", ""]
     lines += [f"- {NAMES[v]}: {vs[v]['price_basis']} ({vs[v]['price_source']})" for v in order]

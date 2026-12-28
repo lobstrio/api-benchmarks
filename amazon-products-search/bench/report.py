@@ -33,6 +33,9 @@ PRICES = {
     "apify": (None, "Business: $0.003 a result (pay per event, no fee per run)", "https://apify.com/junglee/amazon-crawler"),
 }
 PER_RESULT = {"apify": 0.003}
+# What the tables need to say about how the run went (the calls themselves are in results/calls.ndjson).
+NOTES = ["Apify's first account ran out of free credit after 8 searches: its last 2 (office chair, dog food) ran at 16:51 UTC on a second account, about 35 minutes after the other APIs' calls."]
+NO_DEPTH = {"apify": "not measured: our free Apify credit ran out"}
 
 
 def q(xs, p):
@@ -109,13 +112,14 @@ def md(res, extra):
     voids = [f"{NAMES[v]} {extra[v]['void']}" for v in order if extra[v]["void"]]
     if voids:
         lines += ["", "Calls refused for our own account, left out: " + ", ".join(voids) + "."]
+    lines += [""] + NOTES
     lines += ["", "## Depth: " + ", ".join(res["depth_searches"]) + ", paged until the API stops or 10 pages", "",
               "| API | " + " | ".join(res["depth_searches"]) + " | Mean products | Mean calls |",
               "|---|" + "---|" * (len(res["depth_searches"]) + 2)]
     for v in order:
         d = extra[v]["depth"]
         if not d:
-            lines.append(f"| {NAMES[v]} | " + " | ".join("not run" for _ in res["depth_searches"]) + " | | |")
+            lines.append(f"| {NAMES[v]} | {NO_DEPTH.get(v, 'not measured')} |" + " |" * (len(res["depth_searches"]) + 1))
             continue
         cells = [f"{d['searches'][x]['products']} in {d['searches'][x]['calls']} calls" if x in d["searches"] else "not run"
                  for x in common.inputs()["depth"]]

@@ -62,7 +62,9 @@
 {"vendor": "apify", "search": "iphone-case", "at": "2026-12-28T16:16:41+00:00", "status": 201, "seconds": 20.374, "products": 18, "results": 16}
 {"vendor": "apify", "search": "lego-sets", "at": "2026-12-28T16:17:10+00:00", "status": 201, "seconds": 6.754, "products": 48, "results": 48}
 {"vendor": "apify", "search": "running-shoes-men", "at": "2026-12-28T16:16:27+00:00", "status": 201, "seconds": 7.184, "products": 48, "results": 48}
+{"vendor": "apify", "search": "dog-food", "at": "2026-12-28T16:51:27+00:00", "status": 201, "seconds": 7.382, "products": 52, "results": 48}
 {"vendor": "apify", "search": "yoga-mat", "at": "2026-12-28T16:16:34+00:00", "status": 201, "seconds": 6.568, "products": 48, "results": 48}
 {"vendor": "apify", "search": "vitamin-d3", "at": "2026-12-28T16:15:16+00:00", "status": 201, "seconds": 7.101, "products": 48, "results": 48}
 {"vendor": "apify", "search": "wireless-earbuds", "at": "2026-12-28T16:17:01+00:00", "status": 201, "seconds": 8.899, "products": 16, "results": 16}
+{"vendor": "apify", "search": "office-chair", "at": "2026-12-28T16:51:13+00:00", "status": 201, "seconds": 13.659, "products": 52, "results": 48}
 {"vendor": "apify", "search": "electric-toothbrush", "at": "2026-12-28T16:16:13+00:00", "status": 201, "seconds": 7.196, "products": 49, "results": 48}

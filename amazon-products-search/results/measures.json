@@ -82,9 +82,9 @@
    "depth_calls": 9.3
   },
   "apify": {
-   "calls": 8,
+   "calls": 10,
    "availability": 100.0,
-   "records_per_call": 36.4,
+   "records_per_call": 39.5,
    "p50_s": 7.184,
    "p95_s": 20.374,
    "usd_per_1000_records": 3.0,

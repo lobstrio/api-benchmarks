@@ -25,9 +25,9 @@ tips" to "small business bookkeeping"), the same 10 for every API, one attempt p
 computer. The APIs run side by side, each through the searches one at a time in the same drawn order, so that every
 API meets a search at about the same moment.
 
-**How the run went**: lobstr.io, the YouTube Data API, SerpApi, SearchApi, Supadata and TranscriptAPI answered the 10
-searches. Apify answered 4: its 5th run was stopped and its last 5 refused for our own account (its monthly usage limit,
-our free credit used up), and left out. Apify's depth was not measured, for the same reason.
+**How the run went**: every API answered the 10 searches. Apify's first 4 ran with the others (16:11 to 16:16 UTC);
+our free Apify credit ran out on the 5th, and its last 6 searches ran on a second account, 30 minutes later (16:43 to
+16:51 UTC). Apify's depth was not measured: our free Apify credit ran out.
 
 ## What is measured
 

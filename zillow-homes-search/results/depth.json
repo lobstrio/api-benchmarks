@@ -23,6 +23,30 @@
   "mean_homes": 352.7,
   "mean_calls": 8.7
  },
+ "apify": {
+  "searches": {
+   "78704": {
+    "homes": 240,
+    "rows": 240,
+    "calls": 1,
+    "stop": "end of the search"
+   },
+   "boise-id": {
+    "homes": 410,
+    "rows": 410,
+    "calls": 1,
+    "stop": "resultsLimit 410"
+   },
+   "houston-tx": {
+    "homes": 410,
+    "rows": 410,
+    "calls": 1,
+    "stop": "resultsLimit 410"
+   }
+  },
+  "mean_homes": 353.3,
+  "mean_calls": 1.0
+ },
  "hasdata": {
   "searches": {
    "houston-tx": {

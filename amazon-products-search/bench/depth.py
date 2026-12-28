@@ -2,7 +2,7 @@
 product, no next page, a page that brings no new product) or 10 pages, whichever comes first; the distinct products by
 ASIN, and the calls it took. One thread per API, the searches one after the other. Writes
 raw/depth/<vendor>-<search>.json (never committed); `python3 depth.py summary` writes results/depth.json.
-Apify is left out: its account's monthly usage was used up by the run (README).
+Apify is left out: our free Apify credit ran out (README).
 Usage: python3 depth.py [vendor,vendor] | summary"""
 import concurrent.futures, json, sys, time
 sys.path.insert(0, ".")

@@ -34,10 +34,10 @@
    "depth_calls": 10.0
   },
   "apify": {
-   "calls": 4,
+   "calls": 10,
    "availability": 100.0,
    "records_per_call": 20.0,
-   "p50_s": 73.266,
+   "p50_s": 74.524,
    "p95_s": 100.63,
    "usd_per_1000_records": 2.4,
    "price_basis": "Business: $0.0024 a video (streamers/youtube-scraper, pay per video, no run fee)",

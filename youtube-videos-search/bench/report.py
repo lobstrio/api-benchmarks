@@ -94,14 +94,15 @@ def md(res):
     for v in order:
         m = vs[v]
         usd = m["usd_per_1000_records"] if m["usd_per_1000_records"] is not None else "no paid plan"
+        depth = f"{m['depth_records']} ({m['depth_calls']})" if m["depth_records"] is not None else "not measured"
         lines.append(f"| {v} | {m['calls']} | {m['availability']}% | {m['records_per_call']} | {m['p50_s']} s | "
-                     f"{m['p95_s']} s | {usd} | {m['depth_records']} ({m['depth_calls']}) |")
+                     f"{m['p95_s']} s | {usd} | {depth} |")
     lines += ["", "Videos: the search's video results, each API's main list, distinct by id. Beside them, a call of "
               "SerpApi or SearchApi also returns the page's Shorts shelves (shorts a call, mean: " +
               ", ".join(f"{v} {vs[v]['_shorts_beside_per_call']}" for v in order if vs[v]["_shorts_beside_per_call"]) +
               "), not counted.", "",
               "Depth: " + ", ".join(f'"{x}"' for x in res["depth_searches"]) + ", paged until the API stops or 10 "
-              "pages. Apify not measured: no credit left on our Apify accounts.", "", "## Prices used (read 2026-12-28)", ""]
+              "pages. Apify's depth not measured: our free Apify credit ran out.", "", "## Prices used (read 2026-12-28)", ""]
     lines += [f"- {v}: {vs[v]['price_basis']} ({vs[v]['price_source']})" for v in order]
     return "\n".join(lines) + "\n"
 

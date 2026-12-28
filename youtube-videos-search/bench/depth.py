@@ -1,7 +1,7 @@
 """How many videos one search can reach: page until the API stops, or 10 pages, whichever comes first; distinct videos
 by their id (parse.ids: the main list of each page). One attempt per call: a page that fails ends the paging (its
 error is kept). Apify takes no page: one run with maxResults 80, the most a $1 depth budget buys at its price on our
-plan ($0.004 a video, 3 searches), a floor; not run on 28 December 2026 (no credit left on our Apify accounts).
+plan ($0.004 a video, 3 searches), a floor; not run on 28 December 2026 (our free Apify credit ran out).
 Writes raw/depth/<vendor>-<search>.json (never committed); "summary" writes results/depth.json.
 Usage: python3 depth.py <search id> <api,api>   then   python3 depth.py summary"""
 import json, sys, time
