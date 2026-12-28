@@ -201,3 +201,6 @@
 {"api": "lobstr", "job": "TD", "item": "Df0U_JQP8Y3", "attempt": 1, "status": 200, "seconds": 2.148, "bytes": 10051, "error": null, "at": "2026-12-28T15:58:49Z"}
 {"api": "lobstr", "job": "TD", "item": "Dfz16cXJVbj", "attempt": 1, "status": 200, "seconds": 2.106, "bytes": 15699, "error": null, "at": "2026-12-28T15:58:51Z"}
 {"api": "lobstr", "job": "TD", "item": "DfzvBbKJaxF", "attempt": 1, "status": 200, "seconds": 1.982, "bytes": 9536, "error": null, "at": "2026-12-28T15:58:53Z"}
+{"api": "lobstr", "job": "F", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 4.893, "bytes": 58441, "error": null, "records": 49, "credits": 1, "at": "2026-12-28T16:33:41Z"}
+{"api": "lobstr", "job": "F", "item": "nasa", "attempt": 1, "status": 200, "seconds": 4.445, "bytes": 55275, "error": null, "records": 47, "credits": 1, "at": "2026-12-28T16:34:06Z"}
+{"api": "lobstr", "job": "F", "item": "nike", "attempt": 1, "status": 200, "seconds": 11.202, "bytes": 57608, "error": null, "records": 49, "credits": 1, "at": "2026-12-28T16:34:37Z"}

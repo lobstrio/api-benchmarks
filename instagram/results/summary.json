@@ -526,6 +526,22 @@
   }
  },
  "F": {
+  "lobstr": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 4.9,
+   "records": 145,
+   "per_call": 48.3,
+   "fields": [
+    "username",
+    "name",
+    "picture",
+    "verified",
+    "private"
+   ],
+   "missing": [],
+   "per_1000": 0.01
+  },
   "unipile": {
    "asked": 3,
    "answered": 3,

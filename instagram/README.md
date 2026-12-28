@@ -109,10 +109,9 @@ load.
 
 | API | Answered | Median seconds | Followers a call | Fields given (of 5) | Missing | Per 1,000 followers |
 | --- | --- | --- | --- | --- | --- | --- |
+| lobstr.io | 3 of 3 | 4.9 | 48.3 | 5 | none | $0.01 |
 | Unipile | 3 of 3 | 3.0 | 47.7 | 3 | verified, private | flat price |
 <!-- /tables -->
-
-lobstr.io's followers: to be read, once its connected account is set (the table will get its line).
 
 ## What each API bills, at its best public plan's list price (read on 28 December 2026)
 
@@ -147,8 +146,9 @@ lobstr.io's followers: to be read, once its connected account is set (the table 
   (`birthday_today_visibility_for_viewer`, `can_see_support_inbox`).
 - **Searches.** ScrapeCreators (`search/popular`) and HasData (`popular`) return Instagram's popular page for the word:
   posts with their caption, without likes and comments (ScrapeCreators also without date).
-- **Unipile's followers**: 50, 47 and 46 a call, without a cursor to the next page: for another account, Instagram
-  shows a sample of its followers. Its follower records hold no verified or private flag.
+- **Followers**: for another account, Instagram shows a sample of its followers, without a next page. Unipile gave 50,
+  47 and 46, without a verified or private flag; lobstr.io 49, 47 and 49 (read at 16:33 UTC, after the other jobs),
+  each record marked `is_sample: true`, with the reading account's relation to it.
 - **Answers left out** (`raw-left-out/`, not counted, in `calls.jsonl`): ScrapeCreators' and HasData's first keys were
   out of credits (402 and 403 on every profile), both ran again with new keys; Unipile's first comments answered 404
   "Post not found": our error, Unipile names a post by its shortcode, not its numeric id. HikerAPI was dropped: its
