@@ -3,7 +3,7 @@
   "lobstr": {
    "asked": 10,
    "answered": 10,
-   "median_s": 3.3,
+   "median_s": 3.7,
    "records": 10,
    "per_call": 1.0,
    "fields": [
@@ -14,12 +14,11 @@
     "following",
     "posts",
     "verified",
+    "category",
     "picture",
     "highlights"
    ],
-   "missing": [
-    "category"
-   ],
+   "missing": [],
    "per_1000": 0.5
   },
   "unipile": {

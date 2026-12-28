@@ -94,7 +94,7 @@ def pinned_app(r):
 EXTRACT = {
     ("lobstr", "P"): lambda r: dict(name=g(r, "name"), bio=g(r, "bio"), links=g(r, "bio_links"),
                                     followers=g(r, "follower_count"), following=g(r, "following_count"), posts=g(r, "post_count"),
-                                    verified=r.get("is_verified"), category=None, picture=g(r, "avatar_url"),
+                                    verified=r.get("is_verified"), category=g(r, "category"), picture=g(r, "avatar_url"),
                                     highlights=g(r, "highlights")),
     ("unipile", "P"): lambda r: dict(name=g(r, "display_name"), bio=g(r, "bio"), links=g(r, "websites"),
                                      followers=g(r, "followers_count"), following=g(r, "following_count"),

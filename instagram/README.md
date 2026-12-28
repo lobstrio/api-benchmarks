@@ -62,7 +62,7 @@ load.
 
 | API | Answered | Median seconds | Profiles a call | Fields given (of 10) | Missing | Per 1,000 profiles |
 | --- | --- | --- | --- | --- | --- | --- |
-| lobstr.io | 10 of 10 | 3.3 | 1 | 9 | category | $0.50 |
+| lobstr.io | 10 of 10 | 3.7 | 1 | 10 | none | $0.50 |
 | Unipile | 10 of 10 | 4.2 | 1 | 9 | highlights | flat price |
 | Apify | 10 of 10 | 7.6 | 1 | 9 | highlights | $1.60 |
 | Bright Data | 10 of 10 | 3.2 | 1 | 9 | category | $1.30 |
@@ -129,7 +129,12 @@ load.
   profile's embed page (`instagram.com/<user>/embed/`, the one Instagram serves other websites) does. lobstr.io's
   `instagram/profiles/get` reads it there since 1.1.0 (28/12, platform #1007): its profiles were run again after that
   deploy, three hours after the other APIs (natgeo 32,328, nba 111,018); the first run is in
-  `raw-left-out/lobstr-before-profiles-1.1.0/`. lobstr.io gives no category: Instagram shows it to members only.
+  `raw-left-out/lobstr-before-profiles-1.1.0/`.
+- **Category.** The visitor's profile page shows none, but the query Instagram's page asks for a member's profile
+  (`PolarisProfilePageContentQuery`) answers a visitor too, with the category. lobstr.io's `instagram/profiles/get`
+  reads it there since 1.2.0 (28/12, platform #1014): its profiles were run once more after that deploy, at 19:15 UTC
+  (nba "Sports league", leomessi "Athlete", starbucks "Brand"; natgeo 32,328 posts, nba 111,020); the 1.1.0 run is in
+  `raw-left-out/lobstr-before-profiles-1.2.0/`.
 - **Likes, comments and date of a profile's posts.** Signed out, the profile's grid gives none of them; a post's own
   page does. Apify opens each post (26 requests for nasa's 12 posts), lobstr.io calls `instagram/posts/get` for each.
   Each grid post's alt text gives its day ("Photo by NASA on December 07, 2026").
