@@ -109,28 +109,6 @@
    "missing": [],
    "per_1000": 0.994
   },
-  "rocketapi": {
-   "asked": 10,
-   "answered": 10,
-   "median_s": 0.9,
-   "records": 10,
-   "per_call": 1.0,
-   "fields": [
-    "name",
-    "bio",
-    "links",
-    "followers",
-    "following",
-    "posts",
-    "verified",
-    "category",
-    "picture"
-   ],
-   "missing": [
-    "highlights"
-   ],
-   "per_1000": 0.533
-  },
   "hasdata": {
    "asked": 10,
    "answered": 10,
@@ -254,25 +232,6 @@
    ],
    "per_1000": 0.083
   },
-  "rocketapi": {
-   "asked": 3,
-   "answered": 3,
-   "median_s": 2.3,
-   "records": 36,
-   "per_call": 12.0,
-   "fields": [
-    "link",
-    "type",
-    "caption",
-    "image",
-    "likes",
-    "comments",
-    "date",
-    "pinned"
-   ],
-   "missing": [],
-   "per_1000": 0.044
-  },
   "hasdata": {
    "asked": 3,
    "answered": 3,
@@ -383,23 +342,6 @@
    ],
    "per_1000": 0.099
   },
-  "rocketapi": {
-   "asked": 3,
-   "answered": 3,
-   "median_s": 2.7,
-   "records": 45,
-   "per_call": 15.0,
-   "fields": [
-    "id",
-    "text",
-    "author",
-    "date",
-    "likes",
-    "replies"
-   ],
-   "missing": [],
-   "per_1000": 0.036
-  },
   "hasdata": {
    "asked": 3,
    "answered": 3,
@@ -488,23 +430,6 @@
     "date"
    ],
    "per_1000": 0.083
-  },
-  "rocketapi": {
-   "asked": 3,
-   "answered": 3,
-   "median_s": 6.9,
-   "records": 88,
-   "per_call": 29.3,
-   "fields": [
-    "link",
-    "caption",
-    "likes",
-    "comments",
-    "date",
-    "author"
-   ],
-   "missing": [],
-   "per_1000": 0.018
   },
   "hasdata": {
    "asked": 3,

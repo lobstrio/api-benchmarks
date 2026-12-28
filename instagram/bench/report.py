@@ -10,7 +10,7 @@ from common import ROOT, RAW, INPUTS
 JOBS = {"P": "profiles", "T": "posts", "C": "comments", "H": "searches", "F": "followers"}
 ITEMS = {"P": INPUTS["profiles"], "T": INPUTS["posts_of"], "C": [c["shortcode"] for c in INPUTS["comments_of"]],
          "H": INPUTS["searches"], "F": INPUTS["followers_of"]}
-APIS = ["lobstr", "unipile", "apify", "brightdata", "scrapecreators", "rocketapi", "hasdata"]
+APIS = ["lobstr", "unipile", "apify", "brightdata", "scrapecreators", "hasdata"]  # rocketapi left out (28/12)
 NAMES = {"lobstr": "lobstr.io", "unipile": "Unipile", "apify": "Apify", "brightdata": "Bright Data",
          "scrapecreators": "ScrapeCreators", "rocketapi": "RocketAPI", "hasdata": "HasData"}
 FIELDS = {"P": ["name", "bio", "links", "followers", "following", "posts", "verified", "category", "picture", "highlights"],
