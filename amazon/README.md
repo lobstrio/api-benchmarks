@@ -79,7 +79,7 @@ One search and one product do not rank anyone: read the tables as what each API 
 | Oxylabs | 17 / 16 / 16 | 10 / 12 / 14 | 45 | 3 | 7.2 | $0.0015 | $0.03 |
 | ScrapingBee | 17 / 16 / 16 | 21 / 17 / 10 | 49 | 3 | 8.0 | $0.0029 | $0.06 |
 | DataForSEO | 53 | 7 | 53 | 1 | 50.0 | $0.0066 | $0.12 |
-| lobstr.io | 14 / 14 / 14 | 33 / 19 / 28 | 41 | 3 | 11.3 | $0.0060 | $0.15 |
+| lobstr.io (run again 28 Dec 2026) | 16 / 16 / 16 | 13 / 17 / 10 | 48 | 3 | 14.2 | $0.0060 | $0.12 |
 | ScraperAPI | 18 / 21 / 17 | 0 / 0 / 0 | 47 | 3 | 7.0 | $0.0073 | $0.16 |
 | RapidAPI (Real-Time Amazon Data) | 16 / 16 / 16 | 0 / 0 / 0 | 47 | 3 | 7.1 | $0.0075 | $0.16 |
 | SerpApi | 16 / 16 / 16 | 0 / 0 / 0 | 48 | 3 | 6.2 | $0.0750 | $1.56 |
@@ -107,8 +107,9 @@ One search and one product do not rank anyone: read the tables as what each API 
 
 - RapidAPI's product answer is the only one that holds reviews: 10, "Reviewed in the United States". The 10 others
   hold none for this book on amazon.com.
-- lobstr.io's search pages hold 14 organic products; the others 16, ScraperAPI 17 to 21. SerpApi, ScraperAPI, RapidAPI
-  and Apify flag no product as sponsored.
+- lobstr.io's search pages held 14 organic products on 17 December; the others 16, ScraperAPI 17 to 21. Its search ran
+  again on 28 December 2026 (amazon/products/search 2.0.2): 16 a page, as Amazon lists this search; 48 on a search
+  Amazon shows as a grid. SerpApi, ScraperAPI, RapidAPI and Apify flag no product as sponsored.
 - The products differ from one API to the next: of Apify's 43, 27 were on SerpApi's three pages.
 - lobstr.io, Oxylabs, Rainforest API and Apify returned the 167 offers; RapidAPI 165; DataForSEO 101 in one call. The
   one-call offers of ScraperAPI, Scrapingdog, SerpApi, ScrapingBee and Bright Data hold 10 or 11.

@@ -37,23 +37,23 @@
    "calls": 3,
    "pages": [
     [
-     14,
-     33
+     16,
+     13
     ],
     [
-     14,
-     19
+     16,
+     17
     ],
     [
-     14,
-     28
+     16,
+     10
     ]
    ],
-   "organic": 41,
-   "sponsored": 61,
-   "seconds": 11.3,
+   "organic": 48,
+   "sponsored": 30,
+   "seconds": 14.2,
    "cost": 0.006,
-   "per_1000_organic": 0.15
+   "per_1000_organic": 0.12
   },
   "offers": {
    "calls": 17,

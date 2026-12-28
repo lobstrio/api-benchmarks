@@ -125,3 +125,6 @@
 {"api": "rapidapi", "job": "offers", "call": 16, "status": 200, "seconds": 6.277, "bytes": 94482, "items": 10, "new": 10, "total": 160, "error": null, "at": "2026-12-17T19:12:54Z"}
 {"api": "rapidapi", "job": "offers", "call": 17, "status": 200, "seconds": 5.166, "bytes": 88172, "items": 5, "new": 5, "total": 165, "error": null, "at": "2026-12-17T19:13:00Z"}
 {"api": "rapidapi", "job": "offers", "call": 18, "status": 200, "seconds": 7.685, "bytes": 87692, "items": 0, "new": 0, "total": 165, "error": null, "at": "2026-12-17T19:13:09Z"}
+{"api": "lobstr", "job": "search", "call": 1, "status": 200, "seconds": 8.97, "bytes": 63074, "items": 56, "new": 56, "total": 56, "error": null, "at": "2026-12-28T21:48:05Z"}
+{"api": "lobstr", "job": "search", "call": 2, "status": 200, "seconds": 2.773, "bytes": 72189, "items": 75, "new": 53, "total": 109, "error": null, "at": "2026-12-28T21:48:07Z"}
+{"api": "lobstr", "job": "search", "call": 3, "status": 200, "seconds": 2.41, "bytes": 53578, "items": 70, "new": 44, "total": 153, "error": null, "at": "2026-12-28T21:48:10Z"}
