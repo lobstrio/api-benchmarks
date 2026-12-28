@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-28",
+ "operation": "youtube/videos/search",
+ "note": "10 searches a marketer or a researcher runs, in US English; first page of results, default settings.",
+ "searches": [
+  {
+   "id": "how-to-start-a-podcast",
+   "query": "how to start a podcast"
+  },
+  {
+   "id": "email-marketing-tips",
+   "query": "email marketing tips"
+  },
+  {
+   "id": "meal-prep-ideas",
+   "query": "meal prep ideas"
+  },
+  {
+   "id": "excel-pivot-table-tutorial",
+   "query": "excel pivot table tutorial"
+  },
+  {
+   "id": "home-workout-for-beginners",
+   "query": "home workout for beginners"
+  },
+  {
+   "id": "how-to-invest-in-index-funds",
+   "query": "how to invest in index funds"
+  },
+  {
+   "id": "electric-car-review",
+   "query": "electric car review"
+  },
+  {
+   "id": "skincare-routine-for-dry-skin",
+   "query": "skincare routine for dry skin"
+  },
+  {
+   "id": "camping-gear-essentials",
+   "query": "camping gear essentials"
+  },
+  {
+   "id": "small-business-bookkeeping",
+   "query": "small business bookkeeping"
+  }
+ ]
+}

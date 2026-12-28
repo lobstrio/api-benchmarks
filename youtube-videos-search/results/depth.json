@@ -1,0 +1,146 @@
+{
+ "google": {
+  "searches": {
+   "email-marketing-tips": {
+    "videos": 160,
+    "rows": 200,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "home-workout-for-beginners": {
+    "videos": 148,
+    "rows": 200,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "how-to-start-a-podcast": {
+    "videos": 160,
+    "rows": 200,
+    "calls": 10,
+    "stop": "10 pages"
+   }
+  },
+  "mean_videos": 156.0,
+  "mean_calls": 10.0
+ },
+ "lobstr": {
+  "searches": {
+   "email-marketing-tips": {
+    "videos": 153,
+    "rows": 153,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "home-workout-for-beginners": {
+    "videos": 108,
+    "rows": 108,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "how-to-start-a-podcast": {
+    "videos": 123,
+    "rows": 123,
+    "calls": 10,
+    "stop": "10 pages"
+   }
+  },
+  "mean_videos": 128.0,
+  "mean_calls": 10.0
+ },
+ "searchapi": {
+  "searches": {
+   "email-marketing-tips": {
+    "videos": 133,
+    "rows": 142,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "home-workout-for-beginners": {
+    "videos": 94,
+    "rows": 106,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "how-to-start-a-podcast": {
+    "videos": 235,
+    "rows": 261,
+    "calls": 10,
+    "stop": "10 pages"
+   }
+  },
+  "mean_videos": 154.0,
+  "mean_calls": 10.0
+ },
+ "serpapi": {
+  "searches": {
+   "email-marketing-tips": {
+    "videos": 142,
+    "rows": 144,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "home-workout-for-beginners": {
+    "videos": 103,
+    "rows": 104,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "how-to-start-a-podcast": {
+    "videos": 102,
+    "rows": 103,
+    "calls": 10,
+    "stop": "10 pages"
+   }
+  },
+  "mean_videos": 115.7,
+  "mean_calls": 10.0
+ },
+ "supadata": {
+  "searches": {
+   "email-marketing-tips": {
+    "videos": 123,
+    "rows": 137,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "home-workout-for-beginners": {
+    "videos": 104,
+    "rows": 121,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "how-to-start-a-podcast": {
+    "videos": 101,
+    "rows": 126,
+    "calls": 10,
+    "stop": "10 pages"
+   }
+  },
+  "mean_videos": 109.3,
+  "mean_calls": 10.0
+ },
+ "transcriptapi": {
+  "searches": {
+   "email-marketing-tips": {
+    "videos": 173,
+    "rows": 195,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "home-workout-for-beginners": {
+    "videos": 77,
+    "rows": 80,
+    "calls": 5,
+    "stop": "status 408"
+   },
+   "how-to-start-a-podcast": {
+    "videos": 92,
+    "rows": 96,
+    "calls": 6,
+    "stop": "status 408"
+   }
+  },
+  "mean_videos": 114.0,
+  "mean_calls": 7.0
+ }
+}

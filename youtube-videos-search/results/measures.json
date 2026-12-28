@@ -1,0 +1,97 @@
+{
+ "operation": "youtube/videos/search",
+ "ran": "2026-12-28",
+ "searches": 10,
+ "unit": "videos",
+ "depth_searches": [
+  "how to start a podcast",
+  "email marketing tips",
+  "home workout for beginners"
+ ],
+ "vendors": {
+  "lobstr": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 18.8,
+   "p50_s": 2.33,
+   "p95_s": 3.39,
+   "usd_per_1000_records": 0.0266,
+   "price_basis": "Team $500 a month for 1,000,000 credits, 1 credit a call",
+   "price_source": "https://www.lobstr.io/pricing",
+   "depth_records": 128.0,
+   "depth_calls": 10.0
+  },
+  "google": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 19.8,
+   "p50_s": 0.528,
+   "p95_s": 0.722,
+   "usd_per_1000_records": null,
+   "price_basis": "No paid plan: a free quota of 10,000 units a day, 100 units a search call; more quota through Google's quota audit, free",
+   "price_source": "https://developers.google.com/youtube/v3/determine_quota_cost",
+   "depth_records": 156.0,
+   "depth_calls": 10.0
+  },
+  "apify": {
+   "calls": 4,
+   "availability": 100.0,
+   "records_per_call": 20.0,
+   "p50_s": 73.266,
+   "p95_s": 100.63,
+   "usd_per_1000_records": 2.4,
+   "price_basis": "Business: $0.0024 a video (streamers/youtube-scraper, pay per video, no run fee)",
+   "price_source": "https://apify.com/streamers/youtube-scraper",
+   "depth_records": null,
+   "depth_calls": null
+  },
+  "serpapi": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 17.2,
+   "p50_s": 2.275,
+   "p95_s": 3.657,
+   "usd_per_1000_records": 0.1142,
+   "price_basis": "Cloud 54M $106,050 a month for 54,000,000 searches, 1 search a call",
+   "price_source": "https://serpapi.com/pricing",
+   "depth_records": 115.7,
+   "depth_calls": 10.0
+  },
+  "searchapi": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 17.8,
+   "p50_s": 1.506,
+   "p95_s": 5.754,
+   "usd_per_1000_records": 0.0562,
+   "price_basis": "Octo 5M $5,000 a month for 5,000,000 searches, 1 search a call",
+   "price_source": "https://www.searchapi.io/pricing",
+   "depth_records": 154.0,
+   "depth_calls": 10.0
+  },
+  "supadata": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 17.5,
+   "p50_s": 2.612,
+   "p95_s": 4.068,
+   "usd_per_1000_records": 0.0513,
+   "price_basis": "Supa $897 a month billed monthly for 1,000,000 credits, 1 credit a search page",
+   "price_source": "https://supadata.ai/pricing",
+   "depth_records": 109.3,
+   "depth_calls": 10.0
+  },
+  "transcriptapi": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 20.0,
+   "p50_s": 3.034,
+   "p95_s": 9.302,
+   "usd_per_1000_records": 0.125,
+   "price_basis": "Monthly $5 a month for 1,000 credits, then top-ups at $2.50 per 1,000 credits, 1 credit a search page",
+   "price_source": "https://transcriptapi.com/pricing",
+   "depth_records": 114.0,
+   "depth_calls": 7.0
+  }
+ }
+}
