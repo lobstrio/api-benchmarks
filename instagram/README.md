@@ -73,7 +73,7 @@ load.
 
 | API | Answered | Median seconds | Posts a call | Fields given (of 8) | Missing | Per 1,000 posts |
 | --- | --- | --- | --- | --- | --- | --- |
-| lobstr.io | 3 of 3 | 28.5 | 12 | 7 | pinned | $0.54 |
+| lobstr.io | 3 of 3 | 31.2 | 12 | 8 | none | $0.54 |
 | Unipile | 3 of 3 | 5.4 | 12 | 7 | pinned | flat price |
 | Apify | 3 of 3 | 15.2 | 12 | 8 | none | $1.60 |
 | Bright Data | 3 of 3 | 72.1 | 12 | 7 | pinned | $1.30 |
@@ -138,6 +138,13 @@ load.
 - **Likes, comments and date of a profile's posts.** Signed out, the profile's grid gives none of them; a post's own
   page does. Apify opens each post (26 requests for nasa's 12 posts), lobstr.io calls `instagram/posts/get` for each.
   Each grid post's alt text gives its day ("Photo by NASA on December 07, 2026").
+- **Pinned posts.** Signed out, Instagram says no post is pinned; a visitor's grid opens on the pinned posts, then
+  the others newest first. lobstr.io's `instagram/posts/list` reads them from that order since 1.3.0 (28/12, platform
+  #1016): its posts were run again after that deploy, at 21:13 UTC (natgeo's three pinned posts, nasa's one, none for
+  nike), with each post's `instagram/posts/get` again; the 1.2.0 run is in `raw-left-out/lobstr-before-posts-1.3.0/`.
+  Checked the same evening on the grids a signed-in member sees (a pin on natgeo's first three tiles, none on
+  nike's). A field counts as given when it holds a value, right or wrong: Apify's `isPinned` was false for natgeo's
+  three and nasa's one, and true for nike's DhM1oJkJcYV, which carried no pin at 21:20 UTC.
 - **Reply counts.** Signed out, Instagram gives no comment's reply count (`child_comment_count` is null): lobstr.io,
   Apify, ScrapeCreators and HasData give none. Bright Data and Unipile gave 0 replies for each of the 30 newest
   comments.
