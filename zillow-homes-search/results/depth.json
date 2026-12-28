@@ -1,0 +1,98 @@
+{
+ "lobstr": {
+  "searches": {
+   "houston-tx": {
+    "homes": 410,
+    "rows": 410,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "boise-id": {
+    "homes": 410,
+    "rows": 410,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "78704": {
+    "homes": 238,
+    "rows": 238,
+    "calls": 6,
+    "stop": "no next page"
+   }
+  },
+  "mean_homes": 352.7,
+  "mean_calls": 8.7
+ },
+ "hasdata": {
+  "searches": {
+   "houston-tx": {
+    "homes": 410,
+    "rows": 410,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "boise-id": {
+    "homes": 410,
+    "rows": 410,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "78704": {
+    "homes": 238,
+    "rows": 238,
+    "calls": 6,
+    "stop": "no next page"
+   }
+  },
+  "mean_homes": 352.7,
+  "mean_calls": 8.7
+ },
+ "realtyapi": {
+  "searches": {
+   "houston-tx": {
+    "homes": 1000,
+    "rows": 1000,
+    "calls": 5,
+    "stop": "no next page"
+   },
+   "boise-id": {
+    "homes": 737,
+    "rows": 737,
+    "calls": 4,
+    "stop": "no next page"
+   },
+   "78704": {
+    "homes": 240,
+    "rows": 240,
+    "calls": 2,
+    "stop": "no next page"
+   }
+  },
+  "mean_homes": 659.0,
+  "mean_calls": 3.7
+ },
+ "openwebninja": {
+  "searches": {
+   "houston-tx": {
+    "homes": 410,
+    "rows": 410,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "boise-id": {
+    "homes": 410,
+    "rows": 410,
+    "calls": 10,
+    "stop": "10 pages"
+   },
+   "78704": {
+    "homes": 238,
+    "rows": 402,
+    "calls": 10,
+    "stop": "10 pages"
+   }
+  },
+  "mean_homes": 352.7,
+  "mean_calls": 10.0
+ }
+}

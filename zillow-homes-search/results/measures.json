@@ -1,0 +1,61 @@
+{
+ "operation": "zillow/homes/search",
+ "ran": "2026-12-28",
+ "searches": 10,
+ "unit": "homes",
+ "depth_searches": [
+  "homes for sale in Houston, TX",
+  "homes for sale in Boise, ID",
+  "homes for sale in ZIP code 78704 (Austin, TX)"
+ ],
+ "vendors": {
+  "lobstr": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 41.0,
+   "p50_s": 3.738,
+   "p95_s": 5.567,
+   "usd_per_1000_records": 0.0122,
+   "price_basis": "Team $500 a month for 1,000,000 credits, 1 credit a call",
+   "price_source": "https://www.lobstr.io/pricing",
+   "depth_records": 352.7,
+   "depth_calls": 8.7
+  },
+  "hasdata": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 41.0,
+   "p50_s": 2.779,
+   "p95_s": 3.708,
+   "usd_per_1000_records": 0.0202,
+   "price_basis": "Growth $249 a month billed monthly for 3,000,000 credits, 10 credits a call",
+   "price_source": "https://hasdata.com/prices",
+   "depth_records": 352.7,
+   "depth_calls": 8.7
+  },
+  "realtyapi": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 187.1,
+   "p50_s": 1.604,
+   "p95_s": 2.744,
+   "usd_per_1000_records": 0.0043,
+   "price_basis": "MEGA $399 a month for 500,000 requests, 1 request a call",
+   "price_source": "https://www.realtyapi.io/pricing",
+   "depth_records": 659.0,
+   "depth_calls": 3.7
+  },
+  "openwebninja": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 41.0,
+   "p50_s": 1.414,
+   "p95_s": 3.245,
+   "usd_per_1000_records": 0.0183,
+   "price_basis": "Mega $150 a month for 200,000 requests, 1 request a call",
+   "price_source": "https://www.openwebninja.com/api/real-time-zillow-data",
+   "depth_records": 352.7,
+   "depth_calls": 10.0
+  }
+ }
+}

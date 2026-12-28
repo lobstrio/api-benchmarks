@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-28",
+ "operation": "zillow/homes/search",
+ "status": "for_sale",
+ "depth": [
+  "houston-tx",
+  "boise-id",
+  "78704"
+ ],
+ "searches": [
+  {
+   "id": "houston-tx",
+   "location": "Houston, TX",
+   "kind": "city",
+   "region": {
+    "regionId": 39051,
+    "regionType": 6
+   },
+   "bounds": {
+    "west": -95.977486,
+    "east": -94.807486,
+    "south": 29.356593,
+    "north": 30.256593
+   }
+  },
+  {
+   "id": "phoenix-az",
+   "location": "Phoenix, AZ",
+   "kind": "city",
+   "region": {
+    "regionId": 40326,
+    "regionType": 6
+   },
+   "bounds": {
+    "west": -112.677218,
+    "east": -111.507218,
+    "south": 33.11914,
+    "north": 34.01914
+   }
+  },
+  {
+   "id": "chicago-il",
+   "location": "Chicago, IL",
+   "kind": "city",
+   "region": {
+    "regionId": 17426,
+    "regionType": 6
+   },
+   "bounds": {
+    "west": -88.190311,
+    "east": -87.150311,
+    "south": 41.44481,
+    "north": 42.24481
+   }
+  },
+  {
+   "id": "charlotte-nc",
+   "location": "Charlotte, NC",
+   "kind": "city",
+   "region": {
+    "regionId": 24043,
+    "regionType": 6
+   },
+   "bounds": {
+    "west": -81.235911,
+    "east": -80.455911,
+    "south": 34.912271,
+    "north": 35.512271
+   }
+  },
+  {
+   "id": "denver-co",
+   "location": "Denver, CO",
+   "kind": "city",
+   "region": {
+    "regionId": 11093,
+    "regionType": 6
+   },
+   "bounds": {
+    "west": -105.268843,
+    "east": -104.488843,
+    "south": 39.465923,
+    "north": 40.065923
+   }
+  },
+  {
+   "id": "boise-id",
+   "location": "Boise, ID",
+   "kind": "city",
+   "region": {
+    "regionId": 3737,
+    "regionType": 6
+   },
+   "bounds": {
+    "west": -116.461381,
+    "east": -115.941381,
+    "south": 43.44161,
+    "north": 43.84161
+   }
+  },
+  {
+   "id": "savannah-ga",
+   "location": "Savannah, GA",
+   "kind": "city",
+   "region": {
+    "regionId": 47584,
+    "regionType": 6
+   },
+   "bounds": {
+    "west": -81.40615,
+    "east": -80.88615,
+    "south": 31.81685,
+    "north": 32.21685
+   }
+  },
+  {
+   "id": "bend-or",
+   "location": "Bend, OR",
+   "kind": "city",
+   "region": {
+    "regionId": 50962,
+    "regionType": 6
+   },
+   "bounds": {
+    "west": -121.474222,
+    "east": -121.162222,
+    "south": 43.872696,
+    "north": 44.112696
+   }
+  },
+  {
+   "id": "78704",
+   "location": "78704",
+   "kind": "zipcode",
+   "region": {
+    "regionId": 92617,
+    "regionType": 7
+   },
+   "bounds": {
+    "west": -97.843685,
+    "east": -97.687685,
+    "south": 30.183377,
+    "north": 30.303377
+   }
+  },
+  {
+   "id": "05401",
+   "location": "05401",
+   "kind": "zipcode",
+   "region": {
+    "regionId": 59876,
+    "regionType": 7
+   },
+   "bounds": {
+    "west": -73.285977,
+    "east": -73.129977,
+    "south": 44.416277,
+    "north": 44.536277
+   }
+  }
+ ]
+}
