@@ -2,12 +2,15 @@
 empty page or a failed call, one attempt each) or 10 pages, whichever comes first. Distinct listings by their eBay item
 number. Writes raw/depth/<vendor>-<search>.json (never committed), and with `summary`, results/depth.json: per API,
 the mean of the distinct listings and of the calls over the searches whose first page answered.
-Apify is left out: its Actor takes no page, and one run reading 10 of eBay's pages (600 rows) costs $1.82, over this
-test's $1 cap for a depth search.
-Usage: python3 depth.py <search id> <vendor,vendor>   then   python3 depth.py summary"""
+Apify's Actor takes no page: one run per search, its run settings (detailedItems off) with maxItems 600, eBay's 10
+pages of 60 (the others' cap), counted as one call. A run costs about $1.82 (600 rows at $0.003, $0.02 a run): `apify`
+runs the depth searches in their order while the cost of its runs so far, read from each run's own charged events,
+leaves room for one more under APIFY_BUDGET.
+Usage: python3 depth.py <search id> <vendor,vendor>   or   python3 depth.py apify   then   python3 depth.py summary"""
 import json, sys, time
 sys.path.insert(0, ".")
 import common, parse, vendors
+from common import call, env
 
 SEARCHES = ["pokemon-charizard-card", "honda-civic-brake-pads", "canon-ae-1-film-camera"]
 MAX_PAGES = 10
@@ -57,6 +60,66 @@ def page_through(vendor, s):
             break
     return ids, calls, log
 
+
+APIFY_BUDGET = 4.80  # dollars, on the key of this depth
+APIFY_PRICES = {"fast-item": 0.003, "apify-actor-start": 0.02}  # the Actor's events, the free plan's prices
+APIFY_RUN = 600 * 0.003 + 0.02
+
+
+def apify_cost(charged):
+    return round(sum(APIFY_PRICES.get(e, 0) * n for e, n in (charged or {}).items()), 4)
+
+
+def apify_depth(s):
+    """One run of the Actor, waited for, then its rows read: distinct item numbers."""
+    tok = {"token": env()["APIFY_TOKEN"]}
+    t0 = time.perf_counter()
+    a = call("POST", f"https://api.apify.com/v2/acts/{vendors.apify.ACTOR}/runs", timeout=120,
+             params={**tok, "maxTotalChargeUsd": 1.85, "waitForFinish": 60},
+             json={"searchQuery": s["query"], "maxItems": 600, "detailedItems": False})
+    run = (a["json"] or {}).get("data") or {}
+    while run.get("status") in ("READY", "RUNNING") and time.perf_counter() - t0 < 1800:
+        r = call("GET", f"https://api.apify.com/v2/actor-runs/{run['id']}", params={**tok, "waitForFinish": 60}, timeout=120)
+        run = (r["json"] or {}).get("data") or run
+    items = []
+    if run.get("defaultDatasetId"):
+        d = call("GET", f"https://api.apify.com/v2/datasets/{run['defaultDatasetId']}/items", params={**tok, "format": "json"},
+                 timeout=300)
+        items = d["json"] if isinstance(d["json"], list) else []
+    got = parse.listings("apify", items)
+    # A run's charged events can trail its rows for a few seconds after it ends (417 of 600 on the first read here):
+    # read the run again until they count its rows.
+    for _ in range(12):
+        if (run.get("chargedEventCounts") or {}).get("fast-item", 0) >= len(items) or not run.get("id"):
+            break
+        time.sleep(5)
+        r = call("GET", f"https://api.apify.com/v2/actor-runs/{run['id']}", params=tok, timeout=60)
+        run = (r["json"] or {}).get("data") or run
+    log = {"page": 1, "status": 200 if run.get("status") == "SUCCEEDED" and got else run.get("status") or a["status"],
+           "seconds": round(time.perf_counter() - t0, 3), "listings": len(got), "run_id": run.get("id"),
+           "run_status": run.get("status"), "charged": run.get("chargedEventCounts"),
+           "usd": apify_cost(run.get("chargedEventCounts"))}
+    if not got:
+        log["error"] = (run.get("statusMessage") or a["text"] or str(a["json"]))[:200]
+    return [r["id"] for r in got if r["id"]], 1, [log]
+
+
+if sys.argv[1] == "apify":
+    spent = 0.0
+    for sid in SEARCHES:
+        f = OUT / f"apify-{sid}.json"
+        if f.exists():
+            spent += json.loads(f.read_text())["log"][0].get("usd") or 0
+            continue
+        if spent + APIFY_RUN > APIFY_BUDGET:
+            print(f"apify      {sid}: not run, ${spent:.2f} spent, one more run would pass ${APIFY_BUDGET}", flush=True)
+            continue
+        ids, calls, log = apify_depth(next(x for x in common.inputs()["searches"] if x["id"] == sid))
+        f.write_text(json.dumps({"ids": ids, "calls": calls, "log": log}))
+        spent += log[0]["usd"]
+        print(f"apify      {sid}: {len(set(ids))} listings ({len(ids)} rows) in 1 run, {log[0]['seconds']:.0f} s, "
+              f"{log[0]['run_status']}, ${log[0]['usd']} (charged {log[0]['charged']}); ${spent:.2f} spent", flush=True)
+    sys.exit()
 
 if sys.argv[1] == "summary":
     out = {}

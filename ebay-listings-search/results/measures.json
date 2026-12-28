@@ -78,8 +78,8 @@
    "usd_per_1000_records": 3.3333,
    "price_basis": "Business: $0.003 a listing (fast item), plus $0.02 a run (Actor start)",
    "price_source": "https://apify.com/memo23/ebay-search-scraper-ppe",
-   "depth_records": null,
-   "depth_calls": null
+   "depth_records": 600.0,
+   "depth_calls": 1.0
   }
  }
 }

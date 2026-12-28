@@ -27,6 +27,15 @@ PRICES = {
 }
 PER_RECORD = {"apify": (0.003, 0.02)}  # (per listing, per run)
 
+# Why an API's depth rests on fewer than the 3 searches, and how Apify's was read (summary.md).
+DEPTH_WHY = {
+    "searchapi": ", \"pokemon charizard card\": our free searches ran out.",
+    "scraperapi": ": its first page failed (500) on \"honda civic brake pads\", its second page on the two others.",
+    "apify": (": one run each, maxItems 600 (eBay's 10 pages of 60) and detailedItems off, as in the run; 600 distinct "
+              "listings on both, the cap: its 600 rows hold no repeat. Its runs charged {usd}; a third would have passed "
+              "this depth's $4.80 budget."),
+}
+
 NAMES = {"lobstr": "lobstr.io", "serpapi": "SerpApi", "searchapi": "SearchApi", "scraperapi": "ScraperAPI",
          "reefapi": "ReefAPI", "apify": "Apify (memo23)"}
 
@@ -97,7 +106,21 @@ def md(res):
         lines.append(f"| {NAMES[v]} | {m['calls']} | {m['availability']}% | {m['records_per_call']} | {m['p50_s']} s | "
                      f"{m['p95_s']} s | {m['usd_per_1000_records']} | {dep} |")
     lines += ["", "Depth: " + ", ".join(res["depth_searches"]) + ", each paged until the API stops or 10 pages; the mean "
-              "of the distinct listings reached and of the calls it took (results/depth.json).", "", "## Prices used", ""]
+              "of the distinct listings reached and of the calls it took, over the searches whose first page answered "
+              "(results/depth.json):", ""]
+    dp = common.ROOT / "results" / "depth.json"
+    depth = json.loads(dp.read_text()) if dp.exists() else {}
+    for v in order:
+        d = depth.get(v)
+        ok = [sid for sid in d["searches"] if sid not in d["first_page_failed"]] if d else []
+        if not d or (len(ok) == len(res["depth_searches"]) and v != "apify"):
+            continue
+        note = f"- {NAMES[v]}: {len(ok)} of {len(res['depth_searches'])} searches" + DEPTH_WHY.get(v, "")
+        if v == "apify":
+            usd = sum(x["pages"][0].get("usd") or 0 for x in d["searches"].values())
+            note = note.replace("{usd}", f"${usd:.2f}")
+        lines.append(note)
+    lines += ["", "## Prices used", ""]
     lines += [f"- {NAMES[v]}: {vs[v]['price_basis']} ({vs[v]['price_source']})" for v in order]
     return "\n".join(lines) + "\n"
 

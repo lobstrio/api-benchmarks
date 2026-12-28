@@ -55,8 +55,10 @@ also opens each listing's page: 63 seconds and $0.32 a search in the article tes
   camera" ran again the same evening: its second page had failed on a network error on our side, no answer, in 0.4 s).
   SearchApi was paged on one search, "pokemon charizard card": our free searches ran out. ScraperAPI's first page
   failed on all three (500) in the run; asked again the same evening, its first page answered on two of them and its
-  second page failed (500) on all three: 72 listings, the mean of the two. Apify's Actor takes no page: one run reading 10 of eBay's pages (600 rows)
-  costs $1.82, over this test's $1 cap for a depth search, not measured.
+  second page failed (500) on all three: 72 listings, the mean of the two. Apify's Actor takes no page: one run per
+  search, with the run's settings (`detailedItems` off) and `maxItems` 600, eBay's 10 pages of 60, counted as one
+  call. At $1.82 a run, it ran on the first two searches ($3.64 charged by its two runs; a third would have passed the
+  $4.80 budget of this depth): 600 distinct listings on both, the cap (its 600 rows hold no repeat).
 
 **Not measured here**: success under load, rate limits, freshness over time, the fields of a listing, relevance.
 Each API is called as its documentation says, with default settings unless noted (`bench/vendors.py`, one class per

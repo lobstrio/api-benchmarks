@@ -6,10 +6,14 @@
 | ReefAPI | 10 | 100.0% | 60.0 | 2.049 s | 3.525 s | 0.0111 | 552.0 (10.0) |
 | lobstr.io | 10 | 100.0% | 212.5 | 2.697 s | 3.277 s | 0.0024 | 2104.3 (10.0) |
 | SearchApi | 10 | 100.0% | 60.0 | 2.832 s | 3.605 s | 0.0167 | 528.0 (10.0) |
-| Apify (memo23) | 10 | 100.0% | 60.0 | 14.79 s | 16.336 s | 3.3333 | not measured |
+| Apify (memo23) | 10 | 100.0% | 60.0 | 14.79 s | 16.336 s | 3.3333 | 600.0 (1.0) |
 | ScraperAPI | 10 | 50.0% | 81.6 | 21.359 s | 56.705 s | 0.0056 | 72.0 (2.0) |
 
-Depth: "pokemon charizard card" on ebay.com, "honda civic brake pads" on ebay.com, "canon ae-1 film camera" on ebay.com, each paged until the API stops or 10 pages; the mean of the distinct listings reached and of the calls it took (results/depth.json).
+Depth: "pokemon charizard card" on ebay.com, "honda civic brake pads" on ebay.com, "canon ae-1 film camera" on ebay.com, each paged until the API stops or 10 pages; the mean of the distinct listings reached and of the calls it took, over the searches whose first page answered (results/depth.json):
+
+- SearchApi: 1 of 3 searches, "pokemon charizard card": our free searches ran out.
+- Apify (memo23): 2 of 3 searches: one run each, maxItems 600 (eBay's 10 pages of 60) and detailedItems off, as in the run; 600 distinct listings on both, the cap: its 600 rows hold no repeat. Its runs charged $3.64; a third would have passed this depth's $4.80 budget.
+- ScraperAPI: 2 of 3 searches: its first page failed (500) on "honda civic brake pads", its second page on the two others.
 
 ## Prices used
 

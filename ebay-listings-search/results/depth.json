@@ -1,4 +1,57 @@
 {
+ "apify": {
+  "searches": {
+   "honda-civic-brake-pads": {
+    "listings": 600,
+    "rows": 600,
+    "calls": 1,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 55.049,
+      "listings": 600,
+      "run_status": "SUCCEEDED",
+      "charged": {
+       "detail-item": 0,
+       "fast-item": 600,
+       "sold-summary": 0,
+       "apify-actor-start": 1,
+       "review": 0
+      },
+      "usd": 1.82,
+      "run_id": "hPbuqPZt3CAfjJher"
+     }
+    ]
+   },
+   "pokemon-charizard-card": {
+    "listings": 600,
+    "rows": 600,
+    "calls": 1,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 50.578,
+      "listings": 600,
+      "run_status": "SUCCEEDED",
+      "charged": {
+       "detail-item": 0,
+       "fast-item": 600,
+       "sold-summary": 0,
+       "apify-actor-start": 1,
+       "review": 0
+      },
+      "usd": 1.82,
+      "run_id": "mfRdgmLsVbNEdRO2m"
+     }
+    ]
+   }
+  },
+  "first_page_failed": [],
+  "mean_listings": 600.0,
+  "mean_calls": 1.0
+ },
  "lobstr": {
   "searches": {
    "canon-ae-1-film-camera": {
