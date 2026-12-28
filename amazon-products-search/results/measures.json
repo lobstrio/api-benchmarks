@@ -1,0 +1,97 @@
+{
+ "operation": "amazon/products/search",
+ "ran": "2026-12-28",
+ "searches": 10,
+ "unit": "products",
+ "depth_searches": [
+  "\"wireless earbuds\" on amazon.com",
+  "\"air fryer\" on amazon.com",
+  "\"dog food\" on amazon.com"
+ ],
+ "vendors": {
+  "lobstr": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 27,
+   "p50_s": 8.187,
+   "p95_s": 9.896,
+   "usd_per_1000_records": 0.0185,
+   "price_basis": "Team $500 a month for 1,000,000 credits, 1 credit a call",
+   "price_source": "https://www.lobstr.io/pricing",
+   "depth_records": 210.3,
+   "depth_calls": 10.0
+  },
+  "rainforest": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 52.8,
+   "p50_s": 5.77,
+   "p95_s": 10.284,
+   "usd_per_1000_records": 0.0085,
+   "price_basis": "Volume $9,000 a month billed monthly for 20,000,000 credits, 1 credit a search",
+   "price_source": "https://trajectdata.com/pricing/rainforest-api",
+   "depth_records": 224.3,
+   "depth_calls": 9.0
+  },
+  "serpapi": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 43.2,
+   "p50_s": 1.856,
+   "p95_s": 7.179,
+   "usd_per_1000_records": 0.0455,
+   "price_basis": "Cloud 54M $106,050 a month for 54,000,000 searches, 1 search a call",
+   "price_source": "https://serpapi.com/pricing",
+   "depth_records": 210.0,
+   "depth_calls": 9.0
+  },
+  "scraperapi": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 41.4,
+   "p50_s": 2.885,
+   "p95_s": 33.015,
+   "usd_per_1000_records": 0.0111,
+   "price_basis": "Advanced $1,975 a month billed monthly for 21,500,000 credits, 5 credits an Amazon call",
+   "price_source": "https://www.scraperapi.com/pricing/",
+   "depth_records": 190.7,
+   "depth_calls": 9.0
+  },
+  "hasdata": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 51.7,
+   "p50_s": 2.674,
+   "p95_s": 3.146,
+   "usd_per_1000_records": 0.0161,
+   "price_basis": "Growth $249 a month billed monthly for 3,000,000 credits (the same rate up to 20,000,000), 10 credits a call",
+   "price_source": "https://hasdata.com/prices",
+   "depth_records": 195.7,
+   "depth_calls": 9.3
+  },
+  "rapidapi": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 38.4,
+   "p50_s": 2.755,
+   "p95_s": 3.756,
+   "usd_per_1000_records": 0.0104,
+   "price_basis": "Real-Time Amazon Data (Mega) on RapidAPI, MEGA $2,000 a month for 5,000,000 requests, 1 request a call",
+   "price_source": "https://rapidapi.com/letscrape-6bRBa3QguO5/api/real-time-amazon-data-mega/pricing",
+   "depth_records": 204.7,
+   "depth_calls": 9.3
+  },
+  "apify": {
+   "calls": 8,
+   "availability": 100.0,
+   "records_per_call": 36.4,
+   "p50_s": 7.184,
+   "p95_s": 20.374,
+   "usd_per_1000_records": 3.0,
+   "price_basis": "Business: $0.003 a result (pay per event, no fee per run)",
+   "price_source": "https://apify.com/junglee/amazon-crawler",
+   "depth_records": null,
+   "depth_calls": null
+  }
+ }
+}

@@ -1,0 +1,1482 @@
+{
+ "hasdata": {
+  "searches": {
+   "air-fryer": {
+    "products": 143,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 2.101,
+      "products": 26,
+      "new": 26,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 2.424,
+      "products": 21,
+      "new": 13,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.966,
+      "products": 22,
+      "new": 12,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 2.128,
+      "products": 21,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 2.41,
+      "products": 22,
+      "new": 17,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 1.735,
+      "products": 16,
+      "new": 10,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.077,
+      "products": 22,
+      "new": 13,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 2.668,
+      "products": 22,
+      "new": 13,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 2.379,
+      "products": 22,
+      "new": 9,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 2.247,
+      "products": 22,
+      "new": 15,
+      "void": false
+     }
+    ]
+   },
+   "dog-food": {
+    "products": 293,
+    "calls": 8,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 2.445,
+      "products": 65,
+      "new": 65,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 2.673,
+      "products": 54,
+      "new": 49,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 7.587,
+      "products": 54,
+      "new": 45,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 5.796,
+      "products": 54,
+      "new": 39,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 2.988,
+      "products": 54,
+      "new": 45,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 4.073,
+      "products": 54,
+      "new": 38,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.431,
+      "products": 24,
+      "new": 12,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 2.147,
+      "products": 6,
+      "new": 0,
+      "void": false
+     }
+    ]
+   },
+   "wireless-earbuds": {
+    "products": 151,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 2.86,
+      "products": 25,
+      "new": 25,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 2.146,
+      "products": 22,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.612,
+      "products": 21,
+      "new": 18,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 2.646,
+      "products": 26,
+      "new": 10,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 2.375,
+      "products": 24,
+      "new": 18,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 2.469,
+      "products": 21,
+      "new": 12,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.55,
+      "products": 19,
+      "new": 14,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 2.947,
+      "products": 21,
+      "new": 11,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 4.208,
+      "products": 21,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 2.085,
+      "products": 21,
+      "new": 13,
+      "void": false
+     }
+    ]
+   }
+  },
+  "mean_products": 195.7,
+  "mean_calls": 9.3
+ },
+ "lobstr": {
+  "searches": {
+   "air-fryer": {
+    "products": 205,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 8.636,
+      "products": 30,
+      "new": 30,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 4.994,
+      "products": 27,
+      "new": 21,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 5.546,
+      "products": 29,
+      "new": 19,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 5.236,
+      "products": 23,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 4.823,
+      "products": 29,
+      "new": 21,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 4.815,
+      "products": 30,
+      "new": 20,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 5.483,
+      "products": 30,
+      "new": 20,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 10.214,
+      "products": 30,
+      "new": 18,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 5.045,
+      "products": 30,
+      "new": 23,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 4.189,
+      "products": 30,
+      "new": 18,
+      "void": false
+     }
+    ]
+   },
+   "dog-food": {
+    "products": 213,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 8.969,
+      "products": 32,
+      "new": 32,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 5.718,
+      "products": 30,
+      "new": 23,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 5.497,
+      "products": 30,
+      "new": 24,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 5.566,
+      "products": 28,
+      "new": 21,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 5.6,
+      "products": 29,
+      "new": 18,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 31.597,
+      "products": 29,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 6.038,
+      "products": 28,
+      "new": 20,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 5.377,
+      "products": 28,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 5.501,
+      "products": 25,
+      "new": 18,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 5.523,
+      "products": 35,
+      "new": 26,
+      "void": false
+     }
+    ]
+   },
+   "wireless-earbuds": {
+    "products": 213,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 9.808,
+      "products": 27,
+      "new": 27,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 6.397,
+      "products": 31,
+      "new": 21,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 6.789,
+      "products": 31,
+      "new": 19,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 8.35,
+      "products": 33,
+      "new": 19,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 5.496,
+      "products": 35,
+      "new": 21,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 4.783,
+      "products": 32,
+      "new": 20,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 4.86,
+      "products": 32,
+      "new": 27,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 6.839,
+      "products": 33,
+      "new": 22,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 4.674,
+      "products": 37,
+      "new": 18,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 5.27,
+      "products": 34,
+      "new": 19,
+      "void": false
+     }
+    ]
+   }
+  },
+  "mean_products": 210.3,
+  "mean_calls": 10.0
+ },
+ "rainforest": {
+  "searches": {
+   "air-fryer": {
+    "products": 176,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 2.649,
+      "products": 28,
+      "new": 28,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 4.115,
+      "products": 36,
+      "new": 26,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 6.5,
+      "products": 36,
+      "new": 18,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 4.154,
+      "products": 37,
+      "new": 10,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 3.302,
+      "products": 24,
+      "new": 14,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 13.262,
+      "products": 38,
+      "new": 18,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 5.288,
+      "products": 23,
+      "new": 21,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 4.759,
+      "products": 37,
+      "new": 9,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 5.077,
+      "products": 37,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 3.764,
+      "products": 38,
+      "new": 17,
+      "void": false
+     }
+    ]
+   },
+   "dog-food": {
+    "products": 313,
+    "calls": 7,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 16.691,
+      "products": 69,
+      "new": 69,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 8.683,
+      "products": 51,
+      "new": 42,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 4.914,
+      "products": 51,
+      "new": 43,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 6.801,
+      "products": 49,
+      "new": 46,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 4.902,
+      "products": 71,
+      "new": 52,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 11.992,
+      "products": 59,
+      "new": 45,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 7.839,
+      "products": 40,
+      "new": 16,
+      "void": false
+     }
+    ]
+   },
+   "wireless-earbuds": {
+    "products": 184,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 6.124,
+      "products": 34,
+      "new": 34,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 5.746,
+      "products": 34,
+      "new": 21,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 7.773,
+      "products": 23,
+      "new": 19,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 6.397,
+      "products": 35,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 3.895,
+      "products": 41,
+      "new": 13,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 14.248,
+      "products": 38,
+      "new": 18,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 9.269,
+      "products": 18,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 4.172,
+      "products": 35,
+      "new": 10,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 12.885,
+      "products": 39,
+      "new": 20,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 4.996,
+      "products": 38,
+      "new": 18,
+      "void": false
+     }
+    ]
+   }
+  },
+  "mean_products": 224.3,
+  "mean_calls": 9.0
+ },
+ "rapidapi": {
+  "searches": {
+   "air-fryer": {
+    "products": 157,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 2.061,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 2.897,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.325,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 2.695,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 4.201,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 2.769,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 3.467,
+      "products": 16,
+      "new": 14,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 4.843,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 2.082,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 2.889,
+      "products": 16,
+      "new": 15,
+      "void": false
+     }
+    ]
+   },
+   "dog-food": {
+    "products": 300,
+    "calls": 8,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 2.318,
+      "products": 48,
+      "new": 48,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 3.293,
+      "products": 48,
+      "new": 48,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.72,
+      "products": 48,
+      "new": 45,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 5.783,
+      "products": 48,
+      "new": 48,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 2.53,
+      "products": 48,
+      "new": 47,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 5.706,
+      "products": 48,
+      "new": 46,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.377,
+      "products": 18,
+      "new": 18,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 1.825,
+      "products": 0,
+      "new": 0,
+      "void": false
+     }
+    ]
+   },
+   "wireless-earbuds": {
+    "products": 157,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 3.329,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 2.095,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.454,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 2.385,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 1.992,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 2.909,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.965,
+      "products": 16,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 2.58,
+      "products": 16,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 2.51,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 9.945,
+      "products": 16,
+      "new": 15,
+      "void": false
+     }
+    ]
+   }
+  },
+  "mean_products": 204.7,
+  "mean_calls": 9.3
+ },
+ "scraperapi": {
+  "searches": {
+   "air-fryer": {
+    "products": 158,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 1.801,
+      "products": 20,
+      "new": 20,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 5.035,
+      "products": 21,
+      "new": 19,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.056,
+      "products": 21,
+      "new": 19,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 17.883,
+      "products": 21,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 5.223,
+      "products": 17,
+      "new": 14,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 5.334,
+      "products": 16,
+      "new": 12,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 5.788,
+      "products": 21,
+      "new": 9,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 12.347,
+      "products": 17,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 1.788,
+      "products": 26,
+      "new": 19,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 2.647,
+      "products": 17,
+      "new": 15,
+      "void": false
+     }
+    ]
+   },
+   "dog-food": {
+    "products": 271,
+    "calls": 7,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 2.445,
+      "products": 49,
+      "new": 49,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 1.881,
+      "products": 49,
+      "new": 44,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.574,
+      "products": 49,
+      "new": 31,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 3.564,
+      "products": 49,
+      "new": 48,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 2.239,
+      "products": 49,
+      "new": 47,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 3.484,
+      "products": 49,
+      "new": 37,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.203,
+      "products": 19,
+      "new": 15,
+      "void": false
+     }
+    ]
+   },
+   "wireless-earbuds": {
+    "products": 143,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 5.955,
+      "products": 18,
+      "new": 18,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 4.334,
+      "products": 17,
+      "new": 14,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.35,
+      "products": 17,
+      "new": 13,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 5.349,
+      "products": 17,
+      "new": 13,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 4.389,
+      "products": 21,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 4.763,
+      "products": 17,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.111,
+      "products": 17,
+      "new": 9,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 2.595,
+      "products": 21,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 19.534,
+      "products": 17,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 2.253,
+      "products": 22,
+      "new": 16,
+      "void": false
+     }
+    ]
+   }
+  },
+  "mean_products": 190.7,
+  "mean_calls": 9.0
+ },
+ "serpapi": {
+  "searches": {
+   "air-fryer": {
+    "products": 156,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 0.471,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 2.86,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 1.196,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 1.727,
+      "products": 17,
+      "new": 14,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 1.739,
+      "products": 19,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 1.157,
+      "products": 16,
+      "new": 13,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 1.482,
+      "products": 16,
+      "new": 13,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 1.675,
+      "products": 31,
+      "new": 24,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 2.156,
+      "products": 22,
+      "new": 12,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 5.436,
+      "products": 29,
+      "new": 17,
+      "void": false
+     }
+    ]
+   },
+   "dog-food": {
+    "products": 314,
+    "calls": 7,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 0.114,
+      "products": 48,
+      "new": 48,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 1.595,
+      "products": 48,
+      "new": 48,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.81,
+      "products": 48,
+      "new": 46,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 1.313,
+      "products": 48,
+      "new": 48,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 2.63,
+      "products": 48,
+      "new": 48,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 2.323,
+      "products": 48,
+      "new": 45,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.098,
+      "products": 39,
+      "new": 31,
+      "void": false
+     }
+    ]
+   },
+   "wireless-earbuds": {
+    "products": 160,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 0.514,
+      "products": 27,
+      "new": 27,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 1.327,
+      "products": 16,
+      "new": 14,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 1.716,
+      "products": 31,
+      "new": 18,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 1.866,
+      "products": 31,
+      "new": 12,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 1.314,
+      "products": 16,
+      "new": 16,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 2.141,
+      "products": 28,
+      "new": 14,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.715,
+      "products": 16,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 1.82,
+      "products": 16,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 1.805,
+      "products": 16,
+      "new": 15,
+      "void": false
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 1.929,
+      "products": 16,
+      "new": 14,
+      "void": false
+     }
+    ]
+   }
+  },
+  "mean_products": 210.0,
+  "mean_calls": 9.0
+ }
+}

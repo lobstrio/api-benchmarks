@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-28",
+ "operation": "amazon/products/search",
+ "site": "amazon.com",
+ "searches": [
+  {"id": "air-fryer", "query": "air fryer", "kind": "kitchen"},
+  {"id": "iphone-case", "query": "iphone case", "kind": "phone accessory"},
+  {"id": "lego-sets", "query": "lego sets", "kind": "toy"},
+  {"id": "running-shoes-men", "query": "running shoes men", "kind": "shoes"},
+  {"id": "dog-food", "query": "dog food", "kind": "pet"},
+  {"id": "yoga-mat", "query": "yoga mat", "kind": "sports"},
+  {"id": "vitamin-d3", "query": "vitamin d3", "kind": "health"},
+  {"id": "wireless-earbuds", "query": "wireless earbuds", "kind": "electronics"},
+  {"id": "office-chair", "query": "office chair", "kind": "furniture"},
+  {"id": "electric-toothbrush", "query": "electric toothbrush", "kind": "personal care"}
+ ],
+ "depth": ["wireless-earbuds", "air-fryer", "dog-food"]
+}
