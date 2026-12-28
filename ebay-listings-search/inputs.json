@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-28",
+ "operation": "ebay/listings/search",
+ "site": "ebay.com",
+ "searches": [
+  {
+   "id": "pokemon-charizard-card",
+   "query": "pokemon charizard card",
+   "kind": "a collectible card"
+  },
+  {
+   "id": "iphone-13-pro-max-unlocked",
+   "query": "iphone 13 pro max unlocked",
+   "kind": "a used phone"
+  },
+  {
+   "id": "honda-civic-brake-pads",
+   "query": "honda civic brake pads",
+   "kind": "a car part"
+  },
+  {
+   "id": "morgan-silver-dollar",
+   "query": "morgan silver dollar",
+   "kind": "a coin"
+  },
+  {
+   "id": "air-jordan-1-retro-high",
+   "query": "air jordan 1 retro high",
+   "kind": "sneakers"
+  },
+  {
+   "id": "nintendo-switch-oled",
+   "query": "nintendo switch oled",
+   "kind": "a game console"
+  },
+  {
+   "id": "canon-ae-1-film-camera",
+   "query": "canon ae-1 film camera",
+   "kind": "a vintage camera"
+  },
+  {
+   "id": "dewalt-20v-drill",
+   "query": "dewalt 20v drill",
+   "kind": "a power tool"
+  },
+  {
+   "id": "vintage-levis-501-jeans",
+   "query": "vintage levis 501 jeans",
+   "kind": "vintage clothing"
+  },
+  {
+   "id": "lego-star-wars-millennium-falcon",
+   "query": "lego star wars millennium falcon",
+   "kind": "a toy set"
+  }
+ ]
+}

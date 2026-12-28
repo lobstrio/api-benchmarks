@@ -1,0 +1,750 @@
+{
+ "lobstr": {
+  "searches": {
+   "canon-ae-1-film-camera": {
+    "listings": 2116,
+    "rows": 2135,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 2.446,
+      "listings": 213
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 6.411,
+      "listings": 213
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 8.378,
+      "listings": 213
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 2.195,
+      "listings": 213
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 2.547,
+      "listings": 213
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 2.072,
+      "listings": 214
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.109,
+      "listings": 214
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 2.317,
+      "listings": 214
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 2.655,
+      "listings": 214
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 5.273,
+      "listings": 214
+     }
+    ]
+   },
+   "honda-civic-brake-pads": {
+    "listings": 2116,
+    "rows": 2125,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 4.149,
+      "listings": 213
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 3.324,
+      "listings": 213
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 3.077,
+      "listings": 213
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 10.185,
+      "listings": 213
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 25.006,
+      "listings": 213
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 6.378,
+      "listings": 212
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 4.255,
+      "listings": 212
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 2.983,
+      "listings": 212
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 5.127,
+      "listings": 212
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 7.768,
+      "listings": 212
+     }
+    ]
+   },
+   "pokemon-charizard-card": {
+    "listings": 2081,
+    "rows": 2135,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 3.315,
+      "listings": 213
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 3.268,
+      "listings": 213
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.533,
+      "listings": 213
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 2.362,
+      "listings": 213
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 2.647,
+      "listings": 213
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 2.591,
+      "listings": 214
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.669,
+      "listings": 214
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 2.824,
+      "listings": 214
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 2.791,
+      "listings": 214
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 2.591,
+      "listings": 214
+     }
+    ]
+   }
+  },
+  "first_page_failed": [],
+  "mean_listings": 2104.3,
+  "mean_calls": 10.0
+ },
+ "reefapi": {
+  "searches": {
+   "canon-ae-1-film-camera": {
+    "listings": 519,
+    "rows": 600,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 2.021,
+      "listings": 60
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 2.022,
+      "listings": 60
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 1.711,
+      "listings": 60
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 1.947,
+      "listings": 60
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 3.946,
+      "listings": 60
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 1.789,
+      "listings": 60
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 1.838,
+      "listings": 60
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 1.544,
+      "listings": 60
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 4.539,
+      "listings": 60
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 4.79,
+      "listings": 60
+     }
+    ]
+   },
+   "honda-civic-brake-pads": {
+    "listings": 589,
+    "rows": 600,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 2.451,
+      "listings": 60
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 2.341,
+      "listings": 60
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.574,
+      "listings": 60
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 2.328,
+      "listings": 60
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 1.728,
+      "listings": 60
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 1.88,
+      "listings": 60
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.13,
+      "listings": 60
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 2.101,
+      "listings": 60
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 2.084,
+      "listings": 60
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 2.145,
+      "listings": 60
+     }
+    ]
+   },
+   "pokemon-charizard-card": {
+    "listings": 548,
+    "rows": 600,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 8.868,
+      "listings": 60
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 3.193,
+      "listings": 60
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.547,
+      "listings": 60
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 2.401,
+      "listings": 60
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 2.443,
+      "listings": 60
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 3.026,
+      "listings": 60
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 1.937,
+      "listings": 60
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 2.202,
+      "listings": 60
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 2.364,
+      "listings": 60
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 2.215,
+      "listings": 60
+     }
+    ]
+   }
+  },
+  "first_page_failed": [],
+  "mean_listings": 552.0,
+  "mean_calls": 10.0
+ },
+ "scraperapi": {
+  "searches": {
+   "canon-ae-1-film-camera": {
+    "listings": 0,
+    "rows": 0,
+    "calls": 1,
+    "pages": [
+     {
+      "page": 1,
+      "status": 500,
+      "seconds": 56.893,
+      "listings": 0
+     }
+    ]
+   },
+   "honda-civic-brake-pads": {
+    "listings": 0,
+    "rows": 0,
+    "calls": 1,
+    "pages": [
+     {
+      "page": 1,
+      "status": 500,
+      "seconds": 57.089,
+      "listings": 0
+     }
+    ]
+   },
+   "pokemon-charizard-card": {
+    "listings": 0,
+    "rows": 0,
+    "calls": 1,
+    "pages": [
+     {
+      "page": 1,
+      "status": 500,
+      "seconds": 57.488,
+      "listings": 0
+     }
+    ]
+   }
+  },
+  "first_page_failed": [
+   "canon-ae-1-film-camera",
+   "honda-civic-brake-pads",
+   "pokemon-charizard-card"
+  ],
+  "mean_listings": null,
+  "mean_calls": null
+ },
+ "searchapi": {
+  "searches": {
+   "pokemon-charizard-card": {
+    "listings": 528,
+    "rows": 600,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 3.816,
+      "listings": 60
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 2.331,
+      "listings": 60
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.404,
+      "listings": 60
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 2.992,
+      "listings": 60
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 2.205,
+      "listings": 60
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 2.018,
+      "listings": 60
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.267,
+      "listings": 60
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 3.987,
+      "listings": 60
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 3.131,
+      "listings": 60
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 2.494,
+      "listings": 60
+     }
+    ]
+   }
+  },
+  "first_page_failed": [],
+  "mean_listings": 528.0,
+  "mean_calls": 10.0
+ },
+ "serpapi": {
+  "searches": {
+   "canon-ae-1-film-camera": {
+    "listings": 465,
+    "rows": 600,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 0.58,
+      "listings": 60
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 2.121,
+      "listings": 60
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 1.602,
+      "listings": 60
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 2.002,
+      "listings": 60
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 1.803,
+      "listings": 60
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 1.8,
+      "listings": 60
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 1.589,
+      "listings": 60
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 1.699,
+      "listings": 60
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 2.685,
+      "listings": 60
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 1.899,
+      "listings": 60
+     }
+    ]
+   },
+   "honda-civic-brake-pads": {
+    "listings": 482,
+    "rows": 600,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 0.267,
+      "listings": 60
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 1.989,
+      "listings": 60
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 4.378,
+      "listings": 60
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 3.175,
+      "listings": 60
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 1.836,
+      "listings": 60
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 2.092,
+      "listings": 60
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 2.485,
+      "listings": 60
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 2.26,
+      "listings": 60
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 1.779,
+      "listings": 60
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 1.982,
+      "listings": 60
+     }
+    ]
+   },
+   "pokemon-charizard-card": {
+    "listings": 472,
+    "rows": 600,
+    "calls": 10,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 0.271,
+      "listings": 60
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 1.933,
+      "listings": 60
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 1.565,
+      "listings": 60
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 1.8,
+      "listings": 60
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 2.234,
+      "listings": 60
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 2.661,
+      "listings": 60
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 1.676,
+      "listings": 60
+     },
+     {
+      "page": 8,
+      "status": 200,
+      "seconds": 2.007,
+      "listings": 60
+     },
+     {
+      "page": 9,
+      "status": 200,
+      "seconds": 1.995,
+      "listings": 60
+     },
+     {
+      "page": 10,
+      "status": 200,
+      "seconds": 2.076,
+      "listings": 60
+     }
+    ]
+   }
+  },
+  "first_page_failed": [],
+  "mean_listings": 473.0,
+  "mean_calls": 10.0
+ }
+}

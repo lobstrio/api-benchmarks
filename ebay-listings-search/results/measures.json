@@ -1,0 +1,85 @@
+{
+ "operation": "ebay/listings/search",
+ "ran": "2026-12-28",
+ "searches": 10,
+ "unit": "listings",
+ "depth_searches": [
+  "\"pokemon charizard card\" on ebay.com",
+  "\"honda civic brake pads\" on ebay.com",
+  "\"canon ae-1 film camera\" on ebay.com"
+ ],
+ "vendors": {
+  "lobstr": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 212.5,
+   "p50_s": 2.697,
+   "p95_s": 3.277,
+   "usd_per_1000_records": 0.0024,
+   "price_basis": "Team $500 a month for 1,000,000 credits, 1 credit a call",
+   "price_source": "https://www.lobstr.io/pricing",
+   "depth_records": 2104.3,
+   "depth_calls": 10.0
+  },
+  "serpapi": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 60.0,
+   "p50_s": 1.926,
+   "p95_s": 2.525,
+   "usd_per_1000_records": 0.0327,
+   "price_basis": "Cloud 54M $106,050 a month for 54,000,000 searches, 1 search a call",
+   "price_source": "https://serpapi.com/pricing",
+   "depth_records": 473.0,
+   "depth_calls": 10.0
+  },
+  "searchapi": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 60.0,
+   "p50_s": 2.832,
+   "p95_s": 3.605,
+   "usd_per_1000_records": 0.0167,
+   "price_basis": "Octo 5M $5,000 a month for 5,000,000 searches, 1 search a call",
+   "price_source": "https://www.searchapi.io/pricing",
+   "depth_records": 528.0,
+   "depth_calls": 10.0
+  },
+  "scraperapi": {
+   "calls": 10,
+   "availability": 50.0,
+   "records_per_call": 81.6,
+   "p50_s": 21.359,
+   "p95_s": 56.705,
+   "usd_per_1000_records": 0.0056,
+   "price_basis": "Advanced $1,975 a month for 21,500,000 credits, 5 credits an eBay call",
+   "price_source": "https://www.scraperapi.com/pricing/",
+   "depth_records": null,
+   "depth_calls": null
+  },
+  "reefapi": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 60.0,
+   "p50_s": 2.049,
+   "p95_s": 3.525,
+   "usd_per_1000_records": 0.0111,
+   "price_basis": "Enterprise $200 a month for 300,000 credits, 1 credit a search",
+   "price_source": "https://reefapi.com/pricing",
+   "depth_records": 552.0,
+   "depth_calls": 10.0
+  },
+  "apify": {
+   "calls": 10,
+   "availability": 100.0,
+   "records_per_call": 60.0,
+   "p50_s": 14.79,
+   "p95_s": 16.336,
+   "usd_per_1000_records": 3.3333,
+   "price_basis": "Business: $0.003 a listing (fast item), plus $0.02 a run (Actor start)",
+   "price_source": "https://apify.com/memo23/ebay-search-scraper-ppe",
+   "depth_records": null,
+   "depth_calls": null
+  }
+ }
+}
