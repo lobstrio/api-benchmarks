@@ -1,0 +1,547 @@
+{
+ "P": {
+  "lobstr": {
+   "asked": 10,
+   "answered": 10,
+   "median_s": 2.1,
+   "records": 10,
+   "per_call": 1.0,
+   "fields": [
+    "name",
+    "bio",
+    "links",
+    "followers",
+    "following",
+    "verified",
+    "picture",
+    "highlights"
+   ],
+   "missing": [
+    "posts",
+    "category"
+   ],
+   "per_1000": 0.5
+  },
+  "unipile": {
+   "asked": 10,
+   "answered": 10,
+   "median_s": 4.2,
+   "records": 10,
+   "per_call": 1.0,
+   "fields": [
+    "name",
+    "bio",
+    "links",
+    "followers",
+    "following",
+    "posts",
+    "verified",
+    "category",
+    "picture"
+   ],
+   "missing": [
+    "highlights"
+   ],
+   "per_1000": null
+  },
+  "apify": {
+   "asked": 10,
+   "answered": 10,
+   "median_s": 7.6,
+   "records": 10,
+   "per_call": 1.0,
+   "fields": [
+    "name",
+    "bio",
+    "links",
+    "followers",
+    "following",
+    "posts",
+    "verified",
+    "category",
+    "picture"
+   ],
+   "missing": [
+    "highlights"
+   ],
+   "per_1000": 1.6
+  },
+  "brightdata": {
+   "asked": 10,
+   "answered": 10,
+   "median_s": 3.2,
+   "records": 10,
+   "per_call": 1.0,
+   "fields": [
+    "name",
+    "bio",
+    "links",
+    "followers",
+    "following",
+    "posts",
+    "verified",
+    "picture",
+    "highlights"
+   ],
+   "missing": [
+    "category"
+   ],
+   "per_1000": 1.3
+  },
+  "scrapecreators": {
+   "asked": 10,
+   "answered": 10,
+   "median_s": 4.1,
+   "records": 10,
+   "per_call": 1.0,
+   "fields": [
+    "name",
+    "bio",
+    "links",
+    "followers",
+    "following",
+    "posts",
+    "verified",
+    "category",
+    "picture",
+    "highlights"
+   ],
+   "missing": [],
+   "per_1000": 0.994
+  },
+  "rocketapi": {
+   "asked": 10,
+   "answered": 10,
+   "median_s": 0.9,
+   "records": 10,
+   "per_call": 1.0,
+   "fields": [
+    "name",
+    "bio",
+    "links",
+    "followers",
+    "following",
+    "posts",
+    "verified",
+    "category",
+    "picture"
+   ],
+   "missing": [
+    "highlights"
+   ],
+   "per_1000": 0.533
+  },
+  "hasdata": {
+   "asked": 10,
+   "answered": 10,
+   "median_s": 3.1,
+   "records": 10,
+   "per_call": 1.0,
+   "fields": [
+    "name",
+    "bio",
+    "links",
+    "followers",
+    "following",
+    "posts",
+    "verified",
+    "picture",
+    "highlights"
+   ],
+   "missing": [
+    "category"
+   ],
+   "per_1000": 0.693
+  }
+ },
+ "T": {
+  "lobstr": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 28.5,
+   "records": 36,
+   "per_call": 12.0,
+   "fields": [
+    "link",
+    "type",
+    "caption",
+    "image",
+    "likes",
+    "comments",
+    "date"
+   ],
+   "missing": [
+    "pinned"
+   ],
+   "per_1000": 0.542
+  },
+  "unipile": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 5.4,
+   "records": 36,
+   "per_call": 12.0,
+   "fields": [
+    "link",
+    "type",
+    "caption",
+    "image",
+    "likes",
+    "comments",
+    "date"
+   ],
+   "missing": [
+    "pinned"
+   ],
+   "per_1000": null
+  },
+  "apify": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 15.2,
+   "records": 36,
+   "per_call": 12.0,
+   "fields": [
+    "link",
+    "type",
+    "caption",
+    "image",
+    "likes",
+    "comments",
+    "date",
+    "pinned"
+   ],
+   "missing": [],
+   "per_1000": 1.6
+  },
+  "brightdata": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 72.1,
+   "records": 36,
+   "per_call": 12.0,
+   "fields": [
+    "link",
+    "type",
+    "caption",
+    "image",
+    "likes",
+    "comments",
+    "date"
+   ],
+   "missing": [
+    "pinned"
+   ],
+   "per_1000": 1.3
+  },
+  "scrapecreators": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 4.7,
+   "records": 36,
+   "per_call": 12.0,
+   "fields": [
+    "link",
+    "type",
+    "caption",
+    "image",
+    "likes",
+    "comments",
+    "date"
+   ],
+   "missing": [
+    "pinned"
+   ],
+   "per_1000": 0.083
+  },
+  "rocketapi": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 2.3,
+   "records": 36,
+   "per_call": 12.0,
+   "fields": [
+    "link",
+    "type",
+    "caption",
+    "image",
+    "likes",
+    "comments",
+    "date",
+    "pinned"
+   ],
+   "missing": [],
+   "per_1000": 0.044
+  },
+  "hasdata": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 5.6,
+   "records": 36,
+   "per_call": 12.0,
+   "fields": [
+    "link",
+    "type",
+    "caption",
+    "image",
+    "likes",
+    "comments",
+    "date"
+   ],
+   "missing": [
+    "pinned"
+   ],
+   "per_1000": 0.058
+  }
+ },
+ "C": {
+  "lobstr": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 2.8,
+   "records": 63,
+   "per_call": 21.0,
+   "fields": [
+    "id",
+    "text",
+    "author",
+    "date",
+    "likes"
+   ],
+   "missing": [
+    "replies"
+   ],
+   "per_1000": 0.024
+  },
+  "unipile": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 3.3,
+   "records": 30,
+   "per_call": 10.0,
+   "fields": [
+    "id",
+    "text",
+    "author",
+    "date",
+    "likes",
+    "replies"
+   ],
+   "missing": [],
+   "per_1000": null
+  },
+  "apify": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 7.9,
+   "records": 36,
+   "per_call": 12.0,
+   "fields": [
+    "id",
+    "text",
+    "author",
+    "date",
+    "likes"
+   ],
+   "missing": [
+    "replies"
+   ],
+   "per_1000": 1.9
+  },
+  "brightdata": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 51.4,
+   "records": 30,
+   "per_call": 10.0,
+   "fields": [
+    "id",
+    "text",
+    "author",
+    "date",
+    "likes",
+    "replies"
+   ],
+   "missing": [],
+   "per_1000": 1.3
+  },
+  "scrapecreators": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 3.8,
+   "records": 30,
+   "per_call": 10.0,
+   "fields": [
+    "id",
+    "text",
+    "author",
+    "date",
+    "likes"
+   ],
+   "missing": [
+    "replies"
+   ],
+   "per_1000": 0.099
+  },
+  "rocketapi": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 2.7,
+   "records": 45,
+   "per_call": 15.0,
+   "fields": [
+    "id",
+    "text",
+    "author",
+    "date",
+    "likes",
+    "replies"
+   ],
+   "missing": [],
+   "per_1000": 0.036
+  },
+  "hasdata": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 2.1,
+   "records": 31,
+   "per_call": 10.3,
+   "fields": [
+    "id",
+    "text",
+    "author",
+    "date",
+    "likes"
+   ],
+   "missing": [
+    "replies"
+   ],
+   "per_1000": 0.067
+  }
+ },
+ "H": {
+  "lobstr": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 3.0,
+   "records": 72,
+   "per_call": 24.0,
+   "fields": [
+    "link",
+    "caption",
+    "likes",
+    "comments",
+    "date",
+    "author"
+   ],
+   "missing": [],
+   "per_1000": 0.021
+  },
+  "unipile": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 17.2,
+   "records": 72,
+   "per_call": 24.0,
+   "fields": [
+    "link",
+    "caption",
+    "likes",
+    "comments",
+    "date",
+    "author"
+   ],
+   "missing": [],
+   "per_1000": null
+  },
+  "apify": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 4.0,
+   "records": 28,
+   "per_call": 9.3,
+   "fields": [
+    "link",
+    "caption",
+    "likes",
+    "comments",
+    "date",
+    "author"
+   ],
+   "missing": [],
+   "per_1000": 1.9
+  },
+  "scrapecreators": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 3.6,
+   "records": 36,
+   "per_call": 12.0,
+   "fields": [
+    "link",
+    "caption",
+    "author"
+   ],
+   "missing": [
+    "likes",
+    "comments",
+    "date"
+   ],
+   "per_1000": 0.083
+  },
+  "rocketapi": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 6.9,
+   "records": 88,
+   "per_call": 29.3,
+   "fields": [
+    "link",
+    "caption",
+    "likes",
+    "comments",
+    "date",
+    "author"
+   ],
+   "missing": [],
+   "per_1000": 0.018
+  },
+  "hasdata": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 3.1,
+   "records": 36,
+   "per_call": 12.0,
+   "fields": [
+    "link",
+    "caption",
+    "date",
+    "author"
+   ],
+   "missing": [
+    "likes",
+    "comments"
+   ],
+   "per_1000": 0.058
+  }
+ },
+ "F": {
+  "unipile": {
+   "asked": 3,
+   "answered": 3,
+   "median_s": 3.0,
+   "records": 143,
+   "per_call": 47.7,
+   "fields": [
+    "username",
+    "name",
+    "picture"
+   ],
+   "missing": [
+    "verified",
+    "private"
+   ],
+   "per_1000": null
+  }
+ }
+}

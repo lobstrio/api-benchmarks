@@ -1,0 +1,16 @@
+{
+ "T/natgeo-1": {
+  "status": "ready",
+  "records": 12,
+  "errors": 0,
+  "error_codes": null,
+  "collection_duration": 81081
+ },
+ "T/nike-1": {
+  "status": "ready",
+  "records": 12,
+  "errors": 0,
+  "error_codes": null,
+  "collection_duration": 60154
+ }
+}

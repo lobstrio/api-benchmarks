@@ -1,0 +1,203 @@
+{"api": "lobstr", "job": "P", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 2.676, "bytes": 41644, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T14:47:16Z"}
+{"api": "lobstr", "job": "P", "item": "nasa", "attempt": 1, "status": 200, "seconds": 1.626, "bytes": 44245, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T14:47:18Z"}
+{"api": "lobstr", "job": "P", "item": "nike", "attempt": 1, "status": 200, "seconds": 2.746, "bytes": 2227, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T14:47:21Z"}
+{"api": "lobstr", "job": "P", "item": "therock", "attempt": 1, "status": 200, "seconds": 2.429, "bytes": 40191, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T14:47:23Z"}
+{"api": "lobstr", "job": "P", "item": "taylorswift", "attempt": 1, "status": 200, "seconds": 1.58, "bytes": 45149, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T14:47:25Z"}
+{"api": "lobstr", "job": "P", "item": "cristiano", "attempt": 1, "status": 200, "seconds": 2.374, "bytes": 40421, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T14:47:27Z"}
+{"api": "lobstr", "job": "P", "item": "leomessi", "attempt": 1, "status": 200, "seconds": 2.197, "bytes": 42523, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T14:47:29Z"}
+{"api": "lobstr", "job": "P", "item": "nba", "attempt": 1, "status": 200, "seconds": 1.673, "bytes": 44391, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T14:47:31Z"}
+{"api": "lobstr", "job": "P", "item": "starbucks", "attempt": 1, "status": 200, "seconds": 2.052, "bytes": 40532, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T14:47:33Z"}
+{"api": "lobstr", "job": "P", "item": "instagram", "attempt": 1, "status": 200, "seconds": 2.053, "bytes": 44084, "error": null, "records": 1, "credits": 1, "at": "2026-12-28T14:47:35Z"}
+{"api": "apify", "job": "P", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 7.059, "bytes": 149084, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"profile": 0, "about-account": 0}}, "at": "2026-12-28T14:47:59Z"}
+{"api": "lobstr", "job": "T", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 2.118, "bytes": 27017, "error": null, "records": 12, "credits": 1, "at": "2026-12-28T14:47:59Z"}
+{"api": "lobstr", "job": "T", "item": "nasa", "attempt": 1, "status": 200, "seconds": 2.165, "bytes": 22794, "error": null, "records": 12, "credits": 1, "at": "2026-12-28T14:48:01Z"}
+{"api": "lobstr", "job": "T", "item": "nike", "attempt": 1, "status": 200, "seconds": 2.51, "bytes": 18619, "error": null, "records": 12, "credits": 1, "at": "2026-12-28T14:48:04Z"}
+{"api": "apify", "job": "P", "item": "nasa", "attempt": 1, "status": 200, "seconds": 7.82, "bytes": 64154, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"profile": 0, "about-account": 0}}, "at": "2026-12-28T14:48:07Z"}
+{"api": "lobstr", "job": "H", "item": "coffee", "attempt": 1, "status": 200, "seconds": 2.679, "bytes": 79118, "error": null, "records": 24, "credits": 1, "at": "2026-12-28T14:48:07Z"}
+{"api": "lobstr", "job": "H", "item": "travel", "attempt": 1, "status": 200, "seconds": 3.489, "bytes": 81810, "error": null, "records": 24, "credits": 1, "at": "2026-12-28T14:48:10Z"}
+{"api": "lobstr", "job": "H", "item": "sneakers", "attempt": 1, "status": 200, "seconds": 2.955, "bytes": 80017, "error": null, "records": 24, "credits": 1, "at": "2026-12-28T14:48:13Z"}
+{"api": "apify", "job": "P", "item": "nike", "attempt": 1, "status": 200, "seconds": 8.4, "bytes": 147491, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"profile": 0, "about-account": 0}}, "at": "2026-12-28T14:48:15Z"}
+{"api": "apify", "job": "P", "item": "therock", "attempt": 1, "status": 200, "seconds": 10.515, "bytes": 111422, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"profile": 0, "about-account": 0}}, "at": "2026-12-28T14:48:26Z"}
+{"api": "apify", "job": "P", "item": "taylorswift", "attempt": 1, "status": 200, "seconds": 7.453, "bytes": 179066, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"profile": 0, "about-account": 0}}, "at": "2026-12-28T14:48:33Z"}
+{"api": "apify", "job": "P", "item": "cristiano", "attempt": 1, "status": 200, "seconds": 6.478, "bytes": 134075, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"profile": 0, "about-account": 0}}, "at": "2026-12-28T14:48:40Z"}
+{"api": "apify", "job": "P", "item": "leomessi", "attempt": 1, "status": 200, "seconds": 6.083, "bytes": 141616, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"profile": 0, "about-account": 0}}, "at": "2026-12-28T14:48:46Z"}
+{"api": "apify", "job": "P", "item": "nba", "attempt": 1, "status": 200, "seconds": 20.596, "bytes": 178555, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"profile": 1, "about-account": 0}}, "at": "2026-12-28T14:49:06Z"}
+{"api": "apify", "job": "P", "item": "starbucks", "attempt": 1, "status": 200, "seconds": 5.934, "bytes": 62982, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"profile": 0, "about-account": 0}}, "at": "2026-12-28T14:49:12Z"}
+{"api": "apify", "job": "P", "item": "instagram", "attempt": 1, "status": 200, "seconds": 12.412, "bytes": 61376, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"profile": 0, "about-account": 0}}, "at": "2026-12-28T14:49:25Z"}
+{"api": "brightdata", "job": "P", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 3.728, "bytes": 25256, "error": null, "at": "2026-12-28T14:49:28Z"}
+{"api": "brightdata", "job": "P", "item": "nasa", "attempt": 1, "status": 200, "seconds": 22.061, "bytes": 25376, "error": null, "at": "2026-12-28T14:49:50Z"}
+{"api": "brightdata", "job": "P", "item": "nike", "attempt": 1, "status": 200, "seconds": 3.405, "bytes": 15193, "error": null, "at": "2026-12-28T14:49:54Z"}
+{"api": "brightdata", "job": "P", "item": "therock", "attempt": 1, "status": 200, "seconds": 2.98, "bytes": 19496, "error": null, "at": "2026-12-28T14:49:57Z"}
+{"api": "brightdata", "job": "P", "item": "taylorswift", "attempt": 1, "status": 200, "seconds": 3.304, "bytes": 25895, "error": null, "at": "2026-12-28T14:50:00Z"}
+{"api": "brightdata", "job": "P", "item": "cristiano", "attempt": 1, "status": 200, "seconds": 3.004, "bytes": 13739, "error": null, "at": "2026-12-28T14:50:03Z"}
+{"api": "brightdata", "job": "P", "item": "leomessi", "attempt": 1, "status": 200, "seconds": 3.103, "bytes": 20189, "error": null, "at": "2026-12-28T14:50:06Z"}
+{"api": "brightdata", "job": "P", "item": "nba", "attempt": 1, "status": 200, "seconds": 3.136, "bytes": 20475, "error": null, "at": "2026-12-28T14:50:09Z"}
+{"api": "brightdata", "job": "P", "item": "starbucks", "attempt": 1, "status": 200, "seconds": 5.056, "bytes": 14246, "error": null, "at": "2026-12-28T14:50:14Z"}
+{"api": "brightdata", "job": "P", "item": "instagram", "attempt": 1, "status": 200, "seconds": 2.808, "bytes": 20499, "error": null, "at": "2026-12-28T14:50:17Z"}
+{"api": "scrapecreators", "job": "P", "item": "natgeo", "attempt": 1, "status": 402, "seconds": 0.716, "bytes": 120, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-28T14:50:18Z"}
+{"api": "scrapecreators", "job": "P", "item": "nasa", "attempt": 1, "status": 402, "seconds": 0.767, "bytes": 120, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-28T14:50:19Z"}
+{"api": "scrapecreators", "job": "P", "item": "nike", "attempt": 1, "status": 402, "seconds": 0.796, "bytes": 120, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-28T14:50:19Z"}
+{"api": "scrapecreators", "job": "P", "item": "therock", "attempt": 1, "status": 402, "seconds": 0.759, "bytes": 120, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-28T14:50:20Z"}
+{"api": "scrapecreators", "job": "P", "item": "taylorswift", "attempt": 1, "status": 402, "seconds": 0.811, "bytes": 120, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-28T14:50:21Z"}
+{"api": "scrapecreators", "job": "P", "item": "cristiano", "attempt": 1, "status": 402, "seconds": 0.895, "bytes": 120, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-28T14:50:22Z"}
+{"api": "scrapecreators", "job": "P", "item": "leomessi", "attempt": 1, "status": 402, "seconds": 0.676, "bytes": 120, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-28T14:50:23Z"}
+{"api": "scrapecreators", "job": "P", "item": "nba", "attempt": 1, "status": 402, "seconds": 0.767, "bytes": 120, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-28T14:50:23Z"}
+{"api": "scrapecreators", "job": "P", "item": "starbucks", "attempt": 1, "status": 402, "seconds": 0.8, "bytes": 120, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-28T14:50:24Z"}
+{"api": "scrapecreators", "job": "P", "item": "instagram", "attempt": 1, "status": 402, "seconds": 0.767, "bytes": 120, "error": "{\"success\": false, \"message\": \"Looks like you're out of credits :( You'll need to buy more to continue using the service.\"}", "at": "2026-12-28T14:50:25Z"}
+{"api": "hikerapi", "job": "P", "item": "natgeo", "attempt": 1, "status": 402, "seconds": 0.28, "bytes": 108, "error": "{\"state\": false, \"error\": \"Top up your account at https://hikerapi.com/billing\", \"exc_type\": \"InsufficientFunds\"}", "at": "2026-12-28T14:50:25Z"}
+{"api": "hikerapi", "job": "P", "item": "nasa", "attempt": 1, "status": 402, "seconds": 0.229, "bytes": 108, "error": "{\"state\": false, \"error\": \"Top up your account at https://hikerapi.com/billing\", \"exc_type\": \"InsufficientFunds\"}", "at": "2026-12-28T14:50:25Z"}
+{"api": "hikerapi", "job": "P", "item": "nike", "attempt": 1, "status": 402, "seconds": 0.29, "bytes": 108, "error": "{\"state\": false, \"error\": \"Top up your account at https://hikerapi.com/billing\", \"exc_type\": \"InsufficientFunds\"}", "at": "2026-12-28T14:50:26Z"}
+{"api": "hikerapi", "job": "P", "item": "therock", "attempt": 1, "status": 402, "seconds": 0.218, "bytes": 108, "error": "{\"state\": false, \"error\": \"Top up your account at https://hikerapi.com/billing\", \"exc_type\": \"InsufficientFunds\"}", "at": "2026-12-28T14:50:26Z"}
+{"api": "hikerapi", "job": "P", "item": "taylorswift", "attempt": 1, "status": 402, "seconds": 0.304, "bytes": 108, "error": "{\"state\": false, \"error\": \"Top up your account at https://hikerapi.com/billing\", \"exc_type\": \"InsufficientFunds\"}", "at": "2026-12-28T14:50:26Z"}
+{"api": "hikerapi", "job": "P", "item": "cristiano", "attempt": 1, "status": 402, "seconds": 0.23, "bytes": 108, "error": "{\"state\": false, \"error\": \"Top up your account at https://hikerapi.com/billing\", \"exc_type\": \"InsufficientFunds\"}", "at": "2026-12-28T14:50:26Z"}
+{"api": "hikerapi", "job": "P", "item": "leomessi", "attempt": 1, "status": 402, "seconds": 0.292, "bytes": 108, "error": "{\"state\": false, \"error\": \"Top up your account at https://hikerapi.com/billing\", \"exc_type\": \"InsufficientFunds\"}", "at": "2026-12-28T14:50:27Z"}
+{"api": "hikerapi", "job": "P", "item": "nba", "attempt": 1, "status": 402, "seconds": 0.212, "bytes": 108, "error": "{\"state\": false, \"error\": \"Top up your account at https://hikerapi.com/billing\", \"exc_type\": \"InsufficientFunds\"}", "at": "2026-12-28T14:50:27Z"}
+{"api": "hikerapi", "job": "P", "item": "starbucks", "attempt": 1, "status": 402, "seconds": 0.302, "bytes": 108, "error": "{\"state\": false, \"error\": \"Top up your account at https://hikerapi.com/billing\", \"exc_type\": \"InsufficientFunds\"}", "at": "2026-12-28T14:50:27Z"}
+{"api": "hikerapi", "job": "P", "item": "instagram", "attempt": 1, "status": 402, "seconds": 0.218, "bytes": 108, "error": "{\"state\": false, \"error\": \"Top up your account at https://hikerapi.com/billing\", \"exc_type\": \"InsufficientFunds\"}", "at": "2026-12-28T14:50:28Z"}
+{"api": "rocketapi", "job": "P", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 0.713, "bytes": 17741, "error": null, "at": "2026-12-28T14:50:28Z"}
+{"api": "rocketapi", "job": "P", "item": "nasa", "attempt": 1, "status": 200, "seconds": 0.691, "bytes": 20360, "error": null, "at": "2026-12-28T14:50:29Z"}
+{"api": "rocketapi", "job": "P", "item": "nike", "attempt": 1, "status": 200, "seconds": 2.451, "bytes": 17544, "error": null, "at": "2026-12-28T14:50:31Z"}
+{"api": "rocketapi", "job": "P", "item": "therock", "attempt": 1, "status": 200, "seconds": 0.87, "bytes": 15075, "error": null, "at": "2026-12-28T14:50:32Z"}
+{"api": "rocketapi", "job": "P", "item": "taylorswift", "attempt": 1, "status": 200, "seconds": 0.96, "bytes": 16620, "error": null, "at": "2026-12-28T14:50:33Z"}
+{"api": "rocketapi", "job": "P", "item": "cristiano", "attempt": 1, "status": 200, "seconds": 0.687, "bytes": 20407, "error": null, "at": "2026-12-28T14:50:34Z"}
+{"api": "rocketapi", "job": "P", "item": "leomessi", "attempt": 1, "status": 200, "seconds": 2.7, "bytes": 20922, "error": null, "at": "2026-12-28T14:50:37Z"}
+{"api": "rocketapi", "job": "P", "item": "nba", "attempt": 1, "status": 200, "seconds": 1.39, "bytes": 22228, "error": null, "at": "2026-12-28T14:50:38Z"}
+{"api": "rocketapi", "job": "P", "item": "starbucks", "attempt": 1, "status": 200, "seconds": 1.237, "bytes": 21068, "error": null, "at": "2026-12-28T14:50:39Z"}
+{"api": "rocketapi", "job": "P", "item": "instagram", "attempt": 1, "status": 200, "seconds": 0.933, "bytes": 18658, "error": null, "at": "2026-12-28T14:50:40Z"}
+{"api": "hasdata", "job": "P", "item": "natgeo", "attempt": 1, "status": 403, "seconds": 0.596, "bytes": 172, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-28T14:50:41Z"}
+{"api": "hasdata", "job": "P", "item": "nasa", "attempt": 1, "status": 403, "seconds": 0.535, "bytes": 172, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-28T14:50:41Z"}
+{"api": "hasdata", "job": "P", "item": "nike", "attempt": 1, "status": 403, "seconds": 0.555, "bytes": 172, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-28T14:50:42Z"}
+{"api": "hasdata", "job": "P", "item": "therock", "attempt": 1, "status": 403, "seconds": 0.635, "bytes": 172, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-28T14:50:43Z"}
+{"api": "hasdata", "job": "P", "item": "taylorswift", "attempt": 1, "status": 403, "seconds": 0.547, "bytes": 172, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-28T14:50:43Z"}
+{"api": "hasdata", "job": "P", "item": "cristiano", "attempt": 1, "status": 403, "seconds": 0.529, "bytes": 172, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-28T14:50:44Z"}
+{"api": "hasdata", "job": "P", "item": "leomessi", "attempt": 1, "status": 403, "seconds": 0.549, "bytes": 172, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-28T14:50:44Z"}
+{"api": "hasdata", "job": "P", "item": "nba", "attempt": 1, "status": 403, "seconds": 0.526, "bytes": 172, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-28T14:50:45Z"}
+{"api": "hasdata", "job": "P", "item": "starbucks", "attempt": 1, "status": 403, "seconds": 0.523, "bytes": 172, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-28T14:50:45Z"}
+{"api": "hasdata", "job": "P", "item": "instagram", "attempt": 1, "status": 403, "seconds": 0.519, "bytes": 172, "error": "{\"status\": \"error\", \"code\": \"not_enough_credits\", \"message\": \"Insufficient credits. Your current plan has run out of credits. Please renew your plan to continue using the API.\"}", "at": "2026-12-28T14:50:46Z"}
+{"api": "unipile", "job": "P", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 7.816, "bytes": 1452, "error": null, "at": "2026-12-28T14:50:54Z"}
+{"api": "unipile", "job": "P", "item": "nasa", "attempt": 1, "status": 200, "seconds": 3.672, "bytes": 1392, "error": null, "at": "2026-12-28T14:51:17Z"}
+{"api": "unipile", "job": "P", "item": "nike", "attempt": 1, "status": 200, "seconds": 4.736, "bytes": 1136, "error": null, "at": "2026-12-28T14:51:42Z"}
+{"api": "unipile", "job": "P", "item": "therock", "attempt": 1, "status": 200, "seconds": 4.988, "bytes": 996, "error": null, "at": "2026-12-28T14:52:07Z"}
+{"api": "unipile", "job": "P", "item": "taylorswift", "attempt": 1, "status": 200, "seconds": 4.089, "bytes": 1220, "error": null, "at": "2026-12-28T14:52:31Z"}
+{"api": "unipile", "job": "P", "item": "cristiano", "attempt": 1, "status": 200, "seconds": 4.103, "bytes": 1246, "error": null, "at": "2026-12-28T14:52:55Z"}
+{"api": "unipile", "job": "P", "item": "leomessi", "attempt": 1, "status": 200, "seconds": 4.243, "bytes": 1241, "error": null, "at": "2026-12-28T14:53:19Z"}
+{"api": "unipile", "job": "P", "item": "nba", "attempt": 1, "status": 200, "seconds": 4.318, "bytes": 1204, "error": null, "at": "2026-12-28T14:53:44Z"}
+{"api": "unipile", "job": "P", "item": "starbucks", "attempt": 1, "status": 200, "seconds": 3.836, "bytes": 1314, "error": null, "at": "2026-12-28T14:54:08Z"}
+{"api": "unipile", "job": "P", "item": "instagram", "attempt": 1, "status": 200, "seconds": 4.139, "bytes": 1202, "error": null, "at": "2026-12-28T14:54:32Z"}
+{"api": "apify", "job": "T", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 14.075, "bytes": 416016, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"post": 11, "post-details": 11, "music-data": 0}}, "at": "2026-12-28T14:55:30Z"}
+{"api": "apify", "job": "T", "item": "nasa", "attempt": 1, "status": 200, "seconds": 15.192, "bytes": 332611, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0.0081, "chargedEventCounts": {"post": 11, "post-details": 11, "music-data": 0}}, "at": "2026-12-28T14:55:45Z"}
+{"api": "apify", "job": "T", "item": "nike", "attempt": 1, "status": 200, "seconds": 16.403, "bytes": 371157, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"post": 11, "post-details": 11, "music-data": 0}}, "at": "2026-12-28T14:56:01Z"}
+{"api": "brightdata", "job": "T", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 84.022, "bytes": 327352, "error": null, "async": {"id": "sd_my7egmih1qhu67257g", "polls": 2}, "at": "2026-12-28T14:57:25Z"}
+{"api": "brightdata", "job": "T", "item": "nasa", "attempt": 1, "status": 200, "seconds": 28.587, "bytes": 258583, "error": null, "at": "2026-12-28T14:57:54Z"}
+{"api": "brightdata", "job": "T", "item": "nike", "attempt": 1, "status": 200, "seconds": 72.101, "bytes": 325191, "error": null, "async": {"id": "sd_my7ej12ysec707zp2", "polls": 1}, "at": "2026-12-28T14:59:06Z"}
+{"api": "rocketapi", "job": "T", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 2.345, "bytes": 404425, "error": null, "at": "2026-12-28T14:59:09Z"}
+{"api": "rocketapi", "job": "T", "item": "nasa", "attempt": 1, "status": 200, "seconds": 1.302, "bytes": 338338, "error": null, "at": "2026-12-28T14:59:10Z"}
+{"api": "rocketapi", "job": "T", "item": "nike", "attempt": 1, "status": 200, "seconds": 3.736, "bytes": 407300, "error": null, "at": "2026-12-28T14:59:14Z"}
+{"api": "unipile", "job": "T", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 4.906, "bytes": 59248, "error": null, "at": "2026-12-28T14:59:18Z"}
+{"api": "unipile", "job": "T", "item": "nasa", "attempt": 1, "status": 200, "seconds": 5.669, "bytes": 38138, "error": null, "at": "2026-12-28T14:59:44Z"}
+{"api": "unipile", "job": "T", "item": "nike", "attempt": 1, "status": 200, "seconds": 5.42, "bytes": 54553, "error": null, "at": "2026-12-28T15:00:10Z"}
+{"api": "lobstr", "job": "C", "item": "DhWkBjABplw", "attempt": 1, "status": 200, "seconds": 2.769, "bytes": 28516, "error": null, "records": 24, "credits": 1, "at": "2026-12-28T15:00:28Z"}
+{"api": "lobstr", "job": "C", "item": "DhV6BgVjfta", "attempt": 1, "status": 200, "seconds": 1.42, "bytes": 27791, "error": null, "records": 21, "credits": 1, "at": "2026-12-28T15:00:29Z"}
+{"api": "lobstr", "job": "C", "item": "Df4ywsum3SV", "attempt": 1, "status": 200, "seconds": 2.77, "bytes": 22047, "error": null, "records": 18, "credits": 1, "at": "2026-12-28T15:00:32Z"}
+{"api": "apify", "job": "C", "item": "DhWkBjABplw", "attempt": 1, "status": 200, "seconds": 7.864, "bytes": 23078, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"comment": 0}}, "at": "2026-12-28T15:00:40Z"}
+{"api": "apify", "job": "C", "item": "DhV6BgVjfta", "attempt": 1, "status": 200, "seconds": 7.154, "bytes": 25013, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"comment": 0}}, "at": "2026-12-28T15:00:47Z"}
+{"api": "apify", "job": "C", "item": "Df4ywsum3SV", "attempt": 1, "status": 200, "seconds": 8.043, "bytes": 28635, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"comment": 0}}, "at": "2026-12-28T15:00:55Z"}
+{"api": "brightdata", "job": "C", "item": "DhWkBjABplw", "attempt": 1, "status": 200, "seconds": 16.37, "bytes": 6578, "error": null, "at": "2026-12-28T15:01:11Z"}
+{"api": "brightdata", "job": "C", "item": "DhV6BgVjfta", "attempt": 1, "status": 200, "seconds": 51.811, "bytes": 5800, "error": null, "at": "2026-12-28T15:02:03Z"}
+{"api": "brightdata", "job": "C", "item": "Df4ywsum3SV", "attempt": 1, "status": 200, "seconds": 51.357, "bytes": 3738, "error": null, "at": "2026-12-28T15:02:55Z"}
+{"api": "rocketapi", "job": "C", "item": "DhWkBjABplw", "attempt": 1, "status": 200, "seconds": 3.485, "bytes": 35020, "error": null, "at": "2026-12-28T15:02:58Z"}
+{"api": "rocketapi", "job": "C", "item": "DhV6BgVjfta", "attempt": 1, "status": 200, "seconds": 1.21, "bytes": 46645, "error": null, "at": "2026-12-28T15:02:59Z"}
+{"api": "rocketapi", "job": "C", "item": "Df4ywsum3SV", "attempt": 1, "status": 200, "seconds": 2.74, "bytes": 37495, "error": null, "at": "2026-12-28T15:03:02Z"}
+{"api": "unipile", "job": "C", "item": "DhWkBjABplw", "attempt": 1, "status": 404, "seconds": 1.644, "bytes": 142, "error": "{\"object\": \"Error\", \"status\": 404, \"type\": \"provider/resource_not_found\", \"title\": \"Resource not found\", \"detail\": \"Post not found\", \"req_id\": \"req-d7n\"}", "at": "2026-12-28T15:03:04Z"}
+{"api": "unipile", "job": "C", "item": "DhV6BgVjfta", "attempt": 1, "status": 404, "seconds": 1.633, "bytes": 142, "error": "{\"object\": \"Error\", \"status\": 404, \"type\": \"provider/resource_not_found\", \"title\": \"Resource not found\", \"detail\": \"Post not found\", \"req_id\": \"req-e0c\"}", "at": "2026-12-28T15:03:25Z"}
+{"api": "unipile", "job": "C", "item": "Df4ywsum3SV", "attempt": 1, "status": 404, "seconds": 1.783, "bytes": 142, "error": "{\"object\": \"Error\", \"status\": 404, \"type\": \"provider/resource_not_found\", \"title\": \"Resource not found\", \"detail\": \"Post not found\", \"req_id\": \"req-dls\"}", "at": "2026-12-28T15:03:47Z"}
+{"api": "apify", "job": "H", "item": "coffee", "attempt": 1, "status": 200, "seconds": 8.64, "bytes": 56135, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"result": 0}}, "at": "2026-12-28T15:03:56Z"}
+{"api": "apify", "job": "H", "item": "travel", "attempt": 1, "status": 200, "seconds": 4.025, "bytes": 53424, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"result": 0}}, "at": "2026-12-28T15:04:00Z"}
+{"api": "apify", "job": "H", "item": "sneakers", "attempt": 1, "status": 200, "seconds": 3.642, "bytes": 47012, "error": null, "apify": {"status": "SUCCEEDED", "usageTotalUsd": 0, "chargedEventCounts": {"result": 0}}, "at": "2026-12-28T15:04:04Z"}
+{"api": "brightdata", "job": "H", "status": "not offered", "at": "2026-12-28T15:04:04Z"}
+{"api": "rocketapi", "job": "H", "item": "coffee", "attempt": 1, "status": 200, "seconds": 5.329, "bytes": 1485263, "error": null, "at": "2026-12-28T15:04:09Z"}
+{"api": "rocketapi", "job": "H", "item": "travel", "attempt": 1, "status": 200, "seconds": 8.156, "bytes": 1414959, "error": null, "at": "2026-12-28T15:04:17Z"}
+{"api": "rocketapi", "job": "H", "item": "sneakers", "attempt": 1, "status": 200, "seconds": 6.935, "bytes": 1366955, "error": null, "at": "2026-12-28T15:04:24Z"}
+{"api": "unipile", "job": "H", "item": "coffee", "attempt": 1, "status": 200, "seconds": 12.746, "bytes": 68314, "error": null, "at": "2026-12-28T15:04:37Z"}
+{"api": "scrapecreators", "job": "P", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 3.542, "bytes": 195248, "error": null, "at": "2026-12-28T15:05:19Z"}
+{"api": "scrapecreators", "job": "P", "item": "nasa", "attempt": 1, "status": 200, "seconds": 4.064, "bytes": 187907, "error": null, "at": "2026-12-28T15:05:23Z"}
+{"api": "scrapecreators", "job": "P", "item": "nike", "attempt": 1, "status": 200, "seconds": 5.572, "bytes": 177530, "error": null, "at": "2026-12-28T15:05:29Z"}
+{"api": "scrapecreators", "job": "P", "item": "therock", "attempt": 1, "status": 200, "seconds": 4.063, "bytes": 263499, "error": null, "at": "2026-12-28T15:05:33Z"}
+{"api": "unipile", "job": "H", "item": "travel", "attempt": 1, "status": 200, "seconds": 39.944, "bytes": 104151, "error": null, "at": "2026-12-28T15:05:37Z"}
+{"api": "scrapecreators", "job": "P", "item": "taylorswift", "attempt": 1, "status": 200, "seconds": 4.317, "bytes": 200229, "error": null, "at": "2026-12-28T15:05:37Z"}
+{"api": "scrapecreators", "job": "P", "item": "cristiano", "attempt": 1, "status": 200, "seconds": 3.969, "bytes": 169145, "error": null, "at": "2026-12-28T15:05:41Z"}
+{"api": "scrapecreators", "job": "P", "item": "leomessi", "attempt": 1, "status": 200, "seconds": 3.387, "bytes": 240004, "error": null, "at": "2026-12-28T15:05:45Z"}
+{"api": "scrapecreators", "job": "P", "item": "nba", "attempt": 1, "status": 200, "seconds": 4.565, "bytes": 224949, "error": null, "at": "2026-12-28T15:05:49Z"}
+{"api": "scrapecreators", "job": "P", "item": "starbucks", "attempt": 1, "status": 200, "seconds": 3.144, "bytes": 229645, "error": null, "at": "2026-12-28T15:05:52Z"}
+{"api": "scrapecreators", "job": "P", "item": "instagram", "attempt": 1, "status": 200, "seconds": 4.172, "bytes": 225681, "error": null, "at": "2026-12-28T15:05:56Z"}
+{"api": "hasdata", "job": "P", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 2.742, "bytes": 33158, "error": null, "at": "2026-12-28T15:05:59Z"}
+{"api": "hasdata", "job": "P", "item": "nasa", "attempt": 1, "status": 200, "seconds": 4.705, "bytes": 35473, "error": null, "at": "2026-12-28T15:06:04Z"}
+{"api": "hasdata", "job": "P", "item": "nike", "attempt": 1, "status": 200, "seconds": 2.424, "bytes": 27521, "error": null, "at": "2026-12-28T15:06:06Z"}
+{"api": "hasdata", "job": "P", "item": "therock", "attempt": 1, "status": 200, "seconds": 2.283, "bytes": 27168, "error": null, "at": "2026-12-28T15:06:09Z"}
+{"api": "hasdata", "job": "P", "item": "taylorswift", "attempt": 1, "status": 200, "seconds": 2.467, "bytes": 29959, "error": null, "at": "2026-12-28T15:06:11Z"}
+{"api": "unipile", "job": "H", "item": "sneakers", "attempt": 1, "status": 200, "seconds": 17.176, "bytes": 79994, "error": null, "at": "2026-12-28T15:06:14Z"}
+{"api": "hasdata", "job": "P", "item": "cristiano", "attempt": 1, "status": 200, "seconds": 4.511, "bytes": 22158, "error": null, "at": "2026-12-28T15:06:16Z"}
+{"api": "hasdata", "job": "P", "item": "leomessi", "attempt": 1, "status": 200, "seconds": 3.015, "bytes": 36053, "error": null, "at": "2026-12-28T15:06:19Z"}
+{"api": "hasdata", "job": "P", "item": "nba", "attempt": 1, "status": 200, "seconds": 3.242, "bytes": 25696, "error": null, "at": "2026-12-28T15:06:22Z"}
+{"api": "hasdata", "job": "P", "item": "starbucks", "attempt": 1, "status": 200, "seconds": 3.12, "bytes": 22472, "error": null, "at": "2026-12-28T15:06:25Z"}
+{"api": "hasdata", "job": "P", "item": "instagram", "attempt": 1, "status": 200, "seconds": 3.69, "bytes": 25667, "error": null, "at": "2026-12-28T15:06:29Z"}
+{"api": "scrapecreators", "job": "T", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 3.275, "bytes": 311506, "error": null, "at": "2026-12-28T15:06:32Z"}
+{"api": "unipile", "job": "C", "item": "DhWkBjABplw", "attempt": 1, "status": 200, "seconds": 5.265, "bytes": 12881, "error": null, "at": "2026-12-28T15:06:36Z"}
+{"api": "scrapecreators", "job": "T", "item": "nasa", "attempt": 1, "status": 200, "seconds": 6.085, "bytes": 237154, "error": null, "at": "2026-12-28T15:06:38Z"}
+{"api": "scrapecreators", "job": "T", "item": "nike", "attempt": 1, "status": 200, "seconds": 4.714, "bytes": 327736, "error": null, "at": "2026-12-28T15:06:43Z"}
+{"api": "hasdata", "job": "T", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 5.575, "bytes": 525252, "error": null, "at": "2026-12-28T15:06:48Z"}
+{"api": "hasdata", "job": "T", "item": "nasa", "attempt": 1, "status": 200, "seconds": 3.669, "bytes": 279308, "error": null, "at": "2026-12-28T15:06:52Z"}
+{"api": "hasdata", "job": "T", "item": "nike", "attempt": 1, "status": 200, "seconds": 6.04, "bytes": 559011, "error": null, "at": "2026-12-28T15:06:58Z"}
+{"api": "unipile", "job": "C", "item": "DhV6BgVjfta", "attempt": 1, "status": 200, "seconds": 2.612, "bytes": 11918, "error": null, "at": "2026-12-28T15:06:58Z"}
+{"api": "scrapecreators", "job": "C", "item": "DhWkBjABplw", "attempt": 1, "status": 200, "seconds": 3.795, "bytes": 10938, "error": null, "at": "2026-12-28T15:07:02Z"}
+{"api": "scrapecreators", "job": "C", "item": "DhV6BgVjfta", "attempt": 1, "status": 200, "seconds": 2.97, "bytes": 10129, "error": null, "at": "2026-12-28T15:07:05Z"}
+{"api": "scrapecreators", "job": "C", "item": "Df4ywsum3SV", "attempt": 1, "status": 200, "seconds": 3.79, "bytes": 6507, "error": null, "at": "2026-12-28T15:07:09Z"}
+{"api": "hasdata", "job": "C", "item": "DhWkBjABplw", "attempt": 1, "status": 200, "seconds": 1.904, "bytes": 36631, "error": null, "at": "2026-12-28T15:07:11Z"}
+{"api": "hasdata", "job": "C", "item": "DhV6BgVjfta", "attempt": 1, "status": 200, "seconds": 2.086, "bytes": 24315, "error": null, "at": "2026-12-28T15:07:13Z"}
+{"api": "hasdata", "job": "C", "item": "Df4ywsum3SV", "attempt": 1, "status": 200, "seconds": 2.621, "bytes": 234320, "error": null, "at": "2026-12-28T15:07:15Z"}
+{"api": "scrapecreators", "job": "H", "item": "coffee", "attempt": 1, "status": 200, "seconds": 2.655, "bytes": 36041, "error": null, "at": "2026-12-28T15:07:18Z"}
+{"api": "unipile", "job": "C", "item": "Df4ywsum3SV", "attempt": 1, "status": 200, "seconds": 3.308, "bytes": 7573, "error": null, "at": "2026-12-28T15:07:22Z"}
+{"api": "scrapecreators", "job": "H", "item": "travel", "attempt": 1, "status": 200, "seconds": 15.216, "bytes": 39084, "error": null, "at": "2026-12-28T15:07:34Z"}
+{"api": "scrapecreators", "job": "H", "item": "sneakers", "attempt": 1, "status": 200, "seconds": 3.649, "bytes": 36648, "error": null, "at": "2026-12-28T15:07:37Z"}
+{"api": "hasdata", "job": "H", "item": "coffee", "attempt": 1, "status": 200, "seconds": 1.897, "bytes": 41972, "error": null, "at": "2026-12-28T15:07:39Z"}
+{"api": "hasdata", "job": "H", "item": "travel", "attempt": 1, "status": 200, "seconds": 3.146, "bytes": 46862, "error": null, "at": "2026-12-28T15:07:42Z"}
+{"api": "hasdata", "job": "H", "item": "sneakers", "attempt": 1, "status": 200, "seconds": 4.096, "bytes": 44641, "error": null, "at": "2026-12-28T15:07:46Z"}
+{"api": "unipile", "job": "F", "item": "natgeo", "attempt": 1, "status": 200, "seconds": 3.106, "bytes": 40206, "error": null, "at": "2026-12-28T15:08:04Z"}
+{"api": "unipile", "job": "F", "item": "nasa", "attempt": 1, "status": 200, "seconds": 2.748, "bytes": 37662, "error": null, "at": "2026-12-28T15:08:27Z"}
+{"api": "unipile", "job": "F", "item": "nike", "attempt": 1, "status": 200, "seconds": 3.014, "bytes": 36808, "error": null, "at": "2026-12-28T15:08:50Z"}
+{"api": "lobstr", "job": "TD", "item": "Dg9JAcch-b6", "attempt": 1, "status": 200, "seconds": 3.0, "bytes": 12744, "error": null, "at": "2026-12-28T15:57:36Z"}
+{"api": "lobstr", "job": "TD", "item": "Df147tCiAyB", "attempt": 1, "status": 200, "seconds": 1.335, "bytes": 6289, "error": null, "at": "2026-12-28T15:57:37Z"}
+{"api": "lobstr", "job": "TD", "item": "DeuOR-CjKE9", "attempt": 1, "status": 200, "seconds": 2.36, "bytes": 4692, "error": null, "at": "2026-12-28T15:57:39Z"}
+{"api": "lobstr", "job": "TD", "item": "DhfiEXYJWcU", "attempt": 1, "status": 200, "seconds": 1.693, "bytes": 5036, "error": null, "at": "2026-12-28T15:57:41Z"}
+{"api": "lobstr", "job": "TD", "item": "DhdsMXPDfA5", "attempt": 1, "status": 200, "seconds": 2.076, "bytes": 4818, "error": null, "at": "2026-12-28T15:57:43Z"}
+{"api": "lobstr", "job": "TD", "item": "Dhb1LBYjath", "attempt": 1, "status": 200, "seconds": 1.628, "bytes": 9697, "error": null, "at": "2026-12-28T15:57:45Z"}
+{"api": "lobstr", "job": "TD", "item": "DhbvcukDTfI", "attempt": 1, "status": 200, "seconds": 2.272, "bytes": 8149, "error": null, "at": "2026-12-28T15:57:47Z"}
+{"api": "lobstr", "job": "TD", "item": "DhbkAWBhE8C", "attempt": 1, "status": 200, "seconds": 4.438, "bytes": 20613, "error": null, "at": "2026-12-28T15:57:52Z"}
+{"api": "lobstr", "job": "TD", "item": "DhakmvhpZSW", "attempt": 1, "status": 200, "seconds": 2.468, "bytes": 4940, "error": null, "at": "2026-12-28T15:57:54Z"}
+{"api": "lobstr", "job": "TD", "item": "DhYz_xBjd-P", "attempt": 1, "status": 200, "seconds": 2.275, "bytes": 6673, "error": null, "at": "2026-12-28T15:57:56Z"}
+{"api": "lobstr", "job": "TD", "item": "Dha9Z3AiLPG", "attempt": 1, "status": 200, "seconds": 1.74, "bytes": 20007, "error": null, "at": "2026-12-28T15:57:58Z"}
+{"api": "lobstr", "job": "TD", "item": "DhargoHiCcN", "attempt": 1, "status": 200, "seconds": 2.312, "bytes": 41405, "error": null, "at": "2026-12-28T15:58:00Z"}
+{"api": "lobstr", "job": "TD", "item": "DgqSvVqn29N", "attempt": 1, "status": 200, "seconds": 1.991, "bytes": 33920, "error": null, "at": "2026-12-28T15:58:02Z"}
+{"api": "lobstr", "job": "TD", "item": "DhV6BgVjfta", "attempt": 1, "status": 200, "seconds": 2.505, "bytes": 2724, "error": null, "at": "2026-12-28T15:58:05Z"}
+{"api": "lobstr", "job": "TD", "item": "DhXkmilv2MU", "attempt": 1, "status": 200, "seconds": 2.293, "bytes": 19837, "error": null, "at": "2026-12-28T15:58:07Z"}
+{"api": "lobstr", "job": "TD", "item": "DhUoi6mj21P", "attempt": 1, "status": 200, "seconds": 3.623, "bytes": 2747, "error": null, "at": "2026-12-28T15:58:11Z"}
+{"api": "lobstr", "job": "TD", "item": "DhV5dIqT0eC", "attempt": 1, "status": 200, "seconds": 1.803, "bytes": 19477, "error": null, "at": "2026-12-28T15:58:13Z"}
+{"api": "lobstr", "job": "TD", "item": "DhUFHRIBttP", "attempt": 1, "status": 200, "seconds": 2.229, "bytes": 14662, "error": null, "at": "2026-12-28T15:58:15Z"}
+{"api": "lobstr", "job": "TD", "item": "DhTSlfsv9G8", "attempt": 1, "status": 200, "seconds": 1.568, "bytes": 2821, "error": null, "at": "2026-12-28T15:58:16Z"}
+{"api": "lobstr", "job": "TD", "item": "DhTDT1dOxpT", "attempt": 1, "status": 200, "seconds": 1.772, "bytes": 6773, "error": null, "at": "2026-12-28T15:58:18Z"}
+{"api": "lobstr", "job": "TD", "item": "DhQo1NFjCwr", "attempt": 1, "status": 200, "seconds": 2.033, "bytes": 2809, "error": null, "at": "2026-12-28T15:58:20Z"}
+{"api": "lobstr", "job": "TD", "item": "DhOfe18DDlr", "attempt": 1, "status": 200, "seconds": 1.78, "bytes": 4621, "error": null, "at": "2026-12-28T15:58:22Z"}
+{"api": "lobstr", "job": "TD", "item": "DhOO1D4NqqV", "attempt": 1, "status": 200, "seconds": 2.527, "bytes": 4310, "error": null, "at": "2026-12-28T15:58:25Z"}
+{"api": "lobstr", "job": "TD", "item": "DhGd-I6Dw11", "attempt": 1, "status": 200, "seconds": 2.024, "bytes": 6862, "error": null, "at": "2026-12-28T15:58:27Z"}
+{"api": "lobstr", "job": "TD", "item": "DhVeGJ2ohfv", "attempt": 1, "status": 200, "seconds": 2.118, "bytes": 19799, "error": null, "at": "2026-12-28T15:58:29Z"}
+{"api": "lobstr", "job": "TD", "item": "DhM1oJkJcYV", "attempt": 1, "status": 200, "seconds": 2.045, "bytes": 13499, "error": null, "at": "2026-12-28T15:58:31Z"}
+{"api": "lobstr", "job": "TD", "item": "DhAshHePElT", "attempt": 1, "status": 200, "seconds": 2.334, "bytes": 5722, "error": null, "at": "2026-12-28T15:58:33Z"}
+{"api": "lobstr", "job": "TD", "item": "Dgyx8orP5eP", "attempt": 1, "status": 200, "seconds": 2.303, "bytes": 5862, "error": null, "at": "2026-12-28T15:58:36Z"}
+{"api": "lobstr", "job": "TD", "item": "DguGYU1CK8k", "attempt": 1, "status": 200, "seconds": 2.829, "bytes": 6817, "error": null, "at": "2026-12-28T15:58:38Z"}
+{"api": "lobstr", "job": "TD", "item": "DgB1IxoOO14", "attempt": 1, "status": 200, "seconds": 1.799, "bytes": 8787, "error": null, "at": "2026-12-28T15:58:40Z"}
+{"api": "lobstr", "job": "TD", "item": "Df8Tj7uNwUe", "attempt": 1, "status": 200, "seconds": 1.6, "bytes": 11540, "error": null, "at": "2026-12-28T15:58:42Z"}
+{"api": "lobstr", "job": "TD", "item": "Df7rLfhmWLN", "attempt": 1, "status": 200, "seconds": 1.598, "bytes": 5396, "error": null, "at": "2026-12-28T15:58:43Z"}
+{"api": "lobstr", "job": "TD", "item": "Df4ywsum3SV", "attempt": 1, "status": 200, "seconds": 3.105, "bytes": 29511, "error": null, "at": "2026-12-28T15:58:47Z"}
+{"api": "lobstr", "job": "TD", "item": "Df0U_JQP8Y3", "attempt": 1, "status": 200, "seconds": 2.148, "bytes": 10051, "error": null, "at": "2026-12-28T15:58:49Z"}
+{"api": "lobstr", "job": "TD", "item": "Dfz16cXJVbj", "attempt": 1, "status": 200, "seconds": 2.106, "bytes": 15699, "error": null, "at": "2026-12-28T15:58:51Z"}
+{"api": "lobstr", "job": "TD", "item": "DfzvBbKJaxF", "attempt": 1, "status": 200, "seconds": 1.982, "bytes": 9536, "error": null, "at": "2026-12-28T15:58:53Z"}

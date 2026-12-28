@@ -1,0 +1,151 @@
+{
+ "apify/C/Df4ywsum3SV-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "comment": 12
+  },
+  "usageTotalUsd": 0.0312
+ },
+ "apify/C/DhV6BgVjfta-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "comment": 12
+  },
+  "usageTotalUsd": 0.0312
+ },
+ "apify/C/DhWkBjABplw-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "comment": 12
+  },
+  "usageTotalUsd": 0.0312
+ },
+ "apify/H/coffee-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "result": 8
+  },
+  "usageTotalUsd": 0.0208
+ },
+ "apify/H/sneakers-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "result": 10
+  },
+  "usageTotalUsd": 0.026
+ },
+ "apify/H/travel-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "result": 10
+  },
+  "usageTotalUsd": 0.026
+ },
+ "apify/P/cristiano-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "profile": 1,
+   "about-account": 0
+  },
+  "usageTotalUsd": 0.0026
+ },
+ "apify/P/instagram-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "profile": 1,
+   "about-account": 0
+  },
+  "usageTotalUsd": 0.0026
+ },
+ "apify/P/leomessi-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "profile": 1,
+   "about-account": 0
+  },
+  "usageTotalUsd": 0.0026
+ },
+ "apify/P/nasa-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "profile": 1,
+   "about-account": 0
+  },
+  "usageTotalUsd": 0.0026
+ },
+ "apify/P/natgeo-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "profile": 1,
+   "about-account": 0
+  },
+  "usageTotalUsd": 0.0026
+ },
+ "apify/P/nba-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "profile": 1,
+   "about-account": 0
+  },
+  "usageTotalUsd": 0.0026
+ },
+ "apify/P/nike-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "profile": 1,
+   "about-account": 0
+  },
+  "usageTotalUsd": 0.0026
+ },
+ "apify/P/starbucks-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "profile": 1,
+   "about-account": 0
+  },
+  "usageTotalUsd": 0.0026
+ },
+ "apify/P/taylorswift-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "profile": 1,
+   "about-account": 0
+  },
+  "usageTotalUsd": 0.0026
+ },
+ "apify/P/therock-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "profile": 1,
+   "about-account": 0
+  },
+  "usageTotalUsd": 0.0026
+ },
+ "apify/T/nasa-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "post": 12,
+   "post-details": 12,
+   "music-data": 0
+  },
+  "usageTotalUsd": 0.0324
+ },
+ "apify/T/natgeo-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "post": 12,
+   "post-details": 12,
+   "music-data": 0
+  },
+  "usageTotalUsd": 0.0324
+ },
+ "apify/T/nike-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "post": 12,
+   "post-details": 12,
+   "music-data": 0
+  },
+  "usageTotalUsd": 0.0324
+ }
+}
