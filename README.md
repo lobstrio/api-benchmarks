@@ -16,5 +16,19 @@ its method, its code, its inputs and its measures (raw answers stay private: the
 | [ebay](ebay/) | 23 and 24 December 2026 | 9 (eBay's Browse API reads live listings, for partners) | a search on ebay.com and ebay.de, a listing, a seller and its feedback, sold listings |
 | [linkedin](linkedin/) | 27 December 2026 | 8 (LinkedIn's own API reads the signed-in member's own profile) | 10 profiles, 3 people searches, the posts of 3 profiles, 10 company pages, 5 job searches |
 
+## One operation, measured
+
+The same 10 inputs on every API, one attempt per call: availability, records a call, speed, price on each API's best
+public plan, and depth (how far one search pages). These are the measures behind the "Battle-tested" section of each
+operation's page on lobstr.io.
+
+| Test | Date | APIs | Operation |
+|---|---|---|---|
+| [google-maps-places-search](google-maps-places-search/) | 27 December 2026 | 7 | a Google Maps search, places around a point |
+| [youtube-videos-search](youtube-videos-search/) | 28 December 2026 (lobstr.io again on 29 December) | 7 | a YouTube search, its videos |
+| [amazon-products-search](amazon-products-search/) | 28 December 2026 (lobstr.io again on 29 December) | 7 | an amazon.com search, its products |
+| [zillow-homes-search](zillow-homes-search/) | 28 December 2026 | 5 | a Zillow search, homes for sale |
+| [ebay-listings-search](ebay-listings-search/) | 28 December 2026 | 6 | an eBay search, its listings |
+
 The Google Maps test lived at `lobstrio/google-maps-apis-comparison-benchmark` until 6 December 2026; GitHub sends
 that address here.
