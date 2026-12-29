@@ -9,8 +9,8 @@ of results, about 20 places.
 
 **Who**: lobstr.io, the two names that lead the market for this operation (Google, US, monthly searches on 27
 December 2026: Apify 40,500, SerpApi 14,800), three APIs that sell this search by the call (Serper 2,900, SearchApi
-1,000, HasData 210), and Google Places API (New), the official API, as the reference. `bench/vendors.py` keeps
-adapters for other APIs, left out of the tables.
+1,000, HasData 210), and Google Places API (New), the official API, as the reference. `spec.py` keeps adapters for
+other APIs, left out of the tables (OTHERS).
 
 **What**: 100 searches (`inputs.json`: 10 kinds of place in 10 US cities, from New York to Boise, each at the city
 centre, zoom 14), the same 100 for every API, one attempt per call, on 27 December 2026, from one computer. The
@@ -40,12 +40,12 @@ the other APIs', on a second account.
 - **Against Google**: for the places Google's own API also returned, whether the phone, the website's domain, the
   rating and the review count agree with Google's values.
 - **Depth**: one search ("dentist" in New York, Houston and Boise) paged until the API stops, the same day: the
-  distinct places it reached and the calls it took (`bench/depth.py`, `results/depth.json`). Apify takes one search
+  distinct places it reached and the calls it took (`../engine/depth.py`, `results/depth.json`). Apify takes one search
   URL and reads its list (its docs cap a URL at 300 places); Google's API stops at 60.
 
 **Not measured here**: success under load, rate limits, freshness over time.
-Each API is called as its documentation says, with default settings (`bench/vendors.py`, one class per API, with the
-docs it follows).
+Each API is called as its documentation says, with default settings (`../engine/vendors/`, one module per API, a
+class per operation, with the docs it follows; `spec.py`: the APIs measured and their prices).
 
 ## Results
 
@@ -54,10 +54,11 @@ docs it follows).
 
 ## Run it again
 
+From the root of the repo, with the shared engine (`engine/README.md`):
+
 ```sh
-cp .env.example .env      # one key per API
-cd bench
-python3 run.py            # the 100 searches; a number runs the first ones of the drawn order
-python3 report.py
-python3 depth.py dentist-new-york-ny lobstr,serpapi   # depth of one search, then: python3 depth.py summary
+cp google-maps-places-search/.env.example google-maps-places-search/.env      # one key per API
+python3 -m engine run google-maps-places-search      # the 100 searches; a number runs the first ones of the drawn order
+python3 -m engine depth google-maps-places-search    # "dentist" in 3 cities (inputs.json, depth), paged
+python3 -m engine report google-maps-places-search   # results/, from the raw answers
 ```

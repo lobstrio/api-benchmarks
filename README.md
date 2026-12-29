@@ -20,7 +20,8 @@ its method, its code, its inputs and its measures (raw answers stay private: the
 
 The same 10 inputs on every API, one attempt per call: availability, records a call, speed, price on each API's best
 public plan, and depth (how far one search pages). These are the measures behind the "Battle-tested" section of each
-operation's page on lobstr.io.
+operation's page on lobstr.io. One engine runs them all ([engine/](engine/): how to run a test again, how to add an
+operation); each folder holds its inputs, its spec (its APIs and their prices) and its results.
 
 | Test | Date | APIs | Operation |
 |---|---|---|---|

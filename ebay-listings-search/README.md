@@ -18,7 +18,7 @@ included where an API returns them.
 eBay's own Browse API, which lists live listings, was not called: its production use "is intended for eBay partners
 only" (eBay's documentation). Scrapingdog's eBay API was left out: our account had no credits left (403, "Account Limit
 reached"), and buying is out of this test's rules. Bright Data and Oxylabs are left out of this series. The adapters
-are in `bench/vendors.py`, from the article test of 23 December 2026 (`api-benchmarks/ebay`).
+are in `../engine/vendors/`, from the article test of 23 December 2026 (`api-benchmarks/ebay`).
 
 **What**: 10 searches (`inputs.json`: a collectible card, a used phone, a car part, a coin, sneakers, a console, a film
 camera, a power tool, vintage jeans, a LEGO set), the same 10 for every API, one attempt per call, on 28 December 2026
@@ -50,7 +50,7 @@ also opens each listing's page: 63 seconds and $0.32 a search in the article tes
 - **Depth**: 3 of the searches ("pokemon charizard card", "honda civic brake pads", "canon ae-1 film camera") paged from
   the first page until the API stops (no next page, an empty page or a failed call, one attempt each) or 10 pages:
   the distinct listings reached and the calls it took, their mean over the searches whose first page answered
-  (`bench/depth.py`, `results/depth.json`). SerpApi's and SearchApi's 600 rows held 465 to 528 distinct listings
+  (`../engine/depth.py`, `results/depth.json`). SerpApi's and SearchApi's 600 rows held 465 to 528 distinct listings
   (eBay repeats listings from page to page). lobstr.io reached 2,081 to 2,116 in 10 calls ("canon ae-1 film
   camera" ran again the same evening: its second page had failed on a network error on our side, no answer, in 0.4 s).
   SearchApi was paged on one search, "pokemon charizard card": our free searches ran out. ScraperAPI's first page
@@ -61,8 +61,8 @@ also opens each listing's page: 63 seconds and $0.32 a search in the article tes
   $4.80 budget of this depth): 600 distinct listings on both, the cap (its 600 rows hold no repeat).
 
 **Not measured here**: success under load, rate limits, freshness over time, the fields of a listing, relevance.
-Each API is called as its documentation says, with default settings unless noted (`bench/vendors.py`, one class per
-API, with the docs it follows).
+Each API is called as its documentation says, with default settings unless noted (`../engine/vendors/`,
+one module per API, a class per operation, with the docs it follows; `spec.py`: the APIs measured and their prices).
 
 ## Results
 
@@ -71,12 +71,12 @@ API, with the docs it follows).
 
 ## Run it again
 
+From the root of the repo, with the shared engine (`engine/README.md`):
+
 ```sh
-cp .env.example .env      # one key per API
-cd bench
-python3 balances.py before
-python3 run.py            # the 10 searches; a number runs the first ones of the drawn order
-python3 depth.py pokemon-charizard-card lobstr,serpapi,searchapi,scraperapi,reefapi   # and the 2 other depth searches
-python3 depth.py summary
-python3 report.py
+cp ebay-listings-search/.env.example ebay-listings-search/.env      # one key per API
+python3 -m engine balances ebay-listings-search before
+python3 -m engine run ebay-listings-search      # the 10 searches; a number runs the first ones of the drawn order
+python3 -m engine depth ebay-listings-search    # the 3 depth searches of inputs.json, every API side by side
+python3 -m engine report ebay-listings-search   # results/, from the raw answers
 ```

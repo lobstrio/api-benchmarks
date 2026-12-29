@@ -47,12 +47,12 @@ our free Apify credit ran out on the 5th, and its last 6 searches ran on a secon
   through Google's audit, free.
 - **Depth**: 3 searches ("how to start a podcast", "email marketing tips", "home workout for beginners") paged until
   the API stops or 10 pages, the same day: the distinct videos reached and the calls it took, their mean over the 3
-  (`bench/depth.py`, `results/depth.json`). Every API but TranscriptAPI was still giving pages at the 10th;
+  (`../engine/depth.py`, `results/depth.json`). Every API but TranscriptAPI was still giving pages at the 10th;
   TranscriptAPI answered 408 "Request failed, please retry" at its 5th and 6th page in 2 of the 3 searches.
 
 **Not measured here**: success under load, rate limits, freshness over time, the fields of the videos.
-Each API is called as its documentation says, with default settings (`bench/vendors.py`, one class per API, with the
-docs it follows).
+Each API is called as its documentation says, with default settings (`../engine/vendors/`, one module per API, a
+class per operation, with the docs it follows; `spec.py`: the APIs measured and their prices).
 
 ## Results
 
@@ -61,11 +61,11 @@ docs it follows).
 
 ## Run it again
 
+From the root of the repo, with the shared engine (`engine/README.md`):
+
 ```sh
-cp .env.example .env      # one key per API
-cd bench
-python3 run.py            # the 10 searches; a number runs the first ones of the drawn order
-python3 depth.py how-to-start-a-podcast lobstr,google,serpapi,searchapi,supadata,transcriptapi  # and the 2 others
-python3 depth.py summary
-python3 report.py
+cp youtube-videos-search/.env.example youtube-videos-search/.env      # one key per API
+python3 -m engine run youtube-videos-search      # the 10 searches; a number runs the first ones of the drawn order
+python3 -m engine depth youtube-videos-search    # the 3 depth searches of inputs.json, every API side by side
+python3 -m engine report youtube-videos-search   # results/, from the raw answers
 ```

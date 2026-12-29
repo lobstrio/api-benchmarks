@@ -10,11 +10,11 @@ results.
 **Who**: lobstr.io, Apify's most used Zillow search Actor (maxcopell/zillow-scraper, 9,001 users of Apify Store on
 28 December 2026), and three APIs that sell this search as structured homes (JSON records, not HTML), each reached by
 our Zillow test of 7 December 2026: RealtyAPI, OpenWeb Ninja and HasData, which take the place as it is typed (Apify
-takes Zillow's search page for the place, `search_url` in `bench/vendors.py`). Zillow has no official API for it: its
-MLS Listings and Public Records APIs are "currently invite only", its Zestimates API is for businesses with a
-commercial use, and none searches homes by place (zillowgroup.com/developers). Left out on the day: ZillAPI, whose
-free account had 12 credits left when a search costs 1 a home; its adapter stays in `bench/vendors.py`, its price in
-`bench/report.py`.
+takes Zillow's search page for the place, `search_url` in `../engine/vendors/apify.py`). Zillow has no official API
+for it: its MLS Listings and Public Records APIs are "currently invite only", its Zestimates API is for businesses with
+a commercial use, and none searches homes by place (zillowgroup.com/developers). Left out on the day: ZillAPI, whose
+free account had 12 credits left when a search costs 1 a home; its adapter stays in `../engine/vendors/zillapi.py`,
+its price in `spec.py`.
 
 **What**: 10 searches (`inputs.json`: homes for sale in 10 US places, from Houston, TX to the ZIP code 05401 in
 Burlington, VT), the same 10 for every API, first page only, default settings, one attempt per call, on 28 December
@@ -38,16 +38,16 @@ to 27 of their 41 homes with the others'. OpenWeb Ninja's default is the homes f
   quote (billed monthly where a plan offers both), read on 28 December 2026 (plans and sources in
   `results/summary.md`), over the homes it returned: dollars per 1,000 homes.
 - **Depth**: three of the searches (Houston, TX; Boise, ID; 78704), each paged until the API stops or 10 pages,
-  whichever comes first: the distinct homes it reached and the calls it took, the mean of the three (`bench/depth.py`,
-  `results/depth.json`). At 41 homes a page, 10 pages are 410 homes; RealtyAPI's pages of 200 reach 1,000 (its cap for
-  a search) in Houston. Apify has no pages: one run reads a search up to its `resultsLimit`, set at 410 to match the
-  others' 10 pages; in 78704 it read the whole search (240 homes). In Boise, RealtyAPI's 737 homes count 44
-  pre-foreclosures beside the 697 homes for sale the others' searches count. OpenWeb Ninja never says a search is
-  over: in 78704 its pages 7 to 10 gave back homes already returned (238 distinct homes in 402).
+  whichever comes first: the distinct homes it reached and the calls it took, the mean of the three
+  (`../engine/depth.py`, `results/depth.json`). At 41 homes a page, 10 pages are 410 homes; RealtyAPI's pages of 200
+  reach 1,000 (its cap for a search) in Houston. Apify has no pages: one run reads a search up to its `resultsLimit`,
+  set at 410 to match the others' 10 pages; in 78704 it read the whole search (240 homes). In Boise, RealtyAPI's 737
+  homes count 44 pre-foreclosures beside the 697 homes for sale the others' searches count. OpenWeb Ninja never says a
+  search is over: in 78704 its pages 7 to 10 gave back homes already returned (238 distinct homes in 402).
 
 **Not measured here**: the fields of the homes, success under load, rate limits, freshness over time.
-Each API is called as its documentation says, with default settings (`bench/vendors.py`, one class per API, with the
-docs it follows).
+Each API is called as its documentation says, with default settings (`../engine/vendors/`, one module per API, a
+class per operation, with the docs it follows; `spec.py`: the APIs measured and their prices).
 
 ## Results
 
@@ -56,11 +56,12 @@ docs it follows).
 
 ## Run it again
 
+From the root of the repo, with the shared engine (`engine/README.md`):
+
 ```sh
-cp .env.example .env      # one key per API
-cd bench
-python3 places.py         # inputs.json: the 10 places (Apify's search URLs need Zillow's id for each)
-python3 run.py            # the 10 searches; a number runs the first ones of the drawn order, then a list of APIs
-python3 depth.py && python3 depth.py summary
-python3 report.py
+cp zillow-homes-search/.env.example zillow-homes-search/.env      # one key per API
+python3 zillow-homes-search/places.py   # inputs.json: the 10 places (Apify's search URLs need Zillow's id for each)
+python3 -m engine run zillow-homes-search      # the 10 searches; a number runs the first ones of the drawn order
+python3 -m engine depth zillow-homes-search    # the 3 depth searches of inputs.json, every API side by side
+python3 -m engine report zillow-homes-search   # results/, from the raw answers
 ```
