@@ -22,7 +22,8 @@ only return transcripts or HTML.
 
 **What**: 10 searches (`inputs.json`: what a marketer or a researcher looks for, in US English, from "email marketing
 tips" to "small business bookkeeping"), the same 10 for every API, one attempt per call, on 28 December 2026, from one
-computer. The APIs run side by side, each through the searches one at a time in the same drawn order, so that every
+computer; lobstr.io's 10 calls and its depth ran again on 29 December 2026 (11:55 to 11:59 UTC), with its search's
+version of that day, 1.2.0, the other APIs' calls are those of 28 December. The APIs run side by side, each through the searches one at a time in the same drawn order, so that every
 API meets a search at about the same moment.
 
 **How the run went**: every API answered the 10 searches. Apify's first 4 ran with the others (16:11 to 16:16 UTC);
@@ -33,8 +34,8 @@ our free Apify credit ran out on the 5th, and its last 6 searches ran on a secon
 
 - **Availability**: calls that returned at least one video. A call refused for our own account (no credits left) is
   left out, not counted against the API.
-- **Videos**: the search's video results, where each API puts them (its main list), distinct by id. SerpApi and
-  SearchApi also return the page's Shorts shelves (about 24 shorts a call), counted apart; ads, channels and
+- **Videos**: the search's video results, where each API puts them (its main list), distinct by id. SerpApi,
+  SearchApi and lobstr.io also return the page's Shorts shelves (about 24 shorts a call), counted apart; ads, channels and
   playlists are left apart. The YouTube Data API is asked for 20 videos (`maxResults`, its default is 5), the size of
   a page on youtube.com.
 - **Speed**: the time of each call, its median (p50) and its 95th percentile (p95). Apify, asynchronous, is called in

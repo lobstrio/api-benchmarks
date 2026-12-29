@@ -12,13 +12,13 @@
   "lobstr": {
    "calls": 10,
    "availability": 100.0,
-   "records_per_call": 18.8,
-   "p50_s": 2.33,
-   "p95_s": 3.39,
-   "usd_per_1000_records": 0.0266,
+   "records_per_call": 19.4,
+   "p50_s": 2.413,
+   "p95_s": 2.859,
+   "usd_per_1000_records": 0.0258,
    "price_basis": "Team $500 a month for 1,000,000 credits, 1 credit a call",
    "price_source": "https://www.lobstr.io/pricing",
-   "depth_records": 128.0,
+   "depth_records": 139.3,
    "depth_calls": 10.0
   },
   "google": {

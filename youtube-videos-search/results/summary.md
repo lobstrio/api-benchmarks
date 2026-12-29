@@ -5,12 +5,12 @@
 | google | 10 | 100.0% | 19.8 | 0.528 s | 0.722 s | no paid plan | 156.0 (10.0) |
 | searchapi | 10 | 100.0% | 17.8 | 1.506 s | 5.754 s | 0.0562 | 154.0 (10.0) |
 | serpapi | 10 | 100.0% | 17.2 | 2.275 s | 3.657 s | 0.1142 | 115.7 (10.0) |
-| lobstr | 10 | 100.0% | 18.8 | 2.33 s | 3.39 s | 0.0266 | 128.0 (10.0) |
+| lobstr | 10 | 100.0% | 19.4 | 2.413 s | 2.859 s | 0.0258 | 139.3 (10.0) |
 | supadata | 10 | 100.0% | 17.5 | 2.612 s | 4.068 s | 0.0513 | 109.3 (10.0) |
 | transcriptapi | 10 | 100.0% | 20.0 | 3.034 s | 9.302 s | 0.125 | 114.0 (7.0) |
 | apify | 10 | 100.0% | 20.0 | 74.524 s | 100.63 s | 2.4 | not measured |
 
-Videos: the search's video results, each API's main list, distinct by id. Beside them, a call of SerpApi or SearchApi also returns the page's Shorts shelves (shorts a call, mean: searchapi 23.5, serpapi 23.8), not counted.
+Videos: the search's video results, each API's main list, distinct by id. Beside them, a call of SerpApi, SearchApi or lobstr.io also returns the page's Shorts shelves (shorts a call, mean: searchapi 23.5, serpapi 23.8, lobstr 24.9), not counted.
 
 Depth: "how to start a podcast", "email marketing tips", "home workout for beginners", paged until the API stops or 10 pages. Apify's depth not measured: our free Apify credit ran out.
 

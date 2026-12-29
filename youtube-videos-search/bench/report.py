@@ -98,7 +98,7 @@ def md(res):
         lines.append(f"| {v} | {m['calls']} | {m['availability']}% | {m['records_per_call']} | {m['p50_s']} s | "
                      f"{m['p95_s']} s | {usd} | {depth} |")
     lines += ["", "Videos: the search's video results, each API's main list, distinct by id. Beside them, a call of "
-              "SerpApi or SearchApi also returns the page's Shorts shelves (shorts a call, mean: " +
+              "SerpApi, SearchApi or lobstr.io also returns the page's Shorts shelves (shorts a call, mean: " +
               ", ".join(f"{v} {vs[v]['_shorts_beside_per_call']}" for v in order if vs[v]["_shorts_beside_per_call"]) +
               "), not counted.", "",
               "Depth: " + ", ".join(f'"{x}"' for x in res["depth_searches"]) + ", paged until the API stops or 10 "

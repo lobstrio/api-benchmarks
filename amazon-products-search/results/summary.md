@@ -12,7 +12,7 @@ Products: every distinct ASIN a first page lists, a result or an ad. Results: th
 | ScraperAPI | 10 | 100.0% | 41.4 | 41.1 | 2.885 s | 33.015 s | 0.0111 | 0.0112 |
 | Rainforest API | 10 | 100.0% | 52.8 | 38.4 | 5.77 s | 10.284 s | 0.0085 | 0.0117 |
 | Apify (junglee/amazon-crawler) | 10 | 100.0% | 39.5 | 38.4 | 7.184 s | 20.374 s | 3.0 | 3.0 |
-| lobstr.io | 10 | 100.0% | 27 | 14.2 | 8.187 s | 9.896 s | 0.0185 | 0.0352 |
+| lobstr.io | 10 | 100.0% | 49.1 | 38.4 | 8.576 s | 18.672 s | 0.0102 | 0.013 |
 
 Apify's first account ran out of free credit after 8 searches: its last 2 (office chair, dog food) ran at 16:51 UTC on a second account, about 35 minutes after the other APIs' calls.
 
@@ -26,7 +26,7 @@ Apify's first account ran out of free credit after 8 searches: its last 2 (offic
 | ScraperAPI | 143 in 10 calls | 158 in 10 calls | 271 in 7 calls | 190.7 | 9.0 |
 | Rainforest API | 184 in 10 calls | 176 in 10 calls | 313 in 7 calls | 224.3 | 9.0 |
 | Apify (junglee/amazon-crawler) | not measured: our free Apify credit ran out | | | | |
-| lobstr.io | 213 in 10 calls | 205 in 10 calls | 213 in 10 calls | 210.3 | 10.0 |
+| lobstr.io | 213 in 10 calls | 187 in 10 calls | 414 in 7 calls | 271.3 | 9.0 |
 
 ## Prices used (read on 28 December 2026)
 

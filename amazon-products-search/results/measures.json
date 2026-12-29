@@ -12,14 +12,14 @@
   "lobstr": {
    "calls": 10,
    "availability": 100.0,
-   "records_per_call": 27,
-   "p50_s": 8.187,
-   "p95_s": 9.896,
-   "usd_per_1000_records": 0.0185,
+   "records_per_call": 49.1,
+   "p50_s": 8.576,
+   "p95_s": 18.672,
+   "usd_per_1000_records": 0.0102,
    "price_basis": "Team $500 a month for 1,000,000 credits, 1 credit a call",
    "price_source": "https://www.lobstr.io/pricing",
-   "depth_records": 210.3,
-   "depth_calls": 10.0
+   "depth_records": 271.3,
+   "depth_calls": 9.0
   },
   "rainforest": {
    "calls": 10,

@@ -26,25 +26,25 @@
  "lobstr": {
   "searches": {
    "email-marketing-tips": {
-    "videos": 153,
+    "videos": 152,
     "rows": 153,
     "calls": 10,
     "stop": "10 pages"
    },
    "home-workout-for-beginners": {
-    "videos": 108,
-    "rows": 108,
+    "videos": 128,
+    "rows": 128,
     "calls": 10,
     "stop": "10 pages"
    },
    "how-to-start-a-podcast": {
-    "videos": 123,
-    "rows": 123,
+    "videos": 138,
+    "rows": 139,
     "calls": 10,
     "stop": "10 pages"
    }
   },
-  "mean_videos": 128.0,
+  "mean_videos": 139.3,
   "mean_calls": 10.0
  },
  "searchapi": {

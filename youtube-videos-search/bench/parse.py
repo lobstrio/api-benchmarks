@@ -13,7 +13,9 @@ def ids(vendor, a):
         return []
     j = a["json"]
     if vendor == "lobstr":
-        return [x.get("id") for x in j.get("results") or [] if x.get("id")]
+        # 1.2.0 (28/12) puts the Shorts shelves' videos in its list, in their place (`shelf`): left apart, as SerpApi's
+        # and SearchApi's shelves are.
+        return [x.get("id") for x in j.get("results") or [] if x.get("id") and not x.get("shelf")]
     if vendor == "google":
         return [(x.get("id") or {}).get("videoId") for x in j.get("items") or [] if (x.get("id") or {}).get("videoId")]
     if vendor == "serpapi":
@@ -40,7 +42,7 @@ def shorts(vendor, a):
     if vendor == "searchapi":
         return sum(len(g.get("items") or []) for g in j.get("shorts") or [])
     if vendor == "lobstr":
-        return sum(1 for x in j.get("results") or [] if x.get("is_short"))
+        return sum(1 for x in j.get("results") or [] if x.get("shelf"))
     if vendor == "apify" and isinstance(j, list):
         return sum(1 for x in j if isinstance(x, dict) and x.get("type") == "shorts")
     return 0

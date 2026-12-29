@@ -250,173 +250,149 @@
  "lobstr": {
   "searches": {
    "air-fryer": {
-    "products": 205,
+    "products": 187,
     "calls": 10,
     "pages": [
      {
       "page": 1,
       "status": 200,
-      "seconds": 8.636,
-      "products": 30,
-      "new": 30,
+      "seconds": 6.304,
+      "products": 22,
+      "new": 22,
       "void": false
      },
      {
       "page": 2,
       "status": 200,
-      "seconds": 4.994,
+      "seconds": 2.255,
+      "products": 24,
+      "new": 20,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 2.444,
       "products": 27,
-      "new": 21,
-      "void": false
-     },
-     {
-      "page": 3,
-      "status": 200,
-      "seconds": 5.546,
-      "products": 29,
-      "new": 19,
-      "void": false
-     },
-     {
-      "page": 4,
-      "status": 200,
-      "seconds": 5.236,
-      "products": 23,
-      "new": 15,
-      "void": false
-     },
-     {
-      "page": 5,
-      "status": 200,
-      "seconds": 4.823,
-      "products": 29,
-      "new": 21,
-      "void": false
-     },
-     {
-      "page": 6,
-      "status": 200,
-      "seconds": 4.815,
-      "products": 30,
-      "new": 20,
-      "void": false
-     },
-     {
-      "page": 7,
-      "status": 200,
-      "seconds": 5.483,
-      "products": 30,
-      "new": 20,
-      "void": false
-     },
-     {
-      "page": 8,
-      "status": 200,
-      "seconds": 10.214,
-      "products": 30,
-      "new": 18,
-      "void": false
-     },
-     {
-      "page": 9,
-      "status": 200,
-      "seconds": 5.045,
-      "products": 30,
-      "new": 23,
-      "void": false
-     },
-     {
-      "page": 10,
-      "status": 200,
-      "seconds": 4.189,
-      "products": 30,
-      "new": 18,
-      "void": false
-     }
-    ]
-   },
-   "dog-food": {
-    "products": 213,
-    "calls": 10,
-    "pages": [
-     {
-      "page": 1,
-      "status": 200,
-      "seconds": 8.969,
-      "products": 32,
-      "new": 32,
-      "void": false
-     },
-     {
-      "page": 2,
-      "status": 200,
-      "seconds": 5.718,
-      "products": 30,
-      "new": 23,
-      "void": false
-     },
-     {
-      "page": 3,
-      "status": 200,
-      "seconds": 5.497,
-      "products": 30,
       "new": 24,
       "void": false
      },
      {
       "page": 4,
       "status": 200,
-      "seconds": 5.566,
-      "products": 28,
-      "new": 21,
+      "seconds": 1.914,
+      "products": 23,
+      "new": 17,
       "void": false
      },
      {
       "page": 5,
       "status": 200,
-      "seconds": 5.6,
-      "products": 29,
+      "seconds": 2.101,
+      "products": 28,
       "new": 18,
       "void": false
      },
      {
       "page": 6,
       "status": 200,
-      "seconds": 31.597,
-      "products": 29,
-      "new": 15,
+      "seconds": 2.744,
+      "products": 32,
+      "new": 20,
       "void": false
      },
      {
       "page": 7,
       "status": 200,
-      "seconds": 6.038,
-      "products": 28,
-      "new": 20,
+      "seconds": 1.93,
+      "products": 23,
+      "new": 16,
       "void": false
      },
      {
       "page": 8,
       "status": 200,
-      "seconds": 5.377,
-      "products": 28,
-      "new": 16,
+      "seconds": 1.938,
+      "products": 21,
+      "new": 20,
       "void": false
      },
      {
       "page": 9,
       "status": 200,
-      "seconds": 5.501,
-      "products": 25,
-      "new": 18,
+      "seconds": 2.408,
+      "products": 23,
+      "new": 15,
       "void": false
      },
      {
       "page": 10,
       "status": 200,
-      "seconds": 5.523,
-      "products": 35,
-      "new": 26,
+      "seconds": 2.444,
+      "products": 23,
+      "new": 15,
+      "void": false
+     }
+    ]
+   },
+   "dog-food": {
+    "products": 414,
+    "calls": 7,
+    "pages": [
+     {
+      "page": 1,
+      "status": 200,
+      "seconds": 21.692,
+      "products": 73,
+      "new": 73,
+      "void": false
+     },
+     {
+      "page": 2,
+      "status": 200,
+      "seconds": 4.421,
+      "products": 73,
+      "new": 73,
+      "void": false
+     },
+     {
+      "page": 3,
+      "status": 200,
+      "seconds": 9.524,
+      "products": 72,
+      "new": 64,
+      "void": false
+     },
+     {
+      "page": 4,
+      "status": 200,
+      "seconds": 3.914,
+      "products": 72,
+      "new": 57,
+      "void": false
+     },
+     {
+      "page": 5,
+      "status": 200,
+      "seconds": 3.789,
+      "products": 71,
+      "new": 57,
+      "void": false
+     },
+     {
+      "page": 6,
+      "status": 200,
+      "seconds": 3.982,
+      "products": 79,
+      "new": 59,
+      "void": false
+     },
+     {
+      "page": 7,
+      "status": 200,
+      "seconds": 3.011,
+      "products": 43,
+      "new": 31,
       "void": false
      }
     ]
@@ -428,88 +404,88 @@
      {
       "page": 1,
       "status": 200,
-      "seconds": 9.808,
-      "products": 27,
-      "new": 27,
+      "seconds": 9.824,
+      "products": 26,
+      "new": 26,
       "void": false
      },
      {
       "page": 2,
       "status": 200,
-      "seconds": 6.397,
-      "products": 31,
-      "new": 21,
+      "seconds": 3.149,
+      "products": 30,
+      "new": 26,
       "void": false
      },
      {
       "page": 3,
       "status": 200,
-      "seconds": 6.789,
+      "seconds": 2.414,
       "products": 31,
-      "new": 19,
+      "new": 26,
       "void": false
      },
      {
       "page": 4,
       "status": 200,
-      "seconds": 8.35,
-      "products": 33,
-      "new": 19,
+      "seconds": 2.918,
+      "products": 31,
+      "new": 18,
       "void": false
      },
      {
       "page": 5,
       "status": 200,
-      "seconds": 5.496,
-      "products": 35,
-      "new": 21,
+      "seconds": 2.681,
+      "products": 33,
+      "new": 25,
       "void": false
      },
      {
       "page": 6,
       "status": 200,
-      "seconds": 4.783,
-      "products": 32,
-      "new": 20,
+      "seconds": 2.619,
+      "products": 35,
+      "new": 22,
       "void": false
      },
      {
       "page": 7,
       "status": 200,
-      "seconds": 4.86,
-      "products": 32,
-      "new": 27,
+      "seconds": 3.082,
+      "products": 26,
+      "new": 15,
       "void": false
      },
      {
       "page": 8,
       "status": 200,
-      "seconds": 6.839,
-      "products": 33,
-      "new": 22,
+      "seconds": 2.479,
+      "products": 34,
+      "new": 18,
       "void": false
      },
      {
       "page": 9,
       "status": 200,
-      "seconds": 4.674,
-      "products": 37,
-      "new": 18,
+      "seconds": 2.982,
+      "products": 26,
+      "new": 15,
       "void": false
      },
      {
       "page": 10,
       "status": 200,
-      "seconds": 5.27,
+      "seconds": 2.786,
       "products": 34,
-      "new": 19,
+      "new": 22,
       "void": false
      }
     ]
    }
   },
-  "mean_products": 210.3,
-  "mean_calls": 10.0
+  "mean_products": 271.3,
+  "mean_calls": 9.0
  },
  "rainforest": {
   "searches": {
