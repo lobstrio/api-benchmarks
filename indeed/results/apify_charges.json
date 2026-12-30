@@ -1,0 +1,52 @@
+{
+ "apify_valig/1/data-analyst-new-york-p1-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 15,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.0025,
+  "pricing": "PAY_PER_EVENT"
+ },
+ "apify_valig/2/data-analyst-new-york-p2-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 30,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.004,
+  "pricing": "PAY_PER_EVENT"
+ },
+ "apify_misceres/1/data-analyst-new-york-p1-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "result": 15
+  },
+  "usageTotalUsd": 0.09,
+  "pricing": "PAY_PER_EVENT"
+ },
+ "apify_misceres/2/data-analyst-new-york-p2-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "result": 30
+  },
+  "usageTotalUsd": 0.18,
+  "pricing": "PAY_PER_EVENT"
+ },
+ "apify_misceres/3/e448471dda82e774-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "result": 1
+  },
+  "usageTotalUsd": 0.006,
+  "pricing": "PAY_PER_EVENT"
+ },
+ "apify_misceres/4/Memorial-Sloan-Kettering-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "result": 1
+  },
+  "usageTotalUsd": 0.006,
+  "pricing": "PAY_PER_EVENT"
+ }
+}

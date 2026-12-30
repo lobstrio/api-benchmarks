@@ -1,0 +1,34 @@
+{
+ "jobs": {
+  "1": {
+   "title": "Search, page 1",
+   "item": "data-analyst-new-york-p1",
+   "keywords": "data analyst",
+   "location": "New York, NY",
+   "country": "US",
+   "rows": 15
+  },
+  "2": {
+   "title": "Search, page 2",
+   "item": "data-analyst-new-york-p2",
+   "keywords": "data analyst",
+   "location": "New York, NY",
+   "country": "US",
+   "page": 2,
+   "rows": 30
+  },
+  "3": {
+   "title": "One job's details",
+   "item": "e448471dda82e774",
+   "job_key": "e448471dda82e774",
+   "picked_from": "SerpApi's answer to job 1 (the first to answer, 15:28 UTC on 30/12/2026): its first organic job, Decision Support Analyst at Memorial Sloan Kettering Cancer Center, New York, NY 10017; also on HasData's and Apify valig's page 1"
+  },
+  "4": {
+   "title": "One company",
+   "item": "Memorial-Sloan-Kettering",
+   "company": "Memorial-Sloan-Kettering",
+   "company_url": "https://www.indeed.com/cmp/Memorial-Sloan-Kettering",
+   "picked_from": "the employer of job 3, in job 1's answers of SerpApi, HasData and Apify valig (its company page as SerpApi's company_link and valig's companyPageUrl give it; 1,479 reviews on Indeed per SerpApi)"
+  }
+ }
+}

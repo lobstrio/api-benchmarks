@@ -1,0 +1,15 @@
+{
+ "from": "2026-12-30T15:28:02Z",
+ "to": "2026-12-30T16:30:40Z",
+ "serpapi_searches": 1,
+ "hasdata_credits": 30,
+ "apify_usd": 0.2886,
+ "brightdata_balance_usd": 0.0,
+ "brightdata_pending_costs_usd": 0.0,
+ "lobstr_credits": 46,
+ "notes": {
+  "lobstr_credits": "no lobstr.io call was made (its Indeed operations were not in its catalog); the same account was used elsewhere meanwhile",
+  "brightdata": "balance and pending costs unchanged at 16:30 UTC; 1 record delivered (job 4, $0.0015 at $1.50 per 1,000 pay as you go), every other row an error row (rate_limit)",
+  "apify_usd": "free plan credit: valig $0.0065 (45 jobs, 2 starts), misceres $0.282 (47 jobs)"
+ }
+}

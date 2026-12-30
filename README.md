@@ -16,6 +16,7 @@ its method, its code, its inputs and its measures (raw answers stay private: the
 | [ebay](ebay/) | 23 and 24 December 2026 | 9 (eBay's Browse API reads live listings, for partners) | a search on ebay.com and ebay.de, a listing, a seller and its feedback, sold listings |
 | [linkedin](linkedin/) | 27 December 2026 | 8 (LinkedIn's own API reads the signed-in member's own profile) | 10 profiles, 3 people searches, the posts of 3 profiles, 10 company pages, 5 job searches |
 | [google-trends](google-trends/) | 30 December 2026 | 6 (Google's own Trends API is an alpha for selected testers) | 2 terms compared over time, interest by state, related queries, Trending Now, each laid next to Google's own numbers |
+| [indeed](indeed/) | 30 December 2026 | 6 (Indeed's partner APIs move an employer's own jobs; none searches jobs for a developer) | a job search, its page 2, a job's details, a company, and the job keys the APIs share |
 
 ## One operation, measured
 
