@@ -1,0 +1,15 @@
+{"label": "1435", "api": "serpapi", "job": "1", "status": 200, "seconds": 0.528, "records": 53, "at": "2026-12-30T14:36:55+00:00"}
+{"label": "1435", "api": "serpapi", "job": "2", "status": 200, "seconds": 0.246, "records": 51, "at": "2026-12-30T14:36:56+00:00"}
+{"label": "1435", "api": "serpapi", "job": "3", "status": 200, "seconds": 0.22, "records": 50, "at": "2026-12-30T14:36:56+00:00"}
+{"label": "1435", "api": "hasdata", "job": "1", "status": 200, "seconds": 10.599, "records": 53, "at": "2026-12-30T14:37:06+00:00"}
+{"label": "1435", "api": "hasdata", "job": "2", "status": 200, "seconds": 3.629, "records": 51, "at": "2026-12-30T14:37:10+00:00"}
+{"label": "1435", "api": "hasdata", "job": "3", "status": 200, "seconds": 4.584, "records": 50, "at": "2026-12-30T14:37:15+00:00"}
+{"label": "1435", "api": "dataforseo", "job": "1", "status": 200, "seconds": 4.571, "records": 53, "at": "2026-12-30T14:37:19+00:00"}
+{"label": "1435", "api": "dataforseo", "job": "2", "status": 200, "seconds": 9.582, "records": 51, "at": "2026-12-30T14:37:29+00:00"}
+{"label": "1435", "api": "dataforseo", "job": "3", "status": 200, "seconds": 7.928, "records": 50, "at": "2026-12-30T14:37:37+00:00"}
+{"label": "1435", "api": "apify", "job": "1", "status": 200, "seconds": 25.247, "records": 53, "at": "2026-12-30T14:38:02+00:00"}
+{"label": "1435", "api": "apify", "job": "2", "status": 200, "seconds": 27.955, "records": 51, "at": "2026-12-30T14:38:30+00:00"}
+{"label": "1435", "api": "apify", "job": "3", "status": 200, "seconds": 54.59, "records": 50, "at": "2026-12-30T14:39:25+00:00"}
+{"label": "1435nc", "api": "serpapi", "job": "1", "status": 200, "seconds": 4.316, "records": 53, "at": "2026-12-30T14:39:54+00:00"}
+{"label": "1435nc", "api": "serpapi", "job": "2", "status": 200, "seconds": 2.206, "records": 51, "at": "2026-12-30T14:39:57+00:00"}
+{"label": "1435nc", "api": "serpapi", "job": "3", "status": 200, "seconds": 2.838, "records": 50, "at": "2026-12-30T14:40:00+00:00"}

@@ -50,7 +50,7 @@ class lobstr:
 # and gprop (web). Three free accounts: the one with the most searches left.
 class serpapi:
     def _get(**q):
-        return call("GET", "https://serpapi.com/search.json", params={**q, "api_key": env()["SERPAPI_API_KEY_3"]})
+        return call("GET", "https://serpapi.com/search.json", params={**q, "no_cache": "true", "api_key": env()["SERPAPI_API_KEY_3"]})  # fresh, never its 1-hour cache
 
     def timeline(j):
         return serpapi._get(engine="google_trends", q=",".join(j["terms"]), geo=j["geo"], date=j["time"],
