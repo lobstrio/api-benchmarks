@@ -7,7 +7,7 @@ page's widget data, raw/google/page-<n>.json):
   it), kind (top or rising), link;
 - 4: one record per trend: title, volume, increase, started, queries (the searches the trend groups), news.
 A field counts as given when one record of the API's answer holds a value."""
-import datetime, json
+import datetime, html, json, re
 from common import RAW
 
 FIELDS = {"1": ["date", "values", "partial"], "2": ["code", "name", "value"], "3": ["query", "value", "kind", "link"],
@@ -198,6 +198,20 @@ def _records(api, job, j):
                      "kind": kind, "link": x.get("link")}
                     for kind in ("top", "rising") for x in g(j, f"relatedQueries.{kind}") or []]
 
-    if api == "brightdata":  # its JSON parser's shape is not documented: read when it answers
+    if api == "brightdata":  # job 4: the Trending Now page as HTML (its first page of 25), one row a trend
+        if job == "4" and isinstance(j, dict) and j.get("html"):
+            out = []
+            for row in re.findall(r"<tr\b[^>]*>(.*?)</tr>", j["html"], re.S):
+                text = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", row))).strip()
+                m = re.match(r"(.+?) (\d[\d.,]*[KM]?\+) searches", text)
+                if not m:
+                    continue
+                inc = re.search(r"arrow_upward ([\d,]+)%", text)
+                started = re.search(r"(\d+ (?:minute|hour|day)s? ago)", text)
+                out.append({"title": m.group(1), "volume": m.group(2), "increase": num(inc.group(1)) if inc else None,
+                            "started": started.group(1) if started else None,
+                            "queries": list(dict.fromkeys(re.findall(r'data-term="([^"]*)"', row))) or None,
+                            "news": None})
+            return out
         return []
     return []

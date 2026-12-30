@@ -19,3 +19,9 @@
 {"api": "apify", "job": "4", "status": "not offered", "at": "2026-12-30T13:57:49Z"}
 {"api": "dataforseo", "job": "4", "status": "not offered", "at": "2026-12-30T13:57:49Z"}
 {"api": "hasdata", "job": "4", "status": "not offered", "at": "2026-12-30T13:57:49Z"}
+{"api": "brightdata", "job": "1", "item": "coffee-tea", "attempt": 1, "status": null, "seconds": 180.491, "bytes": 0, "records": 0, "billed": null, "error": "ReadTimeout: The read operation timed out", "at": "2026-12-30T14:11:51Z"}
+{"api": "brightdata", "job": "2", "item": "coffee", "attempt": 1, "status": "200, no data", "seconds": 98.666, "bytes": 0, "records": 0, "billed": null, "error": "null", "at": "2026-12-30T14:13:30Z"}
+{"api": "brightdata", "job": "4", "item": "US-24h", "attempt": 1, "status": "200, no data", "seconds": 16.444, "bytes": 1546589, "records": 0, "billed": null, "error": "<!doctype html>\n<html lang=\"en-US\" dir=\"ltr\" data-theme=\"light\" data-trends-nav-instances=\"1\" data-trends-shared-geo-code=\"US\" style=\"color-scheme: light;\"><head><script src=\"https://www.gstatic.com/_/mss/boq-trends/_/js/k=boq-trends.TrendsUi.en_US.6ql4Qx60cCI.2018.O/ck=boq-trends.TrendsUi.fXIcV3CS_", "at": "2026-12-30T14:13:47Z"}
+{"api": "brightdata", "job": "4", "item": "US-24h", "attempt": 2, "status": 200, "seconds": 10.361, "bytes": 1454480, "records": 25, "billed": null, "error": null, "at": "2026-12-30T14:14:25Z", "note": "HTML read by parse.py after the call (same answer)"}
+{"api": "brightdata", "job": "2", "item": "coffee", "attempt": 2, "status": "200, no data", "seconds": 84.857, "bytes": 0, "records": 0, "billed": null, "error": "null", "at": "2026-12-30T14:15:50Z"}
+{"api": "brightdata", "job": "1", "item": "coffee-tea", "attempt": 2, "status": "200, no data", "seconds": 166.146, "bytes": 0, "records": 0, "billed": null, "error": "null", "at": "2026-12-30T14:18:36Z"}

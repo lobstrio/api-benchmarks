@@ -23,7 +23,7 @@ def call(method, url, **kw):
         r = httpx.request(method, url, timeout=kw.pop("timeout", 180), follow_redirects=True, **kw)
         j = _json(r)
         return {"status": r.status_code, "seconds": round(time.perf_counter() - t0, 3), "bytes": len(r.content),
-                "json": j, "text": None if j is not None else r.text[:2000]}
+                "json": j, "text": None if j is not None else r.text}
     except Exception as e:  # a network error is the vendor's failure for this call
         return {"status": None, "seconds": round(time.perf_counter() - t0, 3), "bytes": 0, "json": None,
                 "text": f"{type(e).__name__}: {str(e)[:300]}"}

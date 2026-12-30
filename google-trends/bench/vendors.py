@@ -142,9 +142,13 @@ class dataforseo:
 class brightdata:
     def _req(url):
         e = env()
-        return call("POST", "https://api.brightdata.com/request", timeout=180,
-                    headers={"Authorization": f"Bearer {e['BRIGHTDATA_API_TOKEN']}"},
+        args = ("POST", "https://api.brightdata.com/request")
+        kw = dict(timeout=300, headers={"Authorization": f"Bearer {e['BRIGHTDATA_API_TOKEN']}"},
                     json={"zone": e["BRIGHTDATA_SERP_ZONE"], "url": url, "format": "raw"})
+        a = call(*args, **kw)
+        if a.get("json") is None and (a.get("text") or "").lstrip().startswith("<"):
+            a["json"] = {"html": a["text"]}  # the page as HTML, read by parse.py
+        return a
 
     def _explore(j, kind):
         q = ",".join(j["terms"])
