@@ -60,10 +60,9 @@ class lobstr:
         return lobstr._run("companies/get", {"company": j["company"]})
 
 
-# SerpApi: GET https://serpapi.com/search.json, engine indeed_jobs, q and l (US only). "Indeed requires signing in to see
-# more than one page of results, so the Indeed Jobs API returns a single page of results and does not support result
-# offsets" (its docs): no page 2. No Indeed job, company or review engine: the first job of a search comes with its
-# description and apply link, the others without. 1 search a call; no_cache so the call reads Indeed now.
+# SerpApi: GET https://serpapi.com/search.json, engine indeed_jobs, q and l (US only). It "returns a single page of
+# results and does not support result offsets" (its docs): no page 2. No Indeed job, company or review engine: the
+# first job of a search comes with its description and apply link, the others without. 1 search a call; no_cache so the call reads Indeed now.
 class serpapi:
     KEY = "SERPAPI_API_KEY_3"
 
