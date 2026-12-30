@@ -22,8 +22,7 @@ NAMES = {"lobstr": "lobstr.io", "serpapi": "SerpApi", "apify": "Apify", "datafor
 # Jobs not called, and why (run.py logs them; raw/ has no answer).
 NOT_CALLED = {("lobstr", "1"): "pending", ("lobstr", "2"): "pending", ("lobstr", "3"): "pending",
               ("apify", "4"): "not offered", ("dataforseo", "4"): "not offered", ("hasdata", "4"): "not offered",
-              ("brightdata", "3"): "not offered",
-              ("brightdata", "1"): "not run", ("brightdata", "2"): "not run", ("brightdata", "4"): "not run"}
+              ("brightdata", "3"): "not offered"}
 # A field an API gives only as a link to another, paid call: not counted as given.
 LINK_ONLY = {("serpapi", "4", "news"): "a link to a second call"}
 
