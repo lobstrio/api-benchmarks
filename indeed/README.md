@@ -1,6 +1,6 @@
 # Indeed APIs compared: a quick test (30 December 2026)
 
-Run by lobstr.io, which sells web data itself and is adding Indeed to its API. This is not an independent benchmark:
+Run by lobstr.io, which sells web data itself. This is not an independent benchmark:
 it is a small, open test, so that anyone can check it or run it again with their own keys.
 
 **Who**: 6 APIs that return Indeed jobs as data: lobstr.io, SerpApi (its Indeed Jobs API), HasData (its Indeed
@@ -13,8 +13,7 @@ its public API like the others, once its Indeed operations are live (pending bel
 Publisher Job Search API is gone; the partner APIs of docs.indeed.com (Job Sync, Job Update, Indeed Apply, Disposition
 Sync, Candidate Sync, Employer Data, Sponsored Jobs) move an employer's own jobs, applications, outcomes and
 campaigns, for approved partners; its Hiring Lab API gives indices, not listings; its MCP server (beta) searches jobs
-for one signed-in job seeker inside Claude. Indeed's own example of a `jobSearch` call, in its partner docs, answers
-"The client does not have access to the 'job-retrieval-service' service."
+for one signed-in job seeker inside Claude.
 
 **What it is**: four jobs asked of each API, one attempt per call (a second only when the first failed, never a
 third), with each API's default settings, from one computer, on 30 December 2026 between 15:28 and 16:30 UTC, one
@@ -44,7 +43,7 @@ from one request to the next: read the tables as what each API returned at that 
   with the smallest row limit that covers the job (15 for page 1, 30 for two pages, 1 for a job or a company) and a
   `maxTotalChargeUsd` guard; Bright Data with `limit_per_input` (15, then 30). Asynchronous APIs (Apify, Bright Data)
   are polled: their time runs from the request to the data.
-- **lobstr.io**: its Indeed operations are built today and were not in its catalog (https://api.lobstr.io/v2/catalog)
+- **lobstr.io**: its Indeed operations were not in its catalog (https://api.lobstr.io/v2/catalog)
   during the run: "pending" below. `bench/vendors.py` holds their calls (`indeed/jobs/search` and its `next` for page
   2, `indeed/jobs/get`, a company operation); `bench/run.py` checks the catalog before each call and calls them once
   they are live.

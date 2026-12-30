@@ -29,8 +29,8 @@ def _failed(text, t0=None):
             "text": text}
 
 
-# lobstr.io: POST https://api.lobstr.io/v2/run (source, operation, options). Its Indeed operations are built today
-# (30 December 2026) and are not in its catalog yet: the names and options below follow its LinkedIn jobs operations
+# lobstr.io: POST https://api.lobstr.io/v2/run (source, operation, options). Its Indeed operations were not in its
+# catalog during the run (30 December 2026): the names and options below follow its LinkedIn jobs operations
 # (keywords, location; an answer's `next` is the whole call for the following page, sent as it is) and are checked
 # against each contract (https://api.lobstr.io/v2/catalog/indeed/<operation>) before the first call.
 class lobstr:
