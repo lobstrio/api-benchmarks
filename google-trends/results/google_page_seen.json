@@ -1,0 +1,8 @@
+{
+ "what": "Google Trends' classic Explore page for \"coffee\", United States, Past 12 months, All categories, Web Search, loaded signed out in a headless Chrome with a fresh empty profile (no cookie), from lobstr.io's office, by the research session of article #36 (not by this bench). The rows a visitor sees on first load: the first 5 subregions and the first 5 rising related queries (the Related queries chart opened on Rising; Related topics showed \"Hmm, your search doesn't have enough data to show here.\").",
+ "seen_at": "2026-12-30T13:15:57Z",
+ "url": "https://trends.google.com/trends/explore?q=coffee&geo=US",
+ "regions_first_5": [["Wyoming", 100], ["Hawaii", 50], ["New York", 47], ["Kansas", 44], ["California", 41]],
+ "regions_total": 51,
+ "rising_first_5": [["top songs this week", "Breakout"], ["sports scores today", "Breakout"], ["home workout routines", "Breakout"], ["pet care tips", "Breakout"], ["learn programming", "Breakout"]]
+}

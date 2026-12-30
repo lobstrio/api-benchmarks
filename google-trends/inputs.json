@@ -1,0 +1,44 @@
+{
+ "jobs": {
+  "1": {
+   "title": "Interest over time",
+   "item": "coffee-tea",
+   "terms": [
+    "coffee",
+    "tea"
+   ],
+   "geo": "US",
+   "time": "today 12-m",
+   "property": "web"
+  },
+  "2": {
+   "title": "Interest by region",
+   "item": "coffee",
+   "terms": [
+    "coffee"
+   ],
+   "geo": "US",
+   "time": "today 12-m",
+   "property": "web",
+   "resolution": "REGION"
+  },
+  "3": {
+   "title": "Related queries",
+   "item": "coffee",
+   "terms": [
+    "coffee"
+   ],
+   "geo": "US",
+   "time": "today 12-m",
+   "property": "web"
+  },
+  "4": {
+   "title": "Trending now",
+   "item": "US-24h",
+   "geo": "US",
+   "hours": 24
+  }
+ },
+ "google_page": "https://trends.google.com/trends/explore?q=coffee,tea&geo=US&date=today%2012-m",
+ "google_page_coffee": "https://trends.google.com/trends/explore?q=coffee&geo=US&date=today%2012-m"
+}

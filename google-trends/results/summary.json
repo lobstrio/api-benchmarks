@@ -1,0 +1,280 @@
+{
+ "jobs": {
+  "1": {
+   "lobstr": {
+    "status": "pending"
+   },
+   "serpapi": {
+    "status": "answered",
+    "seconds": 0.854,
+    "records": 53,
+    "fields": [
+     "date",
+     "values",
+     "partial"
+    ],
+    "missing": [],
+    "per_1000": 1.96
+   },
+   "apify": {
+    "status": "answered",
+    "seconds": 28.96,
+    "records": 53,
+    "fields": [
+     "date",
+     "values",
+     "partial"
+    ],
+    "missing": [],
+    "per_1000": 3.05
+   },
+   "dataforseo": {
+    "status": "answered",
+    "seconds": 17.781,
+    "records": 53,
+    "fields": [
+     "date",
+     "values",
+     "partial"
+    ],
+    "missing": [],
+    "per_1000": 11.0
+   },
+   "brightdata": {
+    "status": "not run"
+   },
+   "hasdata": {
+    "status": "answered",
+    "seconds": 3.666,
+    "records": 53,
+    "fields": [
+     "date",
+     "values",
+     "partial"
+    ],
+    "missing": [],
+    "per_1000": 0.83
+   }
+  },
+  "2": {
+   "lobstr": {
+    "status": "pending"
+   },
+   "serpapi": {
+    "status": "answered",
+    "seconds": 1.472,
+    "records": 51,
+    "fields": [
+     "code",
+     "name",
+     "value"
+    ],
+    "missing": [],
+    "per_1000": 1.96
+   },
+   "apify": {
+    "status": "answered",
+    "seconds": 31.021,
+    "records": 51,
+    "fields": [
+     "code",
+     "name",
+     "value"
+    ],
+    "missing": [],
+    "per_1000": 3.05
+   },
+   "dataforseo": {
+    "status": "answered",
+    "seconds": 4.622,
+    "records": 51,
+    "fields": [
+     "code",
+     "name",
+     "value"
+    ],
+    "missing": [],
+    "per_1000": 11.0
+   },
+   "brightdata": {
+    "status": "not run"
+   },
+   "hasdata": {
+    "status": "answered",
+    "seconds": 3.946,
+    "records": 51,
+    "fields": [
+     "code",
+     "name",
+     "value"
+    ],
+    "missing": [],
+    "per_1000": 0.83
+   }
+  },
+  "3": {
+   "lobstr": {
+    "status": "pending"
+   },
+   "serpapi": {
+    "status": "answered",
+    "seconds": 2.819,
+    "records": 50,
+    "fields": [
+     "query",
+     "value",
+     "kind",
+     "link"
+    ],
+    "missing": [],
+    "per_1000": 1.96
+   },
+   "apify": {
+    "status": "answered",
+    "seconds": 28.642,
+    "records": 50,
+    "fields": [
+     "query",
+     "value",
+     "kind",
+     "link"
+    ],
+    "missing": [],
+    "per_1000": 3.05
+   },
+   "dataforseo": {
+    "status": "answered",
+    "seconds": 14.446,
+    "records": 50,
+    "fields": [
+     "query",
+     "value",
+     "kind"
+    ],
+    "missing": [
+     "link"
+    ],
+    "per_1000": 11.0
+   },
+   "brightdata": {
+    "status": "not offered"
+   },
+   "hasdata": {
+    "status": "answered",
+    "seconds": 3.904,
+    "records": 50,
+    "fields": [
+     "query",
+     "value",
+     "kind",
+     "link"
+    ],
+    "missing": [],
+    "per_1000": 0.83
+   }
+  },
+  "4": {
+   "lobstr": {
+    "status": "answered",
+    "seconds": 1.828,
+    "records": 422,
+    "fields": [
+     "title",
+     "volume",
+     "increase",
+     "started",
+     "queries"
+    ],
+    "missing": [
+     "news"
+    ],
+    "per_1000": 0.5
+   },
+   "serpapi": {
+    "status": "answered",
+    "seconds": 4.699,
+    "records": 422,
+    "fields": [
+     "title",
+     "volume",
+     "increase",
+     "started",
+     "queries"
+    ],
+    "missing": [
+     "news (a link to a second call)"
+    ],
+    "per_1000": 1.96
+   },
+   "apify": {
+    "status": "not offered"
+   },
+   "dataforseo": {
+    "status": "not offered"
+   },
+   "brightdata": {
+    "status": "not run"
+   },
+   "hasdata": {
+    "status": "not offered"
+   }
+  }
+ },
+ "agreement": {
+  "1": {
+   "serpapi/apify": "52 of 53 points",
+   "serpapi/dataforseo": "5 of 53 points",
+   "serpapi/hasdata": "53 of 53 points",
+   "apify/dataforseo": "5 of 53 points",
+   "apify/hasdata": "52 of 53 points",
+   "dataforseo/hasdata": "5 of 53 points"
+  },
+  "2": {
+   "serpapi/apify": "20 of 51 regions",
+   "serpapi/dataforseo": "5 of 51 regions",
+   "serpapi/hasdata": "51 of 51 regions",
+   "apify/dataforseo": "8 of 51 regions",
+   "apify/hasdata": "20 of 51 regions",
+   "dataforseo/hasdata": "5 of 51 regions"
+  },
+  "3": {
+   "serpapi/apify": "top 17 of 25 queries in common, rising 5 of 25 queries in common",
+   "serpapi/dataforseo": "top 17 of 25 queries in common, rising 5 of 25 queries in common",
+   "serpapi/hasdata": "top 17 of 25 queries in common, rising 5 of 25 queries in common",
+   "apify/dataforseo": "top 25 of 25 queries in common, rising 24 of 25 queries in common",
+   "apify/hasdata": "top 25 of 25 queries in common, rising 21 of 25 queries in common",
+   "dataforseo/hasdata": "top 25 of 25 queries in common, rising 22 of 25 queries in common"
+  }
+ },
+ "google_csv": {},
+ "google_page_data": {},
+ "google_page_seen": {
+  "serpapi": {
+   "regions_first_5_equal": 1,
+   "rising_first_5_equal": 2,
+   "rising_first_5_found": 5
+  },
+  "apify": {
+   "regions_first_5_equal": 5,
+   "rising_first_5_equal": 0,
+   "rising_first_5_found": 0
+  },
+  "dataforseo": {
+   "regions_first_5_equal": 1,
+   "rising_first_5_equal": 0,
+   "rising_first_5_found": 0
+  },
+  "hasdata": {
+   "regions_first_5_equal": 1,
+   "rising_first_5_equal": 0,
+   "rising_first_5_found": 0
+  }
+ },
+ "trending_now": {
+  "lobstr": 422,
+  "serpapi": 422,
+  "in_common": 422,
+  "same_order": true,
+  "same_volume_and_increase": 422
+ }
+}

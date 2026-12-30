@@ -1,0 +1,29 @@
+{
+ "apify/1/coffee-tea-2": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00605,
+  "pricing": "PAY_PER_EVENT"
+ },
+ "apify/2/coffee-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00605,
+  "pricing": "PAY_PER_EVENT"
+ },
+ "apify/3/coffee-1": {
+  "status": "SUCCEEDED",
+  "chargedEventCounts": {
+   "apify-default-dataset-item": 1,
+   "apify-actor-start": 1
+  },
+  "usageTotalUsd": 0.00605,
+  "pricing": "PAY_PER_EVENT"
+ }
+}
