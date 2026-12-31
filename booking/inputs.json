@@ -1,0 +1,18 @@
+{
+ "destination": "San Diego",
+ "check_in": "2027-02-12",
+ "check_out": "2027-02-14",
+ "adults": 2,
+ "rooms": 1,
+ "currency": "USD",
+ "hotel_url": "https://www.booking.com/hotel/us/doubletree-san-diego-del-mar.html",
+ "hotel_name": "DoubleTree by Hilton San Diego Del Mar",
+ "reviews_sort": "newest first",
+ "page_size": 25,
+ "jobs": {
+  "1": {"title": "Search, page 1", "item": "san-diego-2027-02-12-p1"},
+  "2": {"title": "Search, page 2", "item": "san-diego-2027-02-12-p2"},
+  "3": {"title": "One hotel whole, for the same dates", "item": "doubletree-san-diego-del-mar"},
+  "4": {"title": "The hotel's reviews, first page, newest first", "item": "doubletree-san-diego-del-mar-reviews"}
+ }
+}

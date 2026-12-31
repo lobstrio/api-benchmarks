@@ -1,0 +1,66 @@
+{
+ "lobstr_search": {
+  "search": {
+   "destination": "San Diego",
+   "check_in": "2027-02-12",
+   "check_out": "2027-02-14",
+   "adults": 2,
+   "rooms": 1,
+   "currency": "USD"
+  },
+  "started": "2026-12-31T10:55:38Z",
+  "ended": "2026-12-31T10:57:07Z",
+  "pages": 13,
+  "calls": 13,
+  "records": 615,
+  "distinct": 570,
+  "total_reported": 615,
+  "last_has_more": false,
+  "stopped_at_max_pages": false,
+  "seconds_of_calls": 90.5,
+  "failed_pages": [],
+  "credits": 13
+ },
+ "lobstr_reviews": {
+  "reviews": {
+   "hotel": "https://www.booking.com/hotel/us/doubletree-san-diego-del-mar.html",
+   "sort": "newest"
+  },
+  "started": "2026-12-31T10:57:12Z",
+  "ended": "2026-12-31T11:02:59Z",
+  "pages": 48,
+  "calls": 48,
+  "records": 1187,
+  "distinct": 1187,
+  "total_reported": 1187,
+  "last_has_more": false,
+  "stopped_at_max_pages": false,
+  "seconds_of_calls": 327.8,
+  "failed_pages": [],
+  "credits": 48
+ },
+ "serpapi": {
+  "search": {
+   "engine": "booking",
+   "q": "San Diego",
+   "check_in_date": "2027-02-12",
+   "check_out_date": "2027-02-14",
+   "adults": 2,
+   "rooms": 1,
+   "currency": "USD",
+   "no_cache": "true",
+   "limit": 100
+  },
+  "started": "2026-12-31T11:02:59Z",
+  "ended": "2026-12-31T11:03:22Z",
+  "pages": 8,
+  "calls": 8,
+  "records": 615,
+  "distinct": 602,
+  "total_reported": 615,
+  "seconds_of_calls": 18.9,
+  "failed_pages": [],
+  "searches": 8,
+  "session_token_used": true
+ }
+}

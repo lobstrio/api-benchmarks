@@ -1,0 +1,1629 @@
+{
+ "inputs": {
+  "destination": "San Diego",
+  "check_in": "2027-02-12",
+  "check_out": "2027-02-14",
+  "adults": 2,
+  "rooms": 1,
+  "currency": "USD",
+  "hotel_url": "https://www.booking.com/hotel/us/doubletree-san-diego-del-mar.html",
+  "hotel_name": "DoubleTree by Hilton San Diego Del Mar",
+  "reviews_sort": "newest first",
+  "page_size": 25
+ },
+ "jobs": {
+  "1": {
+   "lobstr": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 3.447,
+    "http_status": 200,
+    "records": 50,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates",
+     "distance"
+    ],
+    "fields_given": 10,
+    "fields_of": 10,
+    "missing": [],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 0.98,
+     "review_score": 1.0,
+     "review_count": 1.0,
+     "address": 0.94,
+     "coordinates": 1.0,
+     "distance": 1.0
+    },
+    "cells_filled_share": 0.992,
+    "cost_best_usd": 0.0005,
+    "billed": {
+     "credits": 1,
+     "usd_best": 0.0005
+    },
+    "sponsored": 3
+   },
+   "apify": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 127.43,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates"
+    ],
+    "fields_given": 9,
+    "fields_of": 10,
+    "missing": [
+     "distance"
+    ],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 0.16,
+     "review_score": 0.6,
+     "review_count": 0.6,
+     "address": 1.0,
+     "coordinates": 1.0,
+     "distance": 0.0
+    },
+    "cells_filled_share": 0.736,
+    "cost_best_usd": 0.0501,
+    "billed": {
+     "events": {
+      "place-scraped": 25,
+      "additional-details-scraped": 0,
+      "apify-actor-start": 2
+     },
+     "usd_free_tier": 0.1251,
+     "usd_best": 0.0501
+    },
+    "sponsored": 0,
+    "apify_events": {
+     "place-scraped": 25,
+     "additional-details-scraped": 0,
+     "apify-actor-start": 2
+    }
+   },
+   "brightdata": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 176.254,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates",
+     "distance"
+    ],
+    "fields_given": 10,
+    "fields_of": 10,
+    "missing": [],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 0.96,
+     "review_score": 1.0,
+     "review_count": 1.0,
+     "address": 0.84,
+     "coordinates": 1.0,
+     "distance": 1.0
+    },
+    "cells_filled_share": 0.98,
+    "cost_best_usd": 0.032487,
+    "billed": {
+     "records": 25,
+     "error_records": 0,
+     "usd_payg": 0.0375,
+     "usd_best": 0.03249
+    },
+    "sponsored": 0
+   },
+   "serpapi": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 1.325,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates",
+     "distance"
+    ],
+    "fields_given": 10,
+    "fields_of": 10,
+    "missing": [],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 0.96,
+     "review_score": 1.0,
+     "review_count": 1.0,
+     "address": 1.0,
+     "coordinates": 1.0,
+     "distance": 1.0
+    },
+    "cells_filled_share": 0.996,
+    "cost_best_usd": 0.001964,
+    "billed": {
+     "searches": 1,
+     "usd_best": 0.001964
+    },
+    "sponsored": 3
+   },
+   "hasdata": {
+    "status": "answered",
+    "attempts": 2,
+    "seconds": 4.127,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates",
+     "distance"
+    ],
+    "fields_given": 10,
+    "fields_of": 10,
+    "missing": [],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 0.96,
+     "review_score": 1.0,
+     "review_count": 1.0,
+     "address": 0.96,
+     "coordinates": 1.0,
+     "distance": 1.0
+    },
+    "cells_filled_share": 0.992,
+    "cost_best_usd": 0.00083,
+    "billed": {
+     "credits": 10,
+     "usd_best": 0.00083
+    },
+    "sponsored": 0
+   },
+   "stayapi": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 3.075,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates",
+     "distance"
+    ],
+    "fields_given": 10,
+    "fields_of": 10,
+    "missing": [],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 1.0,
+     "review_score": 1.0,
+     "review_count": 1.0,
+     "address": 1.0,
+     "coordinates": 1.0,
+     "distance": 1.0
+    },
+    "cells_filled_share": 1.0,
+    "cost_best_usd": 0.0045,
+    "billed": {
+     "requests": 2,
+     "usd_best": 0.009
+    },
+    "steps": [
+     {
+      "step": "destinations/lookup",
+      "status": 200,
+      "seconds": 1.064,
+      "bytes": 730
+     },
+     {
+      "step": "search",
+      "status": 200,
+      "seconds": 2.009,
+      "bytes": 19430
+     }
+    ],
+    "sponsored": 0
+   },
+   "searchapi": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 3.68,
+    "http_status": 200,
+    "records": 19,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates",
+     "distance"
+    ],
+    "fields_given": 10,
+    "fields_of": 10,
+    "missing": [],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 0.947,
+     "review_score": 1.0,
+     "review_count": 1.0,
+     "address": 1.0,
+     "coordinates": 1.0,
+     "distance": 1.0
+    },
+    "cells_filled_share": 0.995,
+    "cost_best_usd": 0.001,
+    "billed": {
+     "searches": 1,
+     "usd_best": 0.001
+    },
+    "sponsored": 2
+   }
+  },
+  "2": {
+   "lobstr": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 3.222,
+    "http_status": 200,
+    "records": 50,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates",
+     "distance"
+    ],
+    "fields_given": 10,
+    "fields_of": 10,
+    "missing": [],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 0.98,
+     "review_score": 0.98,
+     "review_count": 0.98,
+     "address": 1.0,
+     "coordinates": 1.0,
+     "distance": 1.0
+    },
+    "cells_filled_share": 0.994,
+    "cost_best_usd": 0.0005,
+    "billed": {
+     "credits": 1,
+     "usd_best": 0.0005
+    },
+    "sponsored": 0
+   },
+   "apify": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 132.987,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates"
+    ],
+    "fields_given": 9,
+    "fields_of": 10,
+    "missing": [
+     "distance"
+    ],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 0.36,
+     "review_score": 0.88,
+     "review_count": 0.88,
+     "address": 1.0,
+     "coordinates": 1.0,
+     "distance": 0.0
+    },
+    "cells_filled_share": 0.812,
+    "cost_best_usd": 0.1001,
+    "billed": {
+     "events": {
+      "place-scraped": 49,
+      "additional-details-scraped": 0,
+      "apify-actor-start": 2
+     },
+     "usd_free_tier": 0.24509999999999998,
+     "usd_best": 0.0981
+    },
+    "sponsored": 0,
+    "apify_events": {
+     "place-scraped": 50,
+     "additional-details-scraped": 0,
+     "apify-actor-start": 2
+    }
+   },
+   "brightdata": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 36.217,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates",
+     "distance"
+    ],
+    "fields_given": 10,
+    "fields_of": 10,
+    "missing": [],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 1.0,
+     "review_score": 1.0,
+     "review_count": 1.0,
+     "address": 1.0,
+     "coordinates": 1.0,
+     "distance": 1.0
+    },
+    "cells_filled_share": 1.0,
+    "cost_best_usd": 0.064974,
+    "billed": {
+     "records": 50,
+     "error_records": 0,
+     "usd_payg": 0.075,
+     "usd_best": 0.06497
+    },
+    "sponsored": 0
+   },
+   "serpapi": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 1.291,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates",
+     "distance"
+    ],
+    "fields_given": 10,
+    "fields_of": 10,
+    "missing": [],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 1.0,
+     "review_score": 1.0,
+     "review_count": 1.0,
+     "address": 1.0,
+     "coordinates": 1.0,
+     "distance": 1.0
+    },
+    "cells_filled_share": 1.0,
+    "cost_best_usd": 0.001964,
+    "billed": {
+     "searches": 1,
+     "usd_best": 0.001964
+    },
+    "sponsored": 0
+   },
+   "hasdata": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 2.743,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates",
+     "distance"
+    ],
+    "fields_given": 10,
+    "fields_of": 10,
+    "missing": [],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 1.0,
+     "review_score": 1.0,
+     "review_count": 1.0,
+     "address": 1.0,
+     "coordinates": 1.0,
+     "distance": 1.0
+    },
+    "cells_filled_share": 1.0,
+    "cost_best_usd": 0.00083,
+    "billed": {
+     "credits": 10,
+     "usd_best": 0.00083
+    },
+    "sponsored": 0
+   },
+   "stayapi": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 2.222,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates",
+     "distance"
+    ],
+    "fields_given": 10,
+    "fields_of": 10,
+    "missing": [],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 0.96,
+     "review_score": 0.96,
+     "review_count": 0.96,
+     "address": 1.0,
+     "coordinates": 1.0,
+     "distance": 1.0
+    },
+    "cells_filled_share": 0.988,
+    "cost_best_usd": 0.0045,
+    "billed": {
+     "requests": 1,
+     "usd_best": 0.0045
+    },
+    "steps": [
+     {
+      "step": "search",
+      "status": 200,
+      "seconds": 2.221,
+      "bytes": 19405
+     }
+    ],
+    "sponsored": 0
+   },
+   "searchapi": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 1.545,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "id_or_url",
+     "name",
+     "price",
+     "currency",
+     "stars",
+     "review_score",
+     "review_count",
+     "address",
+     "coordinates",
+     "distance"
+    ],
+    "fields_given": 10,
+    "fields_of": 10,
+    "missing": [],
+    "coverage": {
+     "id_or_url": 1.0,
+     "name": 1.0,
+     "price": 1.0,
+     "currency": 1.0,
+     "stars": 1.0,
+     "review_score": 1.0,
+     "review_count": 1.0,
+     "address": 1.0,
+     "coordinates": 1.0,
+     "distance": 1.0
+    },
+    "cells_filled_share": 1.0,
+    "cost_best_usd": 0.001,
+    "billed": {
+     "searches": 1,
+     "usd_best": 0.001
+    },
+    "sponsored": 0
+   }
+  },
+  "3": {
+   "lobstr": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 5.398,
+    "http_status": 200,
+    "records": 1,
+    "fields": [
+     "name",
+     "rooms",
+     "room_prices",
+     "facilities",
+     "scores_by_topic",
+     "policies",
+     "price_calendar"
+    ],
+    "fields_given": 7,
+    "fields_of": 8,
+    "missing": [
+     "description"
+    ],
+    "coverage": {
+     "name": 1.0,
+     "rooms": 1.0,
+     "room_prices": 1.0,
+     "facilities": 1.0,
+     "scores_by_topic": 1.0,
+     "description": 0.0,
+     "policies": 1.0,
+     "price_calendar": 1.0
+    },
+    "cells_filled_share": 0.875,
+    "cost_best_usd": 0.0005,
+    "billed": {
+     "credits": 1,
+     "usd_best": 0.0005
+    },
+    "record": {
+     "name": "DoubleTree by Hilton San Diego Del Mar",
+     "rooms": "10",
+     "partner_rooms": "83",
+     "room_prices": "1",
+     "facilities": "57",
+     "scores_by_topic": "7",
+     "description": null,
+     "policies": "[{'type': 'EXISTING_BED', 'age_from': 0, 'age_to': 17, 'price': 0.0, 'price_text",
+     "price_calendar": "31",
+     "url": "https://www.booking.com/hotel/us/doubletree-san-diego-del-mar.html"
+    }
+   },
+   "apify": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 76.786,
+    "http_status": 200,
+    "records": 1,
+    "fields": [
+     "name",
+     "rooms",
+     "room_prices",
+     "facilities",
+     "description",
+     "policies"
+    ],
+    "fields_given": 6,
+    "fields_of": 8,
+    "missing": [
+     "scores_by_topic",
+     "price_calendar"
+    ],
+    "coverage": {
+     "name": 1.0,
+     "rooms": 1.0,
+     "room_prices": 1.0,
+     "facilities": 1.0,
+     "scores_by_topic": 0.0,
+     "description": 1.0,
+     "policies": 1.0,
+     "price_calendar": 0.0
+    },
+    "cells_filled_share": 0.75,
+    "cost_best_usd": 0.0021,
+    "billed": {
+     "events": {
+      "place-scraped": 0,
+      "additional-details-scraped": 0,
+      "apify-actor-start": 2
+     },
+     "usd_free_tier": 0.0001,
+     "usd_best": 0.0001
+    },
+    "record": {
+     "name": "DoubleTree by Hilton San Diego Del Mar",
+     "rooms": "8",
+     "room_prices": "48",
+     "facilities": "67",
+     "scores_by_topic": null,
+     "description": "You might be eligible for a Genius discount at DoubleTree by Hilton San Diego De",
+     "policies": "From 16:00Guests are required to show a photo identification and credit card upo",
+     "price_calendar": null,
+     "url": "https://www.booking.com/hotel/us/doubletree-san-diego-del-mar.en-gb.html?checkou"
+    },
+    "apify_events": {
+     "place-scraped": 1,
+     "additional-details-scraped": 0,
+     "apify-actor-start": 2
+    }
+   },
+   "brightdata": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 531.495,
+    "http_status": 200,
+    "records": 1,
+    "fields": [
+     "name",
+     "facilities",
+     "scores_by_topic",
+     "description",
+     "policies"
+    ],
+    "fields_given": 5,
+    "fields_of": 8,
+    "missing": [
+     "rooms",
+     "room_prices",
+     "price_calendar"
+    ],
+    "coverage": {
+     "name": 1.0,
+     "rooms": 0.0,
+     "room_prices": 0.0,
+     "facilities": 1.0,
+     "scores_by_topic": 1.0,
+     "description": 1.0,
+     "policies": 1.0,
+     "price_calendar": 0.0
+    },
+    "cells_filled_share": 0.625,
+    "cost_best_usd": 0.001299,
+    "billed": {
+     "records": 1,
+     "error_records": 0,
+     "usd_payg": 0.0015,
+     "usd_best": 0.0013
+    },
+    "record": {
+     "name": "DoubleTree by Hilton San Diego Del Mar",
+     "rooms": null,
+     "room_prices": null,
+     "facilities": "20",
+     "scores_by_topic": "7",
+     "description": "Moments from Torrey Pines State Beach and conveniently off the I-5 Freeway, this",
+     "policies": "[{'rule': 'Check-in', 'description': \"From 4:00 PM Guests are required to show a",
+     "price_calendar": null,
+     "url": "https://www.booking.com/hotel/us/doubletree-san-diego-del-mar.html?checkin=2027-"
+    }
+   },
+   "serpapi": {
+    "status": "not offered"
+   },
+   "hasdata": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 4.479,
+    "http_status": 200,
+    "records": 1,
+    "fields": [
+     "name",
+     "rooms",
+     "room_prices",
+     "facilities",
+     "scores_by_topic",
+     "description",
+     "policies"
+    ],
+    "fields_given": 7,
+    "fields_of": 8,
+    "missing": [
+     "price_calendar"
+    ],
+    "coverage": {
+     "name": 1.0,
+     "rooms": 1.0,
+     "room_prices": 1.0,
+     "facilities": 1.0,
+     "scores_by_topic": 1.0,
+     "description": 1.0,
+     "policies": 1.0,
+     "price_calendar": 0.0
+    },
+    "cells_filled_share": 0.875,
+    "cost_best_usd": 0.00083,
+    "billed": {
+     "credits": 10,
+     "usd_best": 0.00083
+    },
+    "record": {
+     "name": "DoubleTree by Hilton San Diego Del Mar",
+     "rooms": "8",
+     "room_prices": "48",
+     "facilities": "10",
+     "scores_by_topic": "7",
+     "description": "You might be eligible for a Genius discount at DoubleTree by Hilton San Diego De",
+     "policies": "[{'title': 'Check-in', 'values': [{'text': ['From 4:00\\u202fPM', 'Guests are req",
+     "price_calendar": null,
+     "url": null
+    }
+   },
+   "stayapi": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 9.888,
+    "http_status": 200,
+    "records": 1,
+    "fields": [
+     "name",
+     "rooms",
+     "room_prices",
+     "facilities",
+     "scores_by_topic",
+     "description",
+     "policies",
+     "price_calendar"
+    ],
+    "fields_given": 8,
+    "fields_of": 8,
+    "missing": [],
+    "coverage": {
+     "name": 1.0,
+     "rooms": 1.0,
+     "room_prices": 1.0,
+     "facilities": 1.0,
+     "scores_by_topic": 1.0,
+     "description": 1.0,
+     "policies": 1.0,
+     "price_calendar": 1.0
+    },
+    "cells_filled_share": 1.0,
+    "cost_best_usd": 0.0225,
+    "billed": {
+     "requests": 6,
+     "usd_best": 0.027
+    },
+    "steps": [
+     {
+      "step": "hotel/url-to-id",
+      "status": 200,
+      "seconds": 0.706,
+      "bytes": 95
+     },
+     {
+      "step": "hotel/details",
+      "status": 200,
+      "seconds": 2.045,
+      "bytes": 1347
+     },
+     {
+      "step": "hotel/rooms",
+      "status": 200,
+      "seconds": 2.032,
+      "bytes": 84752
+     },
+     {
+      "step": "hotel/facilities",
+      "status": 200,
+      "seconds": 1.969,
+      "bytes": 2500
+     },
+     {
+      "step": "hotel/reviews/scores",
+      "status": 200,
+      "seconds": 1.745,
+      "bytes": 1574
+     },
+     {
+      "step": "hotel/price-calendar",
+      "status": 200,
+      "seconds": 1.387,
+      "bytes": 2259
+     }
+    ],
+    "record": {
+     "name": "DoubleTree by Hilton San Diego Del Mar",
+     "rooms": "8",
+     "room_prices": "48",
+     "facilities": "60",
+     "scores_by_topic": "7",
+     "description": "Moments from Torrey Pines State Beach and conveniently off the I-5 Freeway, this",
+     "policies": "16:00",
+     "price_calendar": "28",
+     "url": null
+    }
+   },
+   "searchapi": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 4.375,
+    "http_status": 200,
+    "records": 1,
+    "fields": [
+     "name",
+     "rooms",
+     "room_prices",
+     "facilities",
+     "scores_by_topic",
+     "description",
+     "policies"
+    ],
+    "fields_given": 7,
+    "fields_of": 8,
+    "missing": [
+     "price_calendar"
+    ],
+    "coverage": {
+     "name": 1.0,
+     "rooms": 1.0,
+     "room_prices": 1.0,
+     "facilities": 1.0,
+     "scores_by_topic": 1.0,
+     "description": 1.0,
+     "policies": 1.0,
+     "price_calendar": 0.0
+    },
+    "cells_filled_share": 0.875,
+    "cost_best_usd": 0.001,
+    "billed": {
+     "searches": 1,
+     "usd_best": 0.001
+    },
+    "record": {
+     "name": "DoubleTree by Hilton San Diego Del Mar",
+     "rooms": "8",
+     "room_prices": "48",
+     "facilities": "9",
+     "scores_by_topic": "7",
+     "description": "Moments from Torrey Pines State Beach and conveniently off the I-5 Freeway, this",
+     "policies": "{'check_in': '4:00\\u202fPM', 'check_out': '11:00\\u202fAM', 'minimum_check_in_age",
+     "price_calendar": null,
+     "url": "https://www.booking.com/hotel/us/doubletree-san-diego-del-mar.html"
+    }
+   }
+  },
+  "4": {
+   "lobstr": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 2.529,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "score",
+     "title",
+     "liked",
+     "disliked",
+     "date",
+     "reviewer_name",
+     "country",
+     "traveler_type",
+     "stay_dates",
+     "room",
+     "hotel_response"
+    ],
+    "fields_given": 11,
+    "fields_of": 11,
+    "missing": [],
+    "coverage": {
+     "score": 1.0,
+     "title": 0.4,
+     "liked": 0.44,
+     "disliked": 0.36,
+     "date": 1.0,
+     "reviewer_name": 1.0,
+     "country": 1.0,
+     "traveler_type": 1.0,
+     "stay_dates": 1.0,
+     "room": 1.0,
+     "hotel_response": 0.44
+    },
+    "cells_filled_share": 0.785,
+    "cost_best_usd": 0.0005,
+    "billed": {
+     "credits": 1,
+     "usd_best": 0.0005
+    },
+    "distinct_reviews": 25,
+    "first_dates": [
+     "2026-12-30T22:13:49Z",
+     "2026-12-30T22:13:26Z",
+     "2026-12-29T09:12:42Z"
+    ],
+    "last_date": "2026-12-12T05:34:41Z"
+   },
+   "apify": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 41.425,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "score",
+     "title",
+     "liked",
+     "disliked",
+     "date",
+     "reviewer_name",
+     "country",
+     "traveler_type",
+     "stay_dates",
+     "room",
+     "hotel_response"
+    ],
+    "fields_given": 11,
+    "fields_of": 11,
+    "missing": [],
+    "coverage": {
+     "score": 1.0,
+     "title": 1.0,
+     "liked": 0.44,
+     "disliked": 0.36,
+     "date": 1.0,
+     "reviewer_name": 1.0,
+     "country": 1.0,
+     "traveler_type": 1.0,
+     "stay_dates": 1.0,
+     "room": 1.0,
+     "hotel_response": 0.44
+    },
+    "cells_filled_share": 0.84,
+    "cost_best_usd": 0.0226,
+    "billed": {
+     "events": {
+      "review-scraped": 0,
+      "apify-actor-start": 2
+     },
+     "usd_free_tier": 0.0001,
+     "usd_best": 0.0001
+    },
+    "distinct_reviews": 25,
+    "first_dates": [
+     "2026-12-30T22:13:49.000Z",
+     "2026-12-30T22:13:26.000Z",
+     "2026-12-29T09:12:42.000Z"
+    ],
+    "last_date": "2026-12-12T05:34:41.000Z",
+    "apify_events": {
+     "review-scraped": 25,
+     "apify-actor-start": 2
+    }
+   },
+   "brightdata": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 81.051,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "score",
+     "title",
+     "liked",
+     "disliked",
+     "date",
+     "reviewer_name",
+     "country",
+     "traveler_type",
+     "stay_dates",
+     "room",
+     "hotel_response"
+    ],
+    "fields_given": 11,
+    "fields_of": 11,
+    "missing": [],
+    "coverage": {
+     "score": 1.0,
+     "title": 0.64,
+     "liked": 1.0,
+     "disliked": 0.92,
+     "date": 1.0,
+     "reviewer_name": 1.0,
+     "country": 0.6,
+     "traveler_type": 1.0,
+     "stay_dates": 1.0,
+     "room": 1.0,
+     "hotel_response": 1.0
+    },
+    "cells_filled_share": 0.924,
+    "cost_best_usd": 0.032487,
+    "billed": {
+     "records": 25,
+     "error_records": 0,
+     "usd_payg": 0.0375,
+     "usd_best": 0.03249
+    },
+    "distinct_reviews": 15,
+    "first_dates": [
+     "22 December 2026",
+     "6 December 2026",
+     "21 November 2026"
+    ],
+    "last_date": "2026-08-09"
+   },
+   "serpapi": {
+    "status": "not offered"
+   },
+   "hasdata": {
+    "status": "not offered"
+   },
+   "stayapi": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 4.706,
+    "http_status": 200,
+    "records": 25,
+    "fields": [
+     "score",
+     "title",
+     "liked",
+     "disliked",
+     "date",
+     "reviewer_name",
+     "country",
+     "traveler_type",
+     "stay_dates",
+     "room",
+     "hotel_response"
+    ],
+    "fields_given": 11,
+    "fields_of": 11,
+    "missing": [],
+    "coverage": {
+     "score": 1.0,
+     "title": 0.4,
+     "liked": 0.44,
+     "disliked": 0.36,
+     "date": 1.0,
+     "reviewer_name": 1.0,
+     "country": 1.0,
+     "traveler_type": 1.0,
+     "stay_dates": 1.0,
+     "room": 1.0,
+     "hotel_response": 0.44
+    },
+    "cells_filled_share": 0.785,
+    "cost_best_usd": 0.0045,
+    "billed": {
+     "requests": 1,
+     "usd_best": 0.0045
+    },
+    "steps": [
+     {
+      "step": "hotel/reviews",
+      "status": 200,
+      "seconds": 4.705,
+      "bytes": 19998
+     }
+    ],
+    "distinct_reviews": 25,
+    "first_dates": [
+     "2026-12-30 22:13:49",
+     "2026-12-30 22:13:26",
+     "2026-12-29 09:12:42"
+    ],
+    "last_date": "2026-12-12 05:34:41"
+   },
+   "searchapi": {
+    "status": "answered",
+    "attempts": 1,
+    "seconds": 2.904,
+    "http_status": 200,
+    "records": 10,
+    "fields": [
+     "score",
+     "title",
+     "liked",
+     "disliked",
+     "date",
+     "reviewer_name",
+     "country",
+     "traveler_type",
+     "stay_dates",
+     "room",
+     "hotel_response"
+    ],
+    "fields_given": 11,
+    "fields_of": 11,
+    "missing": [],
+    "coverage": {
+     "score": 1.0,
+     "title": 0.5,
+     "liked": 0.5,
+     "disliked": 0.4,
+     "date": 1.0,
+     "reviewer_name": 1.0,
+     "country": 1.0,
+     "traveler_type": 1.0,
+     "stay_dates": 1.0,
+     "room": 1.0,
+     "hotel_response": 0.5
+    },
+    "cells_filled_share": 0.809,
+    "cost_best_usd": 0.001,
+    "billed": {
+     "searches": 1,
+     "usd_best": 0.001
+    },
+    "distinct_reviews": 10,
+    "first_dates": [
+     "2026-12-30T22:13:49Z",
+     "2026-12-30T22:13:26Z",
+     "2026-12-29T09:12:42Z"
+    ],
+    "last_date": "2026-12-26T18:30:19Z"
+   }
+  }
+ },
+ "median_seconds": {
+  "1": 3.68,
+  "2": 2.743,
+  "3": 7.643,
+  "4": 4.706
+ },
+ "reported_total": {
+  "lobstr": 615,
+  "apify": null,
+  "brightdata": 615,
+  "serpapi": 615,
+  "hasdata": 615,
+  "stayapi": 615,
+  "searchapi": 615
+ },
+ "pages": {
+  "lobstr": {
+   "page2_records": 50,
+   "new": 47,
+   "repeated_from_page1": 3
+  },
+  "apify": {
+   "page2_records": 25,
+   "new": 25,
+   "repeated_from_page1": 0
+  },
+  "brightdata": {
+   "page2_records": 25,
+   "new": 22,
+   "repeated_from_page1": 3
+  },
+  "serpapi": {
+   "page2_records": 25,
+   "new": 24,
+   "repeated_from_page1": 1
+  },
+  "hasdata": {
+   "page2_records": 25,
+   "new": 24,
+   "repeated_from_page1": 1
+  },
+  "stayapi": {
+   "page2_records": 25,
+   "new": 25,
+   "repeated_from_page1": 0
+  },
+  "searchapi": {
+   "page2_records": 25,
+   "new": 23,
+   "repeated_from_page1": 2
+  }
+ },
+ "price": {
+  "lobstr": {
+   "plan": "Team, $500 a month for 1,000,000 credits; 1 credit a call",
+   "per_1000_hotels": 0.01,
+   "per_1000_hotels_computation": "$0.000500 a page / 50 stays on page 1 x 1,000",
+   "per_1000_reviews": 0.02,
+   "per_1000_reviews_computation": "$0.000500 a page / 25 reviews x 1,000",
+   "per_hotel": 0.0005
+  },
+  "apify": {
+   "plan": "Business ($999 a month), the actors' GOLD prices: $0.002 a hotel, $0.001 the rooms add-on, $0.0009 a review, $0.00005 an actor start per GB (2 GB)",
+   "per_1000_hotels": 2.0001,
+   "per_1000_hotels_computation": "$0.002 a hotel x 1,000, plus one actor start (2 GB, $0.0001)",
+   "per_1000_reviews": 0.9001,
+   "per_hotel": 0.0021
+  },
+  "brightdata": {
+   "plan": "Scale, $499 a month for 384,000 records; 1 record a hotel or a review",
+   "per_1000_hotels": 1.2995,
+   "per_1000_hotels_computation": "$0.001299 a record x 1,000",
+   "per_1000_reviews": 1.2995,
+   "per_hotel": 0.001299
+  },
+  "serpapi": {
+   "plan": "Cloud 54M, $106,050 a month for 54,000,000 searches; 1 search a call",
+   "per_1000_hotels": 0.0786,
+   "per_1000_hotels_computation": "$0.001964 a page / 25 stays on page 1 x 1,000",
+   "per_1000_reviews": null,
+   "per_1000_reviews_computation": null,
+   "per_hotel": null
+  },
+  "hasdata": {
+   "plan": "$1,660 a month for 20,000,000 credits; 10 credits a request",
+   "per_1000_hotels": 0.0332,
+   "per_1000_hotels_computation": "$0.000830 a page / 25 stays on page 1 x 1,000",
+   "per_1000_reviews": null,
+   "per_1000_reviews_computation": null,
+   "per_hotel": 0.00083
+  },
+  "stayapi": {
+   "plan": "Scale, $450 a month (a promotion; $900 listed) for 100,000 requests; 1 credit a request",
+   "per_1000_hotels": 0.18,
+   "per_1000_hotels_computation": "$0.004500 a page / 25 stays on page 1 x 1,000",
+   "per_1000_reviews": 0.18,
+   "per_1000_reviews_computation": "$0.004500 a page / 25 reviews x 1,000",
+   "per_hotel": 0.0225
+  },
+  "searchapi": {
+   "plan": "$5,000 a month for 5,000,000 searches; 1 search a call",
+   "per_1000_hotels": 0.0526,
+   "per_1000_hotels_computation": "$0.001000 a page / 19 stays on page 1 x 1,000",
+   "per_1000_reviews": 0.1,
+   "per_1000_reviews_computation": "$0.001000 a page / 10 reviews x 1,000",
+   "per_hotel": 0.001
+  }
+ },
+ "overlap": {
+  "page1": {
+   "lobstr": 50,
+   "apify": 25,
+   "brightdata": 25,
+   "serpapi": 25,
+   "hasdata": 25,
+   "stayapi": 25,
+   "searchapi": 19
+  },
+  "pairs": {
+   "lobstr/apify": {
+    "in_common": 0,
+    "a": 50,
+    "b": 25
+   },
+   "lobstr/brightdata": {
+    "in_common": 19,
+    "a": 50,
+    "b": 25
+   },
+   "lobstr/serpapi": {
+    "in_common": 20,
+    "a": 50,
+    "b": 25
+   },
+   "lobstr/hasdata": {
+    "in_common": 21,
+    "a": 50,
+    "b": 25
+   },
+   "lobstr/stayapi": {
+    "in_common": 9,
+    "a": 50,
+    "b": 25
+   },
+   "lobstr/searchapi": {
+    "in_common": 8,
+    "a": 50,
+    "b": 19
+   },
+   "apify/brightdata": {
+    "in_common": 0,
+    "a": 25,
+    "b": 25
+   },
+   "apify/serpapi": {
+    "in_common": 0,
+    "a": 25,
+    "b": 25
+   },
+   "apify/hasdata": {
+    "in_common": 0,
+    "a": 25,
+    "b": 25
+   },
+   "apify/stayapi": {
+    "in_common": 1,
+    "a": 25,
+    "b": 25
+   },
+   "apify/searchapi": {
+    "in_common": 0,
+    "a": 25,
+    "b": 19
+   },
+   "brightdata/serpapi": {
+    "in_common": 12,
+    "a": 25,
+    "b": 25
+   },
+   "brightdata/hasdata": {
+    "in_common": 12,
+    "a": 25,
+    "b": 25
+   },
+   "brightdata/stayapi": {
+    "in_common": 2,
+    "a": 25,
+    "b": 25
+   },
+   "brightdata/searchapi": {
+    "in_common": 6,
+    "a": 25,
+    "b": 19
+   },
+   "serpapi/hasdata": {
+    "in_common": 24,
+    "a": 25,
+    "b": 25
+   },
+   "serpapi/stayapi": {
+    "in_common": 5,
+    "a": 25,
+    "b": 25
+   },
+   "serpapi/searchapi": {
+    "in_common": 7,
+    "a": 25,
+    "b": 19
+   },
+   "hasdata/stayapi": {
+    "in_common": 5,
+    "a": 25,
+    "b": 25
+   },
+   "hasdata/searchapi": {
+    "in_common": 7,
+    "a": 25,
+    "b": 19
+   },
+   "stayapi/searchapi": {
+    "in_common": 7,
+    "a": 25,
+    "b": 19
+   }
+  },
+  "distinct": 103,
+  "on_n_apis": {
+   "1": 57,
+   "2": 22,
+   "3": 10,
+   "4": 8,
+   "5": 5,
+   "6": 1,
+   "7": 0
+  },
+  "on_all": [],
+  "first_stay": {
+   "lobstr": "The Bower Coronado",
+   "apify": "Gaslamp Hostel",
+   "brightdata": "Kasa Little Italy San Diego",
+   "serpapi": "Ramada by Wyndham San Diego Airport",
+   "hasdata": "Ramada by Wyndham San Diego Airport",
+   "stayapi": "EZ 8 Motel Old Town",
+   "searchapi": "Best Western Seven Seas"
+  },
+  "job3_hotel_on_page1": {
+   "lobstr": false,
+   "apify": false,
+   "brightdata": false,
+   "serpapi": false,
+   "hasdata": false,
+   "stayapi": false,
+   "searchapi": false
+  }
+ },
+ "reviews_overlap": {
+  "lobstr/apify": {
+   "in_common": 25,
+   "a": 25,
+   "b": 25
+  },
+  "lobstr/brightdata": {
+   "in_common": 1,
+   "a": 25,
+   "b": 15
+  },
+  "lobstr/stayapi": {
+   "in_common": 25,
+   "a": 25,
+   "b": 25
+  },
+  "lobstr/searchapi": {
+   "in_common": 10,
+   "a": 25,
+   "b": 10
+  },
+  "apify/brightdata": {
+   "in_common": 1,
+   "a": 25,
+   "b": 15
+  },
+  "apify/stayapi": {
+   "in_common": 25,
+   "a": 25,
+   "b": 25
+  },
+  "apify/searchapi": {
+   "in_common": 10,
+   "a": 25,
+   "b": 10
+  },
+  "brightdata/stayapi": {
+   "in_common": 1,
+   "a": 15,
+   "b": 25
+  },
+  "brightdata/searchapi": {
+   "in_common": 0,
+   "a": 15,
+   "b": 10
+  },
+  "stayapi/searchapi": {
+   "in_common": 10,
+   "a": 25,
+   "b": 10
+  }
+ },
+ "depth": {
+  "lobstr_search": {
+   "search": {
+    "destination": "San Diego",
+    "check_in": "2027-02-12",
+    "check_out": "2027-02-14",
+    "adults": 2,
+    "rooms": 1,
+    "currency": "USD"
+   },
+   "started": "2026-12-31T10:55:38Z",
+   "ended": "2026-12-31T10:57:07Z",
+   "pages": 13,
+   "calls": 13,
+   "records": 615,
+   "distinct": 570,
+   "total_reported": 615,
+   "last_has_more": false,
+   "stopped_at_max_pages": false,
+   "seconds_of_calls": 90.5,
+   "failed_pages": [],
+   "credits": 13
+  },
+  "lobstr_reviews": {
+   "reviews": {
+    "hotel": "https://www.booking.com/hotel/us/doubletree-san-diego-del-mar.html",
+    "sort": "newest"
+   },
+   "started": "2026-12-31T10:57:12Z",
+   "ended": "2026-12-31T11:02:59Z",
+   "pages": 48,
+   "calls": 48,
+   "records": 1187,
+   "distinct": 1187,
+   "total_reported": 1187,
+   "last_has_more": false,
+   "stopped_at_max_pages": false,
+   "seconds_of_calls": 327.8,
+   "failed_pages": [],
+   "credits": 48
+  },
+  "serpapi": {
+   "search": {
+    "engine": "booking",
+    "q": "San Diego",
+    "check_in_date": "2027-02-12",
+    "check_out_date": "2027-02-14",
+    "adults": 2,
+    "rooms": 1,
+    "currency": "USD",
+    "no_cache": "true",
+    "limit": 100
+   },
+   "started": "2026-12-31T11:02:59Z",
+   "ended": "2026-12-31T11:03:22Z",
+   "pages": 8,
+   "calls": 8,
+   "records": 615,
+   "distinct": 602,
+   "total_reported": 615,
+   "seconds_of_calls": 18.9,
+   "failed_pages": [],
+   "searches": 8,
+   "session_token_used": true
+  }
+ }
+}
