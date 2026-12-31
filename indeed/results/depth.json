@@ -1,0 +1,44 @@
+{
+ "lobstr": {
+  "search": {
+   "query": "data analyst",
+   "location": "New York, NY",
+   "country": "US"
+  },
+  "started": "2026-12-31T10:03:16Z",
+  "ended": "2026-12-31T10:04:02Z",
+  "pages": 19,
+  "jobs": 473,
+  "distinct_jobs": 470,
+  "last_has_more": false,
+  "stopped_at_max_pages": false,
+  "seconds": 36.5,
+  "failed_pages": []
+ },
+ "apify_valig": {
+  "api": "apify_valig",
+  "input": {
+   "title": "data analyst",
+   "location": "New York, NY",
+   "country": "us",
+   "limit": 1000
+  },
+  "started": "2026-12-31T10:04:25Z",
+  "seconds": 82.14,
+  "status": "SUCCEEDED",
+  "jobs": 537,
+  "distinct_jobs": 537,
+  "usd": 0.041,
+  "charged": {
+   "apify-default-dataset-item": 500,
+   "apify-actor-start": 1
+  }
+ },
+ "overlap": {
+  "lobstr_distinct": 470,
+  "apify_valig_distinct": 537,
+  "common": 465,
+  "union": 542,
+  "note": "lobstr.io 10:03 to 10:04 UTC, Apify valig 10:04 to 10:05 UTC, 31/12/2026, same search; Indeed's own count for it was 1,528 in SerpApi's answer and 1,485 in HasData's (30/12)"
+ }
+}

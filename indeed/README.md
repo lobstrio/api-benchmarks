@@ -201,6 +201,14 @@ on Apify misceres's, 7 on Apify valig's, 5 on SerpApi's. Its first job is one of
 - The Apify actors were called by their store names during the run; `bench/vendors.py` now calls them by their ids,
   the same actors.
 
+## How far one search goes (31 December 2026)
+
+Job 1's search, followed to its end (`bench/depth.py`; `results/depth.json`). lobstr.io's `next` stopped after 19
+pages: 473 jobs, 470 distinct, in 36.5 seconds of calls. Apify valig, asked for 1,000 jobs of the same search a minute
+later, returned 537 and stopped there, for $0.041. The two lists share 465 jobs, 542 in all. Indeed counted 1,528 jobs
+for this search (SerpApi's answer, 30 December): neither API reached that number, and Indeed's own list of a search
+ends before its count.
+
 ## What the run spent
 
 `results/spent.json`, from each account's balance before (15:28 UTC) and after (16:30 UTC):
