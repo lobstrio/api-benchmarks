@@ -7,7 +7,7 @@ it is a small, open test, so that anyone can check it or run it again with their
 Listing and Indeed Job APIs), Bright Data (its Web Scraper API, on its "Indeed job listings information" and "Indeed
 companies info" scrapers), and two Apify actors: `valig/indeed-jobs-scraper`, the most used Indeed actor (48,215
 users), and `misceres/indeed-scraper`, second on Google for "indeed api" (34,210 users). lobstr.io is called through
-its public API like the others, once its Indeed operations are live (pending below).
+its public API like the others.
 
 **Indeed's own APIs were not called**: on 30 December 2026 Indeed has no job search API a developer can call. Its
 Publisher Job Search API is gone; the partner APIs of docs.indeed.com (Job Sync, Job Update, Indeed Apply, Disposition
@@ -17,7 +17,8 @@ for one signed-in job seeker inside Claude.
 
 **What it is**: four jobs asked of each API, one attempt per call (a second only when the first failed, never a
 third), with each API's default settings, from one computer, on 30 December 2026 between 15:28 and 16:30 UTC, one
-call at a time. No Indeed page was loaded for this test: the tables compare the APIs with each other.
+call at a time; lobstr.io the next morning, 31 December 2026 between 09:58 and 09:59 UTC, once its Indeed operations
+were in its catalog. No Indeed page was loaded for this test: the tables compare the APIs with each other.
 
 **What it is not**: a measure of success rates at scale, of speed under load, or of relevance. Indeed's lists move
 from one request to the next: read the tables as what each API returned at that time, not as a score.
@@ -43,10 +44,11 @@ from one request to the next: read the tables as what each API returned at that 
   with the smallest row limit that covers the job (15 for page 1, 30 for two pages, 1 for a job or a company) and a
   `maxTotalChargeUsd` guard; Bright Data with `limit_per_input` (15, then 30). Asynchronous APIs (Apify, Bright Data)
   are polled: their time runs from the request to the data.
-- **lobstr.io**: its Indeed operations were not in its catalog (https://api.lobstr.io/v2/catalog)
-  during the run: "pending" below. `bench/vendors.py` holds their calls (`indeed/jobs/search` and its `next` for page
-  2, `indeed/jobs/get`, a company operation); `bench/run.py` checks the catalog before each call and calls them once
-  they are live.
+- **lobstr.io**: its Indeed operations were not in its catalog (https://api.lobstr.io/v2/catalog) during the
+  others' run; it was called the next morning, as each contract says (`bench/vendors.py`): `indeed/jobs/search` and
+  its `next` for page 2, `indeed/jobs/get`, `indeed/companies/get`. `bench/run.py` checks the catalog before each
+  call. Past the four jobs, `bench/extra.py` asked job 4's company for its reviews (`indeed/reviews/list`) and its
+  salaries (`indeed/salaries/list`, then `indeed/salaries/get` for one title), the data no other API returned.
 - **Counting** (`bench/parse.py`, `bench/report.py`): the same fields for every API, as each names them. Jobs 1 and
   2: job key, title, company, location, salary, date posted, job type, description or snippet, address. Job 3: the
   same, plus the full description (400 characters or more), benefits and apply link. Job 4: name, rating, review
@@ -65,44 +67,44 @@ from one request to the next: read the tables as what each API returned at that 
 ## Results (each API's default settings)
 
 <!-- tables: python3 bench/report.py readme -->
-### Job 1: Search, page 1 (median 4.2 seconds)
+### Job 1: Search, page 1 (median 2.9 seconds)
 
 | API | Answered | Seconds | Jobs | Fields given (of 9) | Missing | Full descriptions | Pages a search reaches | Per 1,000 jobs (best plan) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| lobstr.io | pending | | | | | | | |
+| lobstr.io | yes | 2.4 | 25 | 9 | none | 25 of 25 | 2 | $0.020 |
 | SerpApi | yes | 1.8 | 38 (18 sponsored) | 9 | none | 1 of 38 | 1 | $0.052 |
 | HasData | yes | 2.9 | 25 | 9 | none | 0 of 25 | 2 | $0.033 |
 | Bright Data | failed (15 error rows: rate_limit) | | | | | | | |
 | Apify valig | yes | 6.7 | 15 | 9 | none | 15 of 15 | 2 | $0.071 |
 | Apify misceres | yes | 5.6 | 15 | 9 | none | 15 of 15 | 2 | $3.000 |
 
-### Job 2: Search, page 2 (median 4.8 seconds)
+### Job 2: Search, page 2 (median 3.5 seconds)
 
 | API | Answered | Seconds | Jobs | Fields given (of 9) | Missing | Full descriptions | Pages a search reaches | Per 1,000 jobs (best plan) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| lobstr.io | pending | | | | | | | |
+| lobstr.io | yes | 2.2 | 25 | 9 | none | 25 of 25 | 2 (25 new jobs) | $0.020 |
 | SerpApi | not offered | | | | | | | |
 | HasData | yes | 1.9 | 25 | 9 | none | 0 of 25 | 2 (25 new jobs) | $0.033 |
 | Bright Data | failed (30 error rows: rate_limit) | | | | | | | |
 | Apify valig | yes | 4.8 | 30 | 9 | none | 30 of 30 | 2 (15 new jobs) | $0.071 |
 | Apify misceres | yes | 8.4 | 30 | 9 | none | 30 of 30 | 2 (15 new jobs) | $3.000 |
 
-### Job 3: One job's details (median 4.3 seconds)
+### Job 3: One job's details (median 3.4 seconds)
 
 | API | Answered | Seconds | Records | Fields given (of 12) | Missing | Per 1,000 calls (best plan) |
 | --- | --- | --- | --- | --- | --- | --- |
-| lobstr.io | pending | | | | | |
+| lobstr.io | yes | 1.3 | 1 | 11 | benefits | $0.50 |
 | SerpApi | not offered | | | | | |
 | HasData | yes | 3.4 | 1 | 9 | date posted, benefits, apply link | $0.83 |
 | Bright Data | failed (1 error row: rate_limit) | | | | | |
 | Apify valig | not offered | | | | | |
 | Apify misceres | yes | 5.3 | 1 | 11 | benefits | $3.00 |
 
-### Job 4: One company (median 41.8 seconds)
+### Job 4: One company (median 4.7 seconds)
 
 | API | Answered | Seconds | Records | Fields given (of 4) | Missing | Per 1,000 calls (best plan) |
 | --- | --- | --- | --- | --- | --- | --- |
-| lobstr.io | pending | | | | | |
+| lobstr.io | yes | 2.6 | 1 | 3 | reviews text | $0.50 |
 | SerpApi | not offered | | | | | |
 | HasData | not offered | | | | | |
 | Bright Data | yes | 78.9 | 1 | 3 | reviews text | $1.30 |
@@ -113,7 +115,7 @@ from one request to the next: read the tables as what each API returned at that 
 
 | API | Plan | Computation |
 | --- | --- | --- |
-| lobstr.io | Team, $500 a month for 1,000,000 credits; credits a call from its contract (pending) | pending |
+| lobstr.io | Team, $500 a month for 1,000,000 credits, 1 credit a call (its contracts) | $0.000500 a call / 25 jobs a page x 1,000 = $0.020 |
 | SerpApi | Cloud 54M, $106,050 a month for 54,000,000 searches, 1 search a call | $0.001964 a search / 38 jobs a page x 1,000 = $0.052 (15 organic jobs alone: $0.131) |
 | HasData | its largest plan, $1,660 a month for 20,000,000 credits, 10 credits a request | $0.000830 a request / 25 jobs a page x 1,000 = $0.033 |
 | Bright Data | Scale, $499 a month for 384,000 records, 1 record a job | $0.001299 a record x 1,000 = $1.299 |
@@ -124,6 +126,11 @@ from one request to the next: read the tables as what each API returned at that 
 
 | Pair | Keys in common |
 | --- | --- |
+| lobstr.io (25) / SerpApi (38) | 5 |
+| lobstr.io (25) / HasData (25) | 13 |
+| lobstr.io (25) / Apify valig (15) | 7 |
+| lobstr.io (25) / Apify misceres (15) | 12 |
+| lobstr.io (25) / SerpApi (organic) (15) | 5 |
 | SerpApi (38) / HasData (25) | 10 |
 | SerpApi (38) / Apify valig (15) | 8 |
 | SerpApi (38) / Apify misceres (15) | 5 |
@@ -148,8 +155,14 @@ actors, asked the same thing 16 seconds apart, share 4 jobs of 15. The job of jo
 and Apify valig, not of Apify misceres. Indeed counted 1,528 jobs for the search in SerpApi's answer, 1,485 in
 HasData's.
 
+lobstr.io's page 1, asked 18 hours later (31 December, 09:58 UTC), held 25 jobs: 13 of them on HasData's page 1, 12
+on Apify misceres's, 7 on Apify valig's, 5 on SerpApi's. Its first job is one of the 2 that were on all four.
+
 Bright Data read no job (below), but its discovery step named the jobs it then failed to read: 11 and 13 of its 15
 (two attempts) are on SerpApi's page 1, 9 and 6 on HasData's.
+
+lobstr.io's page 1, asked 18 hours later (31 December, 09:58 UTC), held 25 jobs: 13 of them on HasData's page 1, 12
+on Apify misceres's, 7 on Apify valig's, 5 on SerpApi's. Its first job is one of the 2 that were on all four.
 
 ## Notes from the run
 
@@ -175,7 +188,16 @@ Bright Data read no job (below), but its discovery step named the jobs it then f
   the reviews page's address, no review text), work happiness scores, 208 salaries, 97 jobs. Job 2 was not attempted
   a second time: its FAQ bills records that fail on a wrong input, and had these 30 error rows been billed, a second
   attempt would have passed the $0.10 set aside for this account.
-- **lobstr.io**: its Indeed operations were not in its catalog when the run ended (16:30 UTC); no call was made.
+- **lobstr.io** (31 December, 09:58 UTC) read 25 jobs a page, each with its full description, its salary as text
+  and as numbers (`compensation`: min, max, period, currency), its coordinates and its posting and listing dates;
+  page 2 (`next`, sent as it is) gave 25 new jobs, none from page 1, and another `next`. Job 3 came whole in 1.3
+  seconds (full description of 5,754 characters, salary, dates, the employer's own posting address), with no
+  benefits listed for this job. Job 4 (`indeed/companies/get`): name, rating 4.1, 1,479 reviews, ratings by topic and
+  year, review counts by place and job title, salaries by title, its latest jobs; no review text in it, which is
+  `indeed/reviews/list`'s: 20 reviews a page, each with its title, text, rating, date and job title, and a `next`.
+  `indeed/salaries/list` gave the company's 753 job titles, 90 of them with salaries (193 in all), in one call;
+  `indeed/salaries/get` gave one title's pay (Data Analyst: average $77,206 a year, minimum $52,358, maximum
+  $113,845, from 3 salaries, and the national average). Each call, 1 credit (`results/extra_calls.jsonl`).
 - The Apify actors were called by their store names during the run; `bench/vendors.py` now calls them by their ids,
   the same actors.
 
@@ -189,7 +211,7 @@ Bright Data read no job (below), but its discovery step named the jobs it then f
 | HasData | 30 credits (3 requests) | free plan |
 | Apify | $0.2885: valig $0.0065 (45 jobs, 2 starts), misceres $0.282 (47 jobs) | free plan credit |
 | Bright Data | 1 record, $0.0015 at its pay-as-you-go price; 62 error rows, not records; balance unchanged at 16:30 UTC | paid account |
-| lobstr.io | no call | |
+| lobstr.io | 7 credits: the four jobs, reviews, salaries list, one title's salary (31 December) | shared team account |
 
 ## Run it again
 

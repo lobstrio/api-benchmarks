@@ -29,10 +29,9 @@ def _failed(text, t0=None):
             "text": text}
 
 
-# lobstr.io: POST https://api.lobstr.io/v2/run (source, operation, options). Its Indeed operations were not in its
-# catalog during the run (30 December 2026): the names and options below follow its LinkedIn jobs operations
-# (keywords, location; an answer's `next` is the whole call for the following page, sent as it is) and are checked
-# against each contract (https://api.lobstr.io/v2/catalog/indeed/<operation>) before the first call.
+# lobstr.io: POST https://api.lobstr.io/v2/run (source, operation, options), as each contract says
+# (https://api.lobstr.io/v2/catalog/indeed/<operation>): jobs/search (query, location, country; an answer's `next` is
+# the whole call for the following page, sent as it is), jobs/get (job), companies/get (company).
 class lobstr:
     SOURCE = "indeed"
     CATALOG = {"1": ["jobs/search"], "2": ["jobs/search"], "3": ["jobs/get"],
@@ -46,7 +45,7 @@ class lobstr:
         return lobstr._post({"source": lobstr.SOURCE, "operation": operation, "options": options})
 
     def search(j):
-        return lobstr._run("jobs/search", {"keywords": j["keywords"], "location": j["location"],
+        return lobstr._run("jobs/search", {"query": j["keywords"], "location": j["location"],
                                            "country": j["country"]})
 
     def page2(j, prev):

@@ -21,7 +21,8 @@ METHOD = {"1": "search", "2": "page2", "3": "job", "4": "company"}
 # on its pricing page (content-writer article-37 research/vendors.md): (plan, what one unit costs, the unit, how many
 # jobs one unit gives: "page" = the jobs its page-1 answer held here, 1 = billed per job).
 PLAN = {
-    "lobstr": ("Team, $500 a month for 1,000,000 credits; credits a call from its contract (pending)", None, "call", "page"),
+    "lobstr": ("Team, $500 a month for 1,000,000 credits, 1 credit a call (its contracts)", 500 / 1_000_000, "call",
+               "page"),
     "serpapi": ("Cloud 54M, $106,050 a month for 54,000,000 searches, 1 search a call", 106050 / 54_000_000, "search",
                 "page"),
     "hasdata": ("its largest plan, $1,660 a month for 20,000,000 credits, 10 credits a request", 10 * 1660 / 20_000_000,

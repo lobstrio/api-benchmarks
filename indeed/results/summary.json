@@ -2,7 +2,36 @@
  "jobs": {
   "1": {
    "lobstr": {
-    "status": "pending"
+    "status": "answered",
+    "seconds": 2.357,
+    "records": 25,
+    "fields": [
+     "job_key",
+     "title",
+     "company",
+     "location",
+     "salary",
+     "date_posted",
+     "job_type",
+     "description",
+     "url"
+    ],
+    "missing": [],
+    "coverage": {
+     "job_key": "25/25",
+     "title": "25/25",
+     "company": "25/25",
+     "location": "25/25",
+     "salary": "25/25",
+     "date_posted": "25/25",
+     "job_type": "19/25",
+     "description": "25/25",
+     "url": "25/25"
+    },
+    "attempt": 1,
+    "sponsored": 0,
+    "full_descriptions": 25,
+    "unique_keys": 25
    },
    "serpapi": {
     "status": "answered",
@@ -138,7 +167,36 @@
   },
   "2": {
    "lobstr": {
-    "status": "pending"
+    "status": "answered",
+    "seconds": 2.189,
+    "records": 25,
+    "fields": [
+     "job_key",
+     "title",
+     "company",
+     "location",
+     "salary",
+     "date_posted",
+     "job_type",
+     "description",
+     "url"
+    ],
+    "missing": [],
+    "coverage": {
+     "job_key": "25/25",
+     "title": "25/25",
+     "company": "25/25",
+     "location": "25/25",
+     "salary": "25/25",
+     "date_posted": "25/25",
+     "job_type": "16/25",
+     "description": "25/25",
+     "url": "25/25"
+    },
+    "attempt": 1,
+    "sponsored": 0,
+    "full_descriptions": 25,
+    "unique_keys": 25
    },
    "serpapi": {
     "status": "not offered"
@@ -245,7 +303,42 @@
   },
   "3": {
    "lobstr": {
-    "status": "pending"
+    "status": "answered",
+    "seconds": 1.272,
+    "records": 1,
+    "fields": [
+     "job_key",
+     "title",
+     "company",
+     "location",
+     "salary",
+     "date_posted",
+     "job_type",
+     "description",
+     "url",
+     "full_description",
+     "apply_link"
+    ],
+    "missing": [
+     "benefits"
+    ],
+    "coverage": {
+     "job_key": "1/1",
+     "title": "1/1",
+     "company": "1/1",
+     "location": "1/1",
+     "salary": "1/1",
+     "date_posted": "1/1",
+     "job_type": "1/1",
+     "description": "1/1",
+     "url": "1/1",
+     "full_description": "1/1",
+     "benefits": "0/1",
+     "apply_link": "1/1"
+    },
+    "attempt": 1,
+    "same_job": true,
+    "description_chars": 5754
    },
    "serpapi": {
     "status": "not offered"
@@ -335,7 +428,30 @@
   },
   "4": {
    "lobstr": {
-    "status": "pending"
+    "status": "answered",
+    "seconds": 2.643,
+    "records": 1,
+    "fields": [
+     "name",
+     "rating",
+     "review_count"
+    ],
+    "missing": [
+     "reviews_text"
+    ],
+    "coverage": {
+     "name": "1/1",
+     "rating": "1/1",
+     "review_count": "1/1",
+     "reviews_text": "0/1"
+    },
+    "attempt": 1,
+    "record": {
+     "name": "Memorial Sloan Kettering Cancer Center",
+     "rating": "4.1",
+     "review_count": "1479",
+     "reviews_text": null
+    }
    },
    "serpapi": {
     "status": "not offered"
@@ -401,13 +517,18 @@
   }
  },
  "median_seconds": {
-  "1": 4.2395,
-  "2": 4.815,
-  "3": 4.3100000000000005,
-  "4": 41.814499999999995
+  "1": 2.911,
+  "2": 3.5020000000000002,
+  "3": 3.369,
+  "4": 4.704
  },
  "pages": {
-  "lobstr": null,
+  "lobstr": {
+   "pages": 2,
+   "page2_jobs": 25,
+   "new_jobs": 25,
+   "repeated_from_page1": 0
+  },
   "serpapi": {
    "pages": 1,
    "why": "not offered"
@@ -434,9 +555,9 @@
  },
  "price": {
   "lobstr": {
-   "plan": "Team, $500 a month for 1,000,000 credits; credits a call from its contract (pending)",
-   "per_1000_jobs": null,
-   "computation": "pending"
+   "plan": "Team, $500 a month for 1,000,000 credits, 1 credit a call (its contracts)",
+   "per_1000_jobs": 0.02,
+   "computation": "$0.000500 a call / 25 jobs a page x 1,000 = $0.020"
   },
   "serpapi": {
    "plan": "Cloud 54M, $106,050 a month for 54,000,000 searches, 1 search a call",
@@ -465,7 +586,7 @@
   }
  },
  "per_1000_calls": {
-  "lobstr": null,
+  "lobstr": 0.5,
   "serpapi": 1.964,
   "hasdata": 0.83,
   "brightdata": 1.299,
@@ -474,6 +595,7 @@
  },
  "overlap": {
   "page1_keys": {
+   "lobstr": 25,
    "serpapi": 38,
    "hasdata": 25,
    "apify_valig": 15,
@@ -481,6 +603,11 @@
    "serpapi_organic": 15
   },
   "pairs": {
+   "lobstr/serpapi": 5,
+   "lobstr/hasdata": 13,
+   "lobstr/apify_valig": 7,
+   "lobstr/apify_misceres": 12,
+   "lobstr/serpapi_organic": 5,
    "serpapi/hasdata": 10,
    "serpapi/apify_valig": 8,
    "serpapi/apify_misceres": 5,
@@ -495,14 +622,16 @@
    "2058c46f07358ba3",
    "7d9fd39a549acaf0"
   ],
-  "union": 61,
+  "union": 68,
   "found_by_n_apis": {
-   "1": 41,
-   "2": 10,
-   "3": 8,
-   "4": 2
+   "1": 42,
+   "2": 9,
+   "3": 12,
+   "4": 3,
+   "5": 2
   },
   "job3_key_in_page1": {
+   "lobstr": false,
    "serpapi": true,
    "hasdata": true,
    "apify_valig": true,
@@ -514,6 +643,7 @@
   "job 1, data-analyst-new-york-p1-1": {
    "keys": 15,
    "in_common": {
+    "lobstr": 2,
     "serpapi": 11,
     "hasdata": 9,
     "apify_valig": 5,
@@ -523,6 +653,7 @@
   "job 1, data-analyst-new-york-p1-2": {
    "keys": 15,
    "in_common": {
+    "lobstr": 1,
     "serpapi": 13,
     "hasdata": 6,
     "apify_valig": 6,
@@ -532,6 +663,7 @@
   "job 2, data-analyst-new-york-p2-1": {
    "keys": 30,
    "in_common": {
+    "lobstr": 4,
     "serpapi": 25,
     "hasdata": 9,
     "apify_valig": 8,

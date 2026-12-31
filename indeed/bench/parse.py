@@ -90,20 +90,20 @@ def _items(j):
 
 
 def _records(api, job, j):
-    if api == "lobstr":  # pending: names checked against the contracts when the operations are live
+    if api == "lobstr":  # field names from the contracts (https://api.lobstr.io/v2/catalog/indeed/<operation>)
         if job == "4":
             r = g(j, "result", "results.0") or {}
             return [{"name": g(r, "name"), "rating": g(r, "rating.value", "rating"),
-                     "review_count": g(r, "rating.count", "reviews_count", "review_count"),
+                     "review_count": g(r, "rating.count", "review_count", "reviews_count"),
                      "reviews_text": g(r, "reviews.0.text")}] if r else []
         rs = j.get("results") or ([j["result"]] if isinstance(j.get("result"), dict) else [])
         return [{"job_key": jk(r.get("id"), r.get("url")), "title": r.get("title"),
-                 "company": g(r, "company.name", "company"), "location": g(r, "location.text", "location"),
-                 "salary": money(g(r, "salary", "pay")), "date_posted": g(r, "posted_date", "date_posted"),
-                 "job_type": joined(g(r, "job_types", "job_type")), "description": g(r, "description", "snippet"),
-                 "url": r.get("url"), "full_description": full(r.get("description")),
-                 "benefits": joined(r.get("benefits")), "apply_link": g(r, "apply_url", "apply_link"),
-                 "sponsored": r.get("is_sponsored")} for r in rs]
+                 "company": g(r, "company.name"), "location": g(r, "location.formatted"),
+                 "salary": g(r, "compensation.text"), "date_posted": g(r, "posted_at", "listed_at"),
+                 "job_type": joined(r.get("job_types")), "description": g(r, "description.text"),
+                 "url": r.get("url"), "full_description": full(g(r, "description.text")),
+                 "benefits": joined(r.get("benefits")), "apply_link": g(r, "apply_url", "original_url"),
+                 "sponsored": r.get("sponsored")} for r in rs]
 
     if api == "serpapi":
         return [{"job_key": jk(r.get("job_id"), r.get("link")), "title": r.get("title"), "company": r.get("company_name"),

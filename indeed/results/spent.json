@@ -10,6 +10,8 @@
  "notes": {
   "lobstr_credits": "no lobstr.io call was made (its Indeed operations were not in its catalog); the same account was used elsewhere meanwhile",
   "brightdata": "balance and pending costs unchanged at 16:30 UTC; 1 record delivered (job 4, $0.0015 at $1.50 per 1,000 pay as you go), every other row an error row (rate_limit)",
-  "apify_usd": "free plan credit: valig $0.0065 (45 jobs, 2 starts), misceres $0.282 (47 jobs)"
- }
+  "apify_usd": "free plan credit: valig $0.0065 (45 jobs, 2 starts), misceres $0.282 (47 jobs)",
+  "lobstr_credits_31_12": "lobstr.io called on 31/12/2026 09:58 to 09:59 UTC, once its Indeed operations were live: 4 jobs + reviews/list + salaries/list + salaries/get, 1 credit each"
+ },
+ "lobstr_credits_31_12": 7
 }
