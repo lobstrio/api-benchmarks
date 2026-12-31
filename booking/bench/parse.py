@@ -129,11 +129,20 @@ def _records(api, job, j):
                          review_count=g(r, "rating.count"), address=g(r, "location.address"),
                          coordinates=coords(g(r, "location.latitude"), g(r, "location.longitude")),
                          distance=g(r, "location.distance"), sponsored=r.get("ad")) for r in rs]
-        if job == "3":  # rooms: Booking's own room types (those partners sell on Booking apart); one priced offer
+        if job == "3":  # rooms: Booking's own room types (those partners sell on Booking apart); priced offers from
+            # rooms/list when the answer holds it (two calls since 31/12), else hotels/get's one priced offer
+            offers = None
+            if "hotels/get" in j:
+                offers = (j.get("rooms/list") or {}).get("results") or []
+                j = j.get("hotels/get") or {}
+                rs = j.get("results") or []
             return [{"name": r.get("name"),
                      "rooms": sum(1 for x in r.get("rooms") or [] if x.get("source") != "partner") or None,
                      "partner_rooms": sum(1 for x in r.get("rooms") or [] if x.get("source") == "partner"),
-                     "room_prices": 1 if g(r, "price.amount") is not None else None,
+                     "priced_room_types": len({g(o, "room.id", "room.name") for o in offers
+                                               if g(o, "price.amount") is not None}) if offers is not None else None,
+                     "room_prices": (sum(1 for o in offers if g(o, "price.amount") is not None) or None)
+                     if offers is not None else (1 if g(r, "price.amount") is not None else None),
                      "facilities": count(r.get("facilities")), "scores_by_topic": count(r.get("review_scores")),
                      "description": r.get("description"),
                      "policies": g(r, "house_rules", "policies", "children.rules", "offer.free_cancellation_until"),

@@ -13,7 +13,8 @@ lobstr.io is called through its public API like the others.
 properties and their connectivity providers. This test compares the APIs a developer can sign up to.
 
 **What it is**: four jobs asked of each API, one attempt per call (a second only when the first failed, never a
-third), with each API's default settings, from one computer, on 31 December 2026 between 10:42 and 11:04 UTC. The
+third), with each API's default settings, from one computer, on 31 December 2026 between 10:42 and 11:04 UTC. One
+exception: lobstr.io's job 3 ran again at 14:33 UTC, once its new `booking/rooms/list` was live (Notes). The
 seven APIs got each job at the same time (one thread per API), job after job. No Booking.com page was loaded for this
 test: the tables compare the APIs with each other.
 
@@ -37,8 +38,8 @@ move from one request to the next: read the tables as what each API returned at 
   with the smallest row limit that covers the job (25, 50, 1 hotel, 25 reviews) and a `maxTotalChargeUsd` guard; Bright
   Data with `limit_per_input` (25, 50, 1, 25). Asynchronous APIs (Apify, Bright Data) are polled: their time runs from
   the request to the data.
-- **lobstr.io**: `booking/hotels/search` and its `next` for page 2, `booking/hotels/get` with the dates,
-  `booking/reviews/list` sorted newest first.
+- **lobstr.io**: `booking/hotels/search` and its `next` for page 2, `booking/hotels/get` then `booking/rooms/list`
+  with the dates (two calls), `booking/reviews/list` sorted newest first.
 - **StayAPI** reads a hotel in separate calls, as its docs list them: `hotel/details`, `hotel/rooms`,
   `hotel/facilities`, `hotel/reviews/scores` and `hotel/price-calendar` (February 2027), after `hotel/url-to-id`. Its
   search needs a destination id first (`destinations/lookup`, kept for page 2).
@@ -62,7 +63,6 @@ move from one request to the next: read the tables as what each API returned at 
 ## Results (each API's default settings)
 
 <!-- tables: python3 bench/report.py readme -->
-
 ### Job 1: Search, page 1 (median 3.7 seconds)
 
 | API | Answered | Seconds | Stays | Fields given (of 10) | Cells filled | Missing | Per 1,000 hotels (best plan) | Total stays it reports |
@@ -87,11 +87,11 @@ move from one request to the next: read the tables as what each API returned at 
 | StayAPI | yes | 2.2 | 25 | 10 | 99% | none | $0.180 | 25 |
 | SearchApi | yes | 1.5 | 25 | 10 | 100% | none | $0.053 | 23 |
 
-### Job 3: One hotel whole, for the same dates (median 7.6 seconds)
+### Job 3: One hotel whole, for the same dates (median 16.7 seconds)
 
 | API | Answered | Seconds | Records | Fields given (of 8) | Cells filled | Missing | Per hotel (best plan) | Room types | Priced offers | Facilities | Scores by topic | Calendar days |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| lobstr.io | yes | 5.4 | 1 | 7 | 88% | description | $0.0005 | 10 (+83 from partner sellers) | 1 | 57 | 7 | 31 |
+| lobstr.io | yes | 23.6 | 1 | 8 | 100% | none | $0.0010 | 10 (+84 from partner sellers) | 40 | 57 | 7 | 31 |
 | Apify (voyager) | yes | 76.8 | 1 | 6 | 75% | scores by topic, price calendar | $0.0021 | 8 | 48 | 67 |  |  |
 | Bright Data | yes | 531.5 | 1 | 5 | 62% | rooms, room prices, price calendar | $0.0013 |  |  | 20 | 7 |  |
 | SerpApi | not offered | | | | | | | | | | | |
@@ -115,7 +115,7 @@ move from one request to the next: read the tables as what each API returned at 
 
 | API | Plan | Per 1,000 hotels | Per 1,000 reviews | Per hotel |
 | --- | --- | --- | --- | --- |
-| lobstr.io | Team, $500 a month for 1,000,000 credits; 1 credit a call | $0.010 | $0.020 | $0.0005 |
+| lobstr.io | Team, $500 a month for 1,000,000 credits; 1 credit a call | $0.010 | $0.020 | $0.0010 |
 | Apify (voyager) | Business ($999 a month), the actors' GOLD prices: $0.002 a hotel, $0.001 the rooms add-on, $0.0009 a review, $0.00005 an actor start per GB (2 GB) | $2.000 | $0.900 | $0.0021 |
 | Bright Data | Scale, $499 a month for 384,000 records; 1 record a hotel or a review | $1.300 | $1.300 | $0.0013 |
 | SerpApi | Cloud 54M, $106,050 a month for 54,000,000 searches; 1 search a call | $0.079 |  |  |
@@ -172,13 +172,19 @@ answer has none).
 
 ## Notes from the run
 
-- **lobstr.io** answered each job in 2.5 to 5.4 seconds, 1 credit a call. Its search pages hold 50 stays, each with
+- **lobstr.io** answered jobs 1, 2 and 4 in 2.5 to 3.4 seconds, 1 credit a call; job 3, two calls, in 23.6. Its
+  search pages hold 50 stays, each with
   its price for the stay, stars, rating and review count, address, coordinates and distance; 3 on page 1 are flagged
   as ads (`ad`), 2 of which come again unflagged on later pages. Page 2 (`next`, sent as it is) gave 47 stays page 1 did not
-  have. Job 3 gave 93 rooms (Booking.com's 10 room types, with their sizes, beds and photos, and 83 rooms from partner
-  sellers, `source: partner`), one priced offer (the stay's lowest price, $471.76 for two nights, $59.89 of charges
-  excluded), 57 facilities, 7 scores by topic, the children and bed policies, a 31-day price calendar, 7 questions and
-  answers and 29 places around; its `description` was null. Job 4: 25 reviews, newest first.
+  have. Job 3 ran again at 14:33 UTC, once `booking/hotels/get` 1.1.0 and `booking/rooms/list` 1.0.0 were live (the
+  first answer, at 10:50, stays in `results/calls.jsonl` as attempt 1: one priced offer, the stay's lowest, and a null
+  `description`). Two calls, 23.6 seconds, 2 credits: `hotels/get` gave 94 rooms (Booking.com's 10 room types, with
+  their sizes, beds and photos, and 84 rooms from partner sellers, `source: partner`), the description (110 words),
+  57 facilities, 7 scores by topic, the children and bed policies, a 31-day price calendar, 115 photos, 7 questions and
+  answers and 29 places around; `rooms/list` gave 40 offers for two adults, 8 rooms with 5 rates each ($471.76 to
+  $775 for two nights, taxes apart), each with its meal plan, cancellation and prepayment terms and units left.
+  HasData's 48 options for the same rooms: 40 for two guests (32 at lobstr.io's price) and one for one guest per
+  room. Job 4: 25 reviews, newest first.
 - **Apify** (`voyager/booking-scraper`) reads each stay of a search whole: page 1 took 127 seconds, page 2 (50 stays)
   133. Its search records have no distance; 4 of its 25 page-1 stays have stars, 15 a review score. On job 1 our client
   stopped waiting for the run's start request after 180 seconds (`ReadTimeout`) while the run went on and succeeded:

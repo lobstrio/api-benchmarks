@@ -46,7 +46,8 @@ def hotel_url_with_dates(j):
 # lobstr.io: POST https://api.lobstr.io/v2/run (source, operation, options), as each contract says
 # (https://api.lobstr.io/v2/catalog/booking/<operation>): hotels/search (destination, check_in, check_out, adults, rooms,
 # currency; up to 50 stays a page; an answer's `next` is the whole body of the following page's call, sent as it is),
-# hotels/get (hotel, the same dates and guests), reviews/list (hotel, sort newest; 25 a page). 1 credit a call.
+# hotels/get (hotel, the same dates and guests), rooms/list (the same: every offer for the stay, live 31/12/2026),
+# reviews/list (hotel, sort newest; 25 a page). 1 credit a call.
 class lobstr:
     def _post(body):
         return call("POST", "https://api.lobstr.io/v2/run",
@@ -67,8 +68,12 @@ class lobstr:
         return lobstr._post(nxt) if nxt else _failed("page 1's answer has no next")
 
     def hotel(j):
-        return lobstr._run("hotels/get", {"hotel": j["hotel_url"], "check_in": j["check_in"], "check_out": j["check_out"],
-                                          "adults": j["adults"], "rooms": j["rooms"], "currency": j["currency"]})
+        """The hotel (hotels/get), then every offer for the stay, one record per room and rate (rooms/list, live on
+        31 December 2026 with hotels/get 1.1.0): two calls, as the store lists them."""
+        t0 = time.perf_counter()
+        o = {"hotel": j["hotel_url"], "check_in": j["check_in"], "check_out": j["check_out"], "adults": j["adults"],
+             "rooms": j["rooms"], "currency": j["currency"]}
+        return _steps(t0, [("hotels/get", lobstr._run("hotels/get", o)), ("rooms/list", lobstr._run("rooms/list", o))])
 
     def reviews(j):
         return lobstr._run("reviews/list", {"hotel": j["hotel_url"], "sort": "newest"})

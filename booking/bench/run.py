@@ -51,7 +51,8 @@ def ok(api, a):
         return False
     if isinstance(j, dict) and (j.get("error") or j.get("success") is False):
         return False
-    if api == "lobstr" and j.get("status") != "succeeded":
+    if api == "lobstr" and any(x.get("status") != "succeeded"
+                               for x in (j.values() if a.get("steps") else [j]) if isinstance(x, dict)):
         return False
     if api in ("serpapi", "searchapi") and (j.get("search_metadata") or {}).get("status") not in ("Success", "success"):
         return False
@@ -115,8 +116,9 @@ def billed(api, a):
         return {"requests": n, "usd_best": round(n * BEST["stayapi"], 5)}
     if not ok(api, a):
         return None
-    if api == "lobstr":
-        c = (j.get("cost") or {}).get("credits")
+    if api == "lobstr":  # job 3 is two calls since 31/12 (hotels/get, rooms/list): their costs added
+        c = sum(((x.get("cost") or {}).get("credits") or 0) for x in (j.values() if a.get("steps") else [j])
+                if isinstance(x, dict))
         return {"credits": c, "usd_best": round((c or 0) * BEST["lobstr"], 6)}
     if api == "serpapi":
         return {"searches": 1, "usd_best": round(BEST["serpapi"], 6)}
