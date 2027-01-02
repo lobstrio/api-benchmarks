@@ -266,5 +266,28 @@ class hasdata:
     followers = NOT_ASKED
 
 
+# SocialGrid API: POST https://api.socialgridapi.social/v1/instagram/..., Authorization: Bearer header, 1 call per request
+# ($0.35-$0.70 / 1,000 calls, $0 on 429/5xx, signed-out Group B). Profile (/profile); posts (/posts, limit 12);
+# comments (/comments, shortcode); search (/hashtag, tag).
+class socialgrid:
+    def _post(path, body):
+        return call("POST", f"https://api.socialgridapi.social/v1/instagram/{path}",
+                    headers={"Authorization": f"Bearer {env()['SOCIALGRID_API_KEY']}"}, json=body)
+
+    def profile(u):
+        return socialgrid._post("profile", {"username": u})
+
+    def posts(u):
+        return socialgrid._post("posts", {"username": u, "limit": CAP})
+
+    def comments(p):
+        return socialgrid._post("comments", {"shortcode": p["shortcode"]})
+
+    def search(w):
+        return socialgrid._post("hashtag", {"tag": w})
+
+    followers = NOT_ASKED
+
+
 ALL = {"lobstr": lobstr, "unipile": unipile, "apify": apify, "brightdata": brightdata, "scrapecreators": scrapecreators,
-       "hikerapi": hikerapi, "rocketapi": rocketapi, "hasdata": hasdata}
+       "hikerapi": hikerapi, "rocketapi": rocketapi, "hasdata": hasdata, "socialgrid": socialgrid}
